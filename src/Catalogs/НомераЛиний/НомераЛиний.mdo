@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ea18945d-d831-4f35-a970-c910a196e85a">
+  <producedTypes>
+    <objectType typeId="781b9416-ce49-4b1b-9b2a-3610222590e5" valueTypeId="887cdf48-2f7d-40e6-b5d9-326450c2c4db"/>
+    <refType typeId="b7751644-30bc-4abe-90c3-39a3981500e5" valueTypeId="e1b40400-0e4e-41dd-ad3e-012f0ba1640c"/>
+    <selectionType typeId="d253054f-2390-4366-913b-762fea149d42" valueTypeId="66efdcca-880c-46a7-b447-022ce10a6d48"/>
+    <listType typeId="2926479b-2198-4f7e-99a8-a64e25c46e36" valueTypeId="cb823548-8c31-4520-926d-80c839512402"/>
+    <managerType typeId="73d18818-4e3a-4d63-8b0c-f7b4bc181b88" valueTypeId="7f348fe8-149b-4a1b-99af-1f0669d2f4c7"/>
+  </producedTypes>
+  <name>НомераЛиний</name>
+  <synonym>
+    <key>ru</key>
+    <value>Номера производственных линий</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.НомераЛиний.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.НомераЛиний.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Номер линии</value>
+  </objectPresentation>
+  <extendedObjectPresentation>
+    <key>ru</key>
+    <value>Номер линии</value>
+  </extendedObjectPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>Номера линий</value>
+  </listPresentation>
+  <extendedListPresentation>
+    <key>ru</key>
+    <value>Номера линий</value>
+  </extendedListPresentation>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>3</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <defaultObjectForm>Catalog.НомераЛиний.Form.ФормаЭлемента</defaultObjectForm>
+  <defaultListForm>Catalog.НомераЛиний.Form.ФормаСписка</defaultListForm>
+  <forms uuid="a7ad0f6d-6a94-44fd-b04d-3b49e3ce700a">
+    <name>ФормаЭлемента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма элемента</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="f3af0938-4aee-4096-93d1-514a6a52a19f">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:Catalog>

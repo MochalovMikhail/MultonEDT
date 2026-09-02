@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f073f2f4-167a-46b9-a33b-2aa18a32e734">
+  <producedTypes>
+    <selectionType typeId="69804d05-53c1-49d8-a0e4-83a8d8b02f45" valueTypeId="86e9f685-039a-4d63-8b81-96d8fe5923d3"/>
+    <listType typeId="49667de1-f1d7-4a90-932f-a03d520aa43c" valueTypeId="aad3e5e2-a379-42ed-8ca8-8bd47a1f4b07"/>
+    <managerType typeId="45a1ee38-c183-4403-9f48-7c02c4004b3e" valueTypeId="a7f42357-f9f0-49a5-89e9-7099aba3b166"/>
+    <recordSetType typeId="3f4a7174-f4de-4b66-8a6d-b431021aa796" valueTypeId="a5dd2560-a10a-4b7a-ba03-9bec45ccc7a9"/>
+    <recordKeyType typeId="6ceb7c4c-5f43-4e61-8f69-ea0c4d8fb1d7" valueTypeId="1e5f47d6-8354-445b-aae0-9d6c71bdb6f4"/>
+    <recordType typeId="4b487113-8633-4047-9599-57cffb9a6348" valueTypeId="3ccd54fb-1159-44cf-80e7-564fb93f31fc"/>
+    <recordManagerType typeId="2675562a-6770-4b3e-9584-27feb736b47c" valueTypeId="b33bf810-b466-4c6d-898e-7c847833f776"/>
+  </producedTypes>
+  <name>СоединенияСВнешнимиИсточниками</name>
+  <synonym>
+    <key>ru</key>
+    <value>Соединения с внешними источниками</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <defaultRecordForm>InformationRegister.СоединенияСВнешнимиИсточниками.Form.ФормаЗаписи</defaultRecordForm>
+  <defaultListForm>InformationRegister.СоединенияСВнешнимиИсточниками.Form.ФормаСписка</defaultListForm>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="7716658e-8f20-40b1-a9c3-beeeba216b3b">
+    <name>СтандартнаяАутентификация</name>
+    <synonym>
+      <key>ru</key>
+      <value>Стандартная аутентификация</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="a688bd5c-c31f-40e8-8128-21c2c97e773b">
+    <name>UserName</name>
+    <synonym>
+      <key>ru</key>
+      <value>User name</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>50</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue"/>
+  </resources>
+  <resources uuid="ecc7bc29-9b4a-447a-a026-5c0fa82fe341">
+    <name>Password</name>
+    <synonym>
+      <key>ru</key>
+      <value>Password</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>99</length>
+      </stringQualifiers>
+    </type>
+    <passwordMode>true</passwordMode>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue"/>
+  </resources>
+  <resources uuid="7bc31e31-a9b4-4345-8a7b-46e797b1eca3">
+    <name>Driver</name>
+    <synonym>
+      <key>ru</key>
+      <value>Driver</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>50</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue"/>
+  </resources>
+  <resources uuid="a8951b07-7797-4721-854a-d72b086fbbea">
+    <name>Server</name>
+    <synonym>
+      <key>ru</key>
+      <value>Server</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>99</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue"/>
+  </resources>
+  <resources uuid="f6fcd26b-9e06-4144-b3b5-2ca5aaff76c8">
+    <name>Database</name>
+    <synonym>
+      <key>ru</key>
+      <value>Database</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>99</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue"/>
+  </resources>
+  <resources uuid="cf6171c3-abf4-4274-aeea-1c629d059900">
+    <name>СУБД</name>
+    <synonym>
+      <key>ru</key>
+      <value>СУБД</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>50</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue"/>
+  </resources>
+  <dimensions uuid="4f3c748e-f2ef-4dac-9246-7f12a724f8f6">
+    <name>ИдентификаторИсточника</name>
+    <synonym>
+      <key>ru</key>
+      <value>Идентификатор источника</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>99</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <denyIncompleteValues>true</denyIncompleteValues>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <forms uuid="728000d0-c0e0-4479-98a2-4664b0b33ff0">
+    <name>ФормаЗаписи</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма записи</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="586e7988-6dc8-41bb-9737-c49fb8cac571">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:InformationRegister>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="fb4ab934-6f46-4d16-92ec-a84f3e658172">
+  <name>МобильнаяСУТЗ</name>
+  <synonym>
+    <key>ru</key>
+    <value>Мобильная СУТЗ</value>
+  </synonym>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <picture xsi:type="core:PictureRef">
+    <picture>CommonPicture.Настройка32</picture>
+  </picture>
+  <content>CommonModule.омРаботаСМобильнойСУТЗ_Сервер</content>
+  <content>CommonModule.омРаботаСМобильнойСУТЗКлиент</content>
+  <content>CommonModule.омРаботаСМобильнойСУТЗ_WebServiceShared</content>
+  <content>CommonModule.омРаботаСМобильнойСУТЗ_WebService</content>
+  <content>CommonModule.омРаботаСМобильнойСУТЗ_WebServiceAutorization</content>
+  <content>CommonModule.омРаботаСМобильнойСУТЗ_WebServiceSetWarehouseOperations</content>
+  <content>Enum.СостоянияСканирования</content>
+  <content>CommonModule.омРаботаСМобильнойСУТЗ_WebServiceCheckShipment</content>
+  <content>CommonModule.омРаботаСМобильнойСУТЗ_WebServiceFullShipment</content>
+  <content>CommonModule.омРаботаСМобильнойСУТЗ_WebServiceFullPalletPrihod</content>
+  <content>WebService.MobileSUTZ</content>
+  <content>XDTOPackage.MobileWMS</content>
+  <content>CommonCommand.ПанельОтчетовМобильнаяСУТЗ</content>
+  <subsystems>Справочники</subsystems>
+  <subsystems>ОбменДанными</subsystems>
+  <subsystems>ВнешниеИсточники</subsystems>
+  <subsystems>Отчеты</subsystems>
+  <subsystems>Регистры</subsystems>
+</mdclass:Subsystem>

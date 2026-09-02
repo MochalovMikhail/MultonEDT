@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="238abd0f-6396-4d49-8cdc-6fa399f659d2">
+  <producedTypes>
+    <selectionType typeId="661cae28-fb24-4a01-8c4f-65da5ec531de" valueTypeId="dbc26dec-ab24-4b29-a2b2-9c9857eaf2e4"/>
+    <listType typeId="feced8bc-4766-4ad3-87ac-7f1c496ef47f" valueTypeId="874f238b-d6ee-4c68-ba31-591013cdd716"/>
+    <managerType typeId="b76e8077-372c-4815-bba7-39ec0810b30a" valueTypeId="13ee310e-19c3-45e9-a475-e20353087fd9"/>
+    <recordSetType typeId="45320715-4fd2-4ce7-abc9-b75753e83f70" valueTypeId="44cbea93-886e-4e51-be33-2e4f9f0fe409"/>
+    <recordKeyType typeId="d7d379e4-48d4-4765-8284-da66af4c5e73" valueTypeId="bfe59a4b-9fe5-4959-99ec-836c1235f9b4"/>
+    <recordType typeId="ef04fe2e-9743-476b-ba51-d4916eadfbed" valueTypeId="81ca62a1-03c3-4f37-93b6-39269d83ebbc"/>
+    <recordManagerType typeId="7809a922-129c-4c02-bdde-0d5d7d83e2bd" valueTypeId="4887a676-478f-4ed1-857a-92b8e6fd6faf"/>
+  </producedTypes>
+  <name>СвойстваДокументов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Свойства документов</value>
+  </synonym>
+  <dataHistory>Use</dataHistory>
+  <editType>InDialog</editType>
+  <defaultRecordForm>InformationRegister.СвойстваДокументов.Form.ФормаЗаписи</defaultRecordForm>
+  <defaultListForm>InformationRegister.СвойстваДокументов.Form.ФормаСписка</defaultListForm>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <recordPresentation>
+    <key>ru</key>
+    <value>Свойства документов</value>
+  </recordPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>Свойства документов</value>
+  </listPresentation>
+  <resources uuid="140d19ec-0849-44fa-8536-fd351ea923c5">
+    <name>СтатусВыгрузки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Статус выгрузки</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>2</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="d76ff9cc-9b63-4f57-91a8-e4be48f4fea6">
+    <name>СтатусВыгрузкиUTrace</name>
+    <synonym>
+      <key>ru</key>
+      <value>Статус выгрузки u trace</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>2</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <attributes uuid="c3cf2c87-3224-4c3d-96ec-d023ff6fc0d3">
+    <name>ДатаВремяВыгрузки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата время выгрузки</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="560cc27c-b709-4af1-9f54-03352d4b75b4">
+    <name>ДатаВремяВыгрузкиUTrace</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата время выгрузки u trace</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <dimensions uuid="1de82819-c2f5-42ec-91a8-bb18cb72fcf2">
+    <name>Документ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Документ</value>
+    </synonym>
+    <type>
+      <types>DocumentRef</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <forms uuid="4dfddb2e-286f-482f-a890-b9b36e41c88b">
+    <name>ФормаЗаписи</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма записи</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="d4d404e7-e815-43b8-b4af-0ec3ea3ddd98">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <commands uuid="8e55f49c-fa22-43a9-bd48-b24d121ee927">
+    <name>СвойстваДокументов</name>
+    <synonym>
+      <key>ru</key>
+      <value>Свойства документов</value>
+    </synonym>
+    <group>CommandGroup.Информация</group>
+    <representation>Auto</representation>
+  </commands>
+</mdclass:InformationRegister>

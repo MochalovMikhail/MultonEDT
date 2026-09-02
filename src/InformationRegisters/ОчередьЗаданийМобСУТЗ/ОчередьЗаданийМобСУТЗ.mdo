@@ -1,0 +1,281 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="101faca1-4721-48d7-a52f-f876b9c4be5c">
+  <producedTypes>
+    <selectionType typeId="586034a5-dab4-46bb-b42f-22a06228ddfc" valueTypeId="6777ed37-4bcd-4543-a33f-372f70e52184"/>
+    <listType typeId="5b37415f-d2dd-45f2-819b-866567e67723" valueTypeId="e1b3a166-c4f8-4412-b98e-4750005f0dff"/>
+    <managerType typeId="c7ec99f3-714d-4280-9980-a498b30cc568" valueTypeId="ffd395d7-9183-47b6-b8b5-dd3ad1eca5ed"/>
+    <recordSetType typeId="12e98ba3-5225-49a0-8102-949d59ec0762" valueTypeId="1593be33-efe4-4f2e-abfa-8af622a591b8"/>
+    <recordKeyType typeId="6dc52712-078f-426f-91f5-b2462bf8e0df" valueTypeId="f67e27ac-0aad-454f-ae1d-0e7e7ef379e6"/>
+    <recordType typeId="20fedd74-61ee-4a6b-ba0d-aa00b2ddd660" valueTypeId="986ab730-0151-410e-9081-2523f087aa5d"/>
+    <recordManagerType typeId="b28f38d5-c835-4dbf-af6e-bc2766e4b27d" valueTypeId="d343867a-77df-4b7b-9e63-8e2acc688a96"/>
+  </producedTypes>
+  <name>ОчередьЗаданийМобСУТЗ</name>
+  <synonym>
+    <key>ru</key>
+    <value>Очередь заданий моб.приложения</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <defaultRecordForm>InformationRegister.ОчередьЗаданийМобСУТЗ.Form.ФормаЗаписи</defaultRecordForm>
+  <defaultListForm>InformationRegister.ОчередьЗаданийМобСУТЗ.Form.ФормаСписка</defaultListForm>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <enableTotalsSliceLast>true</enableTotalsSliceLast>
+  <recordPresentation>
+    <key>ru</key>
+    <value>Очередь заданий моб.приложения</value>
+  </recordPresentation>
+  <extendedRecordPresentation>
+    <key>ru</key>
+    <value>Очередь заданий моб.приложения</value>
+  </extendedRecordPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>Очередь заданий моб.приложения</value>
+  </listPresentation>
+  <extendedListPresentation>
+    <key>ru</key>
+    <value>Очередь заданий моб.приложения</value>
+  </extendedListPresentation>
+  <resources uuid="91347f72-f5aa-455d-acc7-2d01f03ffde4">
+    <name>СтатусОперации</name>
+    <synonym>
+      <key>ru</key>
+      <value>Статус операции</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.СтатусыСкладскихОпераций</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <indexing>Index</indexing>
+  </resources>
+  <resources uuid="a510b456-f86f-42f4-acda-b64ac98287f4">
+    <name>ПриоритетВыполненияЧисло</name>
+    <synonym>
+      <key>ru</key>
+      <value>Приоритет выполнения число</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="280e1c6b-1cca-41e0-99d8-e2be22b512ee">
+    <name>ПриоритетВыполненияСпр</name>
+    <synonym>
+      <key>ru</key>
+      <value>Приоритет выполнения спр</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ПриоритетыРаботыМобСУТЗ</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <attributes uuid="68de4d80-4362-4e60-969e-1a0d5e20206c">
+    <name>АвторОтправки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Автор отправки</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Пользователи</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="592b3e6e-dd99-4388-b239-3d4251b8a8a6">
+    <name>ДатаОтправки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата отправки</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="e6db911e-cca8-44a4-979f-a3a9c615130e">
+    <name>UUID</name>
+    <synonym>
+      <key>ru</key>
+      <value>UUID задания</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>36</length>
+        <fixed>true</fixed>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <indexing>Index</indexing>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue">
+      <value>                                    </value>
+    </fillValue>
+  </attributes>
+  <attributes uuid="cd08cbdc-3138-42cb-95fd-3595689d9435">
+    <name>ЗаблокированоСотрудником</name>
+    <synonym>
+      <key>ru</key>
+      <value>Заблокировано сотрудником</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Пользователи</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <indexing>Index</indexing>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="76395e24-9954-4c15-a8fe-e41f24f591e8">
+    <name>ДатаБлокировки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата блокировки</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <dimensions uuid="4bb504fa-7ea4-4e3b-8248-fd0433c8a909">
+    <name>ДокументЗадания</name>
+    <synonym>
+      <key>ru</key>
+      <value>Документ задания</value>
+    </synonym>
+    <type>
+      <types>DocumentRef</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <denyIncompleteValues>true</denyIncompleteValues>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="750eac2b-029d-4250-99fa-f36d2a7f931d">
+    <name>ОперацияСклада</name>
+    <synonym>
+      <key>ru</key>
+      <value>Операция склада</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ОперацииСклада</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <denyIncompleteValues>true</denyIncompleteValues>
+    <indexing>Index</indexing>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="778b8675-b9c5-455c-91d3-cc55bd9e8d21">
+    <name>НазначеноСотруднику</name>
+    <synonym>
+      <key>ru</key>
+      <value>Назначено сотруднику</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Пользователи</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <indexing>Index</indexing>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <forms uuid="de68a124-f9a8-483b-987c-6d2e57b97ec1">
+    <name>ФормаЗаписи</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма записи</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="6f59a2af-7284-49f3-ba58-6d91b45dc702">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:InformationRegister>

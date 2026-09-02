@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="cd7394fc-4681-494e-8fc9-f4872ed8f87e">
+  <producedTypes>
+    <objectType typeId="d2186d97-1ca8-4c67-8f6c-81abddf22f13" valueTypeId="36775f53-e949-4d74-b7a2-41d37e944540"/>
+    <managerType typeId="2367e509-170a-4322-94cc-88247b675491" valueTypeId="f6616e15-473e-47ab-8160-9b9e7b23de86"/>
+  </producedTypes>
+  <name>ФайловыйОбменЗагрузка</name>
+  <synonym>
+    <key>ru</key>
+    <value>Файловый обмен загрузка</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>DataProcessor.ФайловыйОбменЗагрузка.Form.Форма</defaultForm>
+  <attributes uuid="8ba2ce4c-6bc8-49e0-adef-a96a4f954174">
+    <name>КаталогЗагрузки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Каталог загрузки</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Каталог расположения файлов загрузки</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="fa9828de-2100-4cac-b9e3-18703c8bc7eb">
+    <name>КаталогОтработанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Каталог отработанных</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Каталог расположения файлов загрузки</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <forms uuid="0fddf2dd-b2e5-4345-a2a7-5cc8fffa7e38">
+    <name>Форма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:DataProcessor>

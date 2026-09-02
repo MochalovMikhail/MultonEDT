@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e69cc081-88a3-4c90-af4a-0470bb5a0d22">
+  <producedTypes>
+    <refType typeId="afc21201-81d9-4386-a896-890770a5c0a3" valueTypeId="3ab5c022-ca58-42a4-b36f-9489c0c847b6"/>
+    <listType typeId="37fa1088-07ec-4cc8-bc6a-61557b88921f" valueTypeId="b3fa9a26-666b-4416-a512-cca95cfd84aa"/>
+    <managerType typeId="b864957a-6108-4724-a095-1bb77119cc52" valueTypeId="7b4c7486-ba21-46aa-831d-c7773dc2b605"/>
+  </producedTypes>
+  <name>УсловияСборки</name>
+  <synonym>
+    <key>ru</key>
+    <value>Условия сборки</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="5e46eaf5-8c0e-4399-a184-99a57335b42e">
+    <name>FIFO</name>
+    <synonym>
+      <key>ru</key>
+      <value>FIFO</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="dff0de15-7b06-4600-8a4c-7bdf88b16ecd">
+    <name>LIFO</name>
+    <synonym>
+      <key>ru</key>
+      <value>LIFO</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="759a3a16-3673-4896-8fdb-c574123708b2">
+    <name>СрокГодности</name>
+    <synonym>
+      <key>ru</key>
+      <value>Срок годности</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="03bd294c-3dd7-4a3e-b496-88e06952b825">
+    <name>ТочныйСрок</name>
+    <synonym>
+      <key>ru</key>
+      <value>Точный срок</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

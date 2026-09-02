@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="7f889fb1-bdb4-461c-8213-74de0a909c2d">
+  <producedTypes>
+    <managerType typeId="38ce6500-5854-417a-94be-78bb4cfc094d" valueTypeId="ee69c2a1-abe7-4238-9815-f6356d171a37"/>
+    <valueManagerType typeId="e6ad3977-c538-4192-b775-1fcf6a9b0083" valueTypeId="c58d4dfa-ccd6-4e8d-bdd7-1312dcd10646"/>
+    <valueKeyType typeId="48e0e4f1-0fe1-59e8-bfbc-76e888378334" valueTypeId="194b95ec-a9b2-5fb8-99c1-eee56a96a97c"/>
+  </producedTypes>
+  <name>ВключитьЧастичноеПроведение</name>
+  <synonym>
+    <key>ru</key>
+    <value>Включить частичное проведение</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

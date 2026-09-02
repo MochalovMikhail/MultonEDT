@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:WebService xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="8ea84894-239d-416f-b1f1-eece4e5c6a78">
+  <name>WMS_FullPalletPrihod</name>
+  <synonym>
+    <key>ru</key>
+    <value>WMS full pallet prihod</value>
+  </synonym>
+  <namespace>http://www.1c.ru/SaaS/1.0/WS</namespace>
+  <descriptorFileName>FullPalletPrihod.1cws</descriptorFileName>
+  <sessionMaxAge>20</sessionMaxAge>
+  <operations uuid="f8aaf283-ffc5-455e-911d-05b5735a5fd4">
+    <name>setPalletStorage</name>
+    <synonym>
+      <key>ru</key>
+      <value>Set pallet storage</value>
+    </synonym>
+    <xdtoReturningValueType>
+      <name>string</name>
+      <nsUri>http://www.w3.org/2001/XMLSchema</nsUri>
+    </xdtoReturningValueType>
+    <procedureName>setPalletStorage</procedureName>
+    <dataLockControlMode>Managed</dataLockControlMode>
+    <parameters uuid="95a43762-560f-4742-bbbf-36675b790bc6">
+      <name>BarcodePalletLabel</name>
+      <synonym>
+        <key>ru</key>
+        <value>Barcode pallet label</value>
+      </synonym>
+      <xdtoValueType>
+        <name>string</name>
+        <nsUri>http://www.w3.org/2001/XMLSchema</nsUri>
+      </xdtoValueType>
+    </parameters>
+    <parameters uuid="091aa2d6-76ac-44b5-8fed-68ef5a0d86bf">
+      <name>BarcodeStorageCode</name>
+      <synonym>
+        <key>ru</key>
+        <value>Barcode storage code</value>
+      </synonym>
+      <xdtoValueType>
+        <name>string</name>
+        <nsUri>http://www.w3.org/2001/XMLSchema</nsUri>
+      </xdtoValueType>
+    </parameters>
+  </operations>
+</mdclass:WebService>

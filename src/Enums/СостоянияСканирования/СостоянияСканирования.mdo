@@ -1,0 +1,288 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="80e2aed3-8f29-413b-9ea5-ba4ac7a1356a">
+  <producedTypes>
+    <refType typeId="418fdd81-016b-44fa-af5a-bec8196733fd" valueTypeId="96e0c1c2-423f-4468-84f8-7d47383534ec"/>
+    <listType typeId="cb04b605-f729-4a37-88c8-2ed9cfdca8f2" valueTypeId="da8eeb21-b695-4220-b158-749ab28f030c"/>
+    <managerType typeId="107ce4e7-e056-4c4f-a05b-a60fd666a877" valueTypeId="29252d2a-92db-4b66-a17f-ec4bcd527511"/>
+  </producedTypes>
+  <name>СостоянияСканирования</name>
+  <synonym>
+    <key>ru</key>
+    <value>Состояния сканирования</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="bf8f4b78-9142-478b-9b4c-1b3cb496ded1">
+    <name>ВведеныДопПараметры</name>
+    <synonym>
+      <key>ru</key>
+      <value>Введены доп параметры</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="861b7815-9bd5-4b2a-891a-4d6969e38dde">
+    <name>ВводКоличества</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ввод количества</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="5b3e2212-c326-4742-b491-e494f3c9e513">
+    <name>ВыбранаЕдиницаИзмерения</name>
+    <synonym>
+      <key>ru</key>
+      <value>Выбрана единица измерения</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="2054340c-c614-4627-bfa7-94868cf44618">
+    <name>ВывестиРазницуПоПриходу</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вывести разницу по приходу</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="b62e0112-bd57-478e-9c9b-b9cbcfca0201">
+    <name>НачалоРаботы</name>
+    <synonym>
+      <key>ru</key>
+      <value>Начало работы</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="6c4ed106-12df-4ca9-8949-a81b1547f63b">
+    <name>ОтсканированДокумент</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отсканирован документ</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="b9de3d86-bd69-41fd-885e-e2e8713e1631">
+    <name>ОтсканироватьТовар</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отсканировать товар</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="31ac3056-4cf5-495b-b6ff-dc32c81253d1">
+    <name>ОтсканированТовар</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отсканирован товар</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="f957f91e-8b0e-4ab1-8d33-af61280e54a5">
+    <name>ОтсканированСрокГодности</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отсканирован срок годности</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="ef775194-c743-4b38-af52-4d69ffb7ad27">
+    <name>ОтсканированНомерПартии</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отсканирован номер партии</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="3e8f7388-313c-4fd8-8790-6131b2b8d229">
+    <name>ОтсканированСерийныйНомер</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отсканирован серийный номер</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="8e6f301a-267d-4e3e-bee8-429d83722c1e">
+    <name>ОтсканированоКоличество</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отсканировано количество</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="c4472b63-4ddd-4c15-b6a7-ce1395031ba1">
+    <name>ОтсканированПринтер</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отсканирован принтер</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="e4dd20d5-05c0-4069-887b-02a7245ff502">
+    <name>ОтсканированаМаркЭтикетка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отсканирована марк этикетка</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="584bb336-b781-426e-8135-bbe609bb9f42">
+    <name>ОтсканироватьSGTINS</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отсканировать SGTINS</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="a4c5c7a6-e212-4943-a063-c4cb8c6a3a17">
+    <name>ОтсканированыSGTINS</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отсканированы SGTINS</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="eb350771-7967-4d75-928f-a5be93cb612e">
+    <name>ОтсканироватьКодРазмещения</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отсканировать код размещения</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="2a829e4b-9b63-4b70-958b-1ea0cbcce0d8">
+    <name>ОтсканированКодРазмещения</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отсканирован код размещения</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="5714a9ee-24be-4237-8161-436be26d1322">
+    <name>ОтсканироватьПалЭтикетку</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отсканировать паллетную этикетку</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="88553bf2-6ac9-4771-9e7c-8f63e0783933">
+    <name>ОтсканироватьПалЭтикеткуПолучатель</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отсканировать паллетную этикетку-получатель</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="3dd051d5-9c4c-4c7a-a6ae-fe5f7e894dd9">
+    <name>ОтсканированаПалЭтикетка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отсканирована пал этикетка</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="efa818df-c3a9-4a8b-a5b9-c09ebf8c8579">
+    <name>ОтсканированыОтгрузочныеВорота</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отсканированы отгрузочные ворота</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="10659daf-d4d0-417f-b0a7-23d9608fb492">
+    <name>ПередВводомДопПараметров</name>
+    <synonym>
+      <key>ru</key>
+      <value>Перед вводом доп параметров</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="24172b3f-753b-4f0f-af51-e52f14c54c12">
+    <name>ПередВводомОтгрузочногоОкна</name>
+    <synonym>
+      <key>ru</key>
+      <value>Перед вводом отгрузочного окна</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="755caa9d-0a94-44fb-ba0c-b4b00d70c0b5">
+    <name>ПередВводомПринтераЭтикеток</name>
+    <synonym>
+      <key>ru</key>
+      <value>Перед вводом принтера этикеток</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="060a0ef2-c182-4646-9034-ebca6b41e3a1">
+    <name>ПрисвоенКодРазмещения</name>
+    <synonym>
+      <key>ru</key>
+      <value>Присвоен код размещения</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="7221c095-039d-4d10-8ed7-8df449500b13">
+    <name>ПолучитьЗаданиеИзОчереди</name>
+    <synonym>
+      <key>ru</key>
+      <value>Получить задание из очереди</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="65d42651-e302-49d4-b7e6-5d480e8c0312">
+    <name>ОшибкаЗадания</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ошибка задания</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="91e5f384-ed7d-4ec2-a715-efaec6c5cb39">
+    <name>ОтменаЗадания</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отмена задания</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="52919bde-aac4-418d-b800-e6121d5bbc0d">
+    <name>ЗавершитьЗадание</name>
+    <synonym>
+      <key>ru</key>
+      <value>Завершить задание</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="be6e2ca8-5cf9-4d29-9f36-d8dd5eb1d2e5">
+    <name>СостояниеОчередиЗаданий</name>
+    <synonym>
+      <key>ru</key>
+      <value>Состояние очереди заданий</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="f583ee3f-b75d-46de-b095-007524757cb9">
+    <name>КонецРаботы</name>
+    <synonym>
+      <key>ru</key>
+      <value>Конец работы</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="3c72d754-0a1a-4de7-aed3-ac65bb3d9012">
+    <name>КонецРаботыБезДобавленияСтроки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Конец работы без добавления строки</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="16491b65-4f18-4db0-aceb-69db323e3f5d">
+    <name>ОтсканироватьШК2ПалЭтикетки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отсканировать второй ШК паллетной этикетки</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="93361427-7c37-4624-8b1c-4e6628163caf">
+    <name>ВыбратьЖесткостьТовара</name>
+    <synonym>
+      <key>ru</key>
+      <value>Выбрать жесткость товара</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="e0068269-20de-4c7f-bc11-f635b1914584">
+    <name>ВыбратьТовар</name>
+    <synonym>
+      <key>ru</key>
+      <value>Выбрать товар</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="f51e4d2d-165a-4940-9093-ea934749816b">
+    <name>ОтсканироватьКодРазмещенияВ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отсканировать код размещения В</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="14eae732-2681-4039-b54b-ebaf11604413">
+    <name>ВыбратьДокумент</name>
+    <synonym>
+      <key>ru</key>
+      <value>Выбрать документ</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="c70a01e5-59ee-47aa-a653-0ee832eb3f2a">
+    <name>ОтсканироватьДокумент</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отсканировать документ</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

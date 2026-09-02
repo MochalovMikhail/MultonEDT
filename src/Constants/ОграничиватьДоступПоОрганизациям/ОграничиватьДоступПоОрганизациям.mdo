@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="af85b65c-c107-446f-b2ba-59ef806cddf0">
+  <producedTypes>
+    <managerType typeId="6cf2c04b-a05a-423c-aae8-a6647ceab23c" valueTypeId="39a8d908-c83e-4c0d-b3ce-e88e0d7ab9b1"/>
+    <valueManagerType typeId="068ab4bf-d291-4aa6-8b5c-f9cf0381ee8e" valueTypeId="af7e3733-f61f-4414-9904-c00f3eaea8d4"/>
+    <valueKeyType typeId="1d763688-e0b5-465d-be29-3479db81637d" valueTypeId="57770664-0ae7-4791-b330-4789743a5833"/>
+  </producedTypes>
+  <name>ОграничиватьДоступПоОрганизациям</name>
+  <synonym>
+    <key>ru</key>
+    <value>Ограничивать доступ по организациям</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

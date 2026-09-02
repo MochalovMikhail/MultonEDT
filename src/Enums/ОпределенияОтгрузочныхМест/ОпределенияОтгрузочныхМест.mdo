@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="532655ee-c227-4848-8c2c-1d53bfda9b99">
+  <producedTypes>
+    <refType typeId="13763e8e-228e-4ee6-894a-c9371dd91aee" valueTypeId="29daa15b-af67-4347-bfd2-0c2bd8d0419d"/>
+    <listType typeId="651a87d4-471f-4b1d-96f3-f721fd4faf9f" valueTypeId="0ff132e0-a940-484f-b4d6-d9ccfc5df220"/>
+    <managerType typeId="fabeb109-064f-48e5-93cf-a92532248234" valueTypeId="38dff5c0-52e1-44e4-9961-4ddb066da312"/>
+  </producedTypes>
+  <name>ОпределенияОтгрузочныхМест</name>
+  <synonym>
+    <key>ru</key>
+    <value>Определения отгрузочных мест</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="51e7db51-8f3f-492f-8f24-a6e1e114cf49">
+    <name>ЦелаяПаллета</name>
+    <synonym>
+      <key>ru</key>
+      <value>Целая паллета</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="9c262f32-ce9f-4e31-aa53-5da419ca5bf4">
+    <name>МиксПаллета</name>
+    <synonym>
+      <key>ru</key>
+      <value>Микс паллета</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="1c63dff1-b888-4a6e-8d05-d649dfc06990">
+    <name>МиксКоробка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Микс коробка</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

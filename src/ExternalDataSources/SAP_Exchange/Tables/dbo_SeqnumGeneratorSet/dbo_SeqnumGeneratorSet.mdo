@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Table xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="da46b7dd-fd3e-48b1-bdb6-c127a2fd6e34">
+  <producedTypes>
+    <refType typeId="bef1d5c2-24c4-4a65-bd61-33f90d6ea014" valueTypeId="49d338eb-7813-4bff-9ef8-d1570a586256"/>
+    <listType typeId="364fe4c1-8094-431f-8e21-00e9f840bfda" valueTypeId="ce4fdb61-855a-4f58-8819-3155a04749b0"/>
+    <objectType typeId="58f49b49-bab6-4b8d-82ab-80c88e6f4f78" valueTypeId="ef1e819b-fa4a-4d44-8fc0-6620d83fe48c"/>
+    <managerType typeId="ca01622e-a8a7-4e66-b01b-4a8ece14fcf7" valueTypeId="e62d9a7d-e035-4f34-87b0-31269535f654"/>
+    <recordManagerType typeId="7d225094-3914-4571-8bb6-2739423b749e" valueTypeId="ecc208dc-bf20-441f-bd24-a5f9751dbdb6"/>
+    <recordSetType typeId="4a6d98d1-11a7-4f2e-95d6-e6f0c03ef952" valueTypeId="110b2a5f-cc6e-44ae-a92e-1aa904c56d00"/>
+    <recordType typeId="fc22ca5d-1fa6-49c4-a7f4-3cf5bf26a5f7" valueTypeId="42ad8797-adad-4a2a-a0ee-4d1c254c1968"/>
+    <recordKeyType typeId="4e4e0319-04d7-49d4-80fd-df9771ae471b" valueTypeId="35649ea6-2e8c-4e04-83fd-84aebd85d99f"/>
+  </producedTypes>
+  <name>dbo_SeqnumGeneratorSet</name>
+  <parentDataSource>ExternalDataSource.SAP_Exchange</parentDataSource>
+  <nameInDataSource>dbo.SeqnumGeneratorSet</nameInDataSource>
+  <keyFields>ExternalDataSource.SAP_Exchange.Table.dbo_SeqnumGeneratorSet.Field.Identifikator</keyFields>
+  <unfilledParentValue xsi:type="core:UndefinedValue"/>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>ExternalDataSource.SAP_Exchange.Table.dbo_SeqnumGeneratorSet.Field.Identifikator</inputByString>
+  <editType>InDialog</editType>
+  <tableFields uuid="794d1f2f-16a5-4dda-9c0d-a9425c06fe97">
+    <name>Id</name>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:NumberValue">
+      <value>0</value>
+    </fillValue>
+    <nameInDataSource>Id</nameInDataSource>
+    <readOnly>true</readOnly>
+  </tableFields>
+  <tableFields uuid="e0361b2e-d968-4d63-8c09-76341e445b36">
+    <name>LastSeqNumber</name>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>19</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:NumberValue">
+      <value>0</value>
+    </fillValue>
+    <nameInDataSource>LastSeqNumber</nameInDataSource>
+  </tableFields>
+  <tableFields uuid="da18aad9-26e9-4f2b-a66f-2884a64bf09c">
+    <name>Identifikator</name>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>50</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <nameInDataSource>Identifikator</nameInDataSource>
+  </tableFields>
+</mdclass:Table>

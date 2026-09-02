@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="1c81efd9-233e-41a3-b06b-e5db0b2a7747">
+  <producedTypes>
+    <refType typeId="7b1c4f51-b14a-447b-a852-33dbdc623efe" valueTypeId="86c4058b-aa79-4a2c-9848-5e92cbb84a03"/>
+    <listType typeId="f719fc96-0b7e-4c21-bb34-2004475307df" valueTypeId="696a01f5-62b3-425c-8d50-a0a9d92902d9"/>
+    <managerType typeId="56c6119f-fc02-41e1-afaf-eaaf50a7c355" valueTypeId="674da12c-b64f-4ca6-b72a-d71e124412d8"/>
+  </producedTypes>
+  <name>ВидыТСДоставки</name>
+  <synonym>
+    <key>ru</key>
+    <value>Виды транспортных средств доставки</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="d05b53c0-64f0-4e2f-abe9-e424fe1516b4">
+    <name>ХолодныйВагон</name>
+    <synonym>
+      <key>ru</key>
+      <value>Холодный вагон</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="7b1577e6-e954-4bd6-81ac-c8c48f1911a5">
+    <name>ТеплыйВагон</name>
+    <synonym>
+      <key>ru</key>
+      <value>Теплый вагон</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="85390a9e-9886-4bf8-a319-859f3e523007">
+    <name>АвиаТранспорт</name>
+    <synonym>
+      <key>ru</key>
+      <value>Авиа транспорт</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="b2be5764-d30c-4cc3-876c-974d44315dd1">
+    <name>Рефрижиратор</name>
+    <synonym>
+      <key>ru</key>
+      <value>Рефрижиратор</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="6d97ca5d-6825-4939-a379-f057781411c2">
+    <name>РЖД</name>
+    <synonym>
+      <key>ru</key>
+      <value>РЖД</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

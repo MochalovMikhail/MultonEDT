@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="2b2ec92b-9746-44da-834d-c02bd078572e">
+  <producedTypes>
+    <objectType typeId="70e5c0bf-38af-4f76-9a3d-fa1355519147" valueTypeId="768f6b40-b628-43a4-8308-1f3daff35715"/>
+    <managerType typeId="972c856b-8312-469d-9944-768e3e96d786" valueTypeId="f7dffbde-3912-4ecb-bfc0-a3f89a0da875"/>
+  </producedTypes>
+  <name>ПоискИсхСообщенийЮтрэйс</name>
+  <synonym>
+    <key>ru</key>
+    <value>Поиск исходящих сообщений ютрэйс</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>Report.ПоискИсхСообщенийЮтрэйс.Form.ФормаОтчета</defaultForm>
+  <mainDataCompositionSchema>Report.ПоискИсхСообщенийЮтрэйс.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <forms uuid="d89168b2-0aca-4ddb-9435-144e258813ca">
+    <name>ФормаОтчета</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <templates uuid="393dc58c-b45a-4ecc-a611-e025fa503ddf">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+  <commands uuid="7e4056bf-c581-49c2-93f9-4b33cbe4c587">
+    <name>КомандаОткрытьОтчет</name>
+    <synonym>
+      <key>ru</key>
+      <value>Команда открыть отчет</value>
+    </synonym>
+    <group>ActionsPanelReports</group>
+    <representation>Auto</representation>
+  </commands>
+</mdclass:Report>

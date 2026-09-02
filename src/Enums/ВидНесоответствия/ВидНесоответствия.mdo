@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f5e3cbd9-2aaa-4131-9be1-dfb4a6336296">
+  <producedTypes>
+    <refType typeId="b96b867b-16b3-4de8-8c90-fa1c2fb1cc04" valueTypeId="d075a0a3-af2e-497e-9450-81b00cb3e36f"/>
+    <listType typeId="134d3123-2c16-48c6-b3a1-faaf878d153c" valueTypeId="5e49699f-76d2-4420-bc22-8ac748ccfe06"/>
+    <managerType typeId="474b728c-b7ae-4818-b282-05078a9e10c4" valueTypeId="a92b42a3-4803-4299-ac97-df106da79546"/>
+  </producedTypes>
+  <name>ВидНесоответствия</name>
+  <synonym>
+    <key>ru</key>
+    <value>Вид несоответствия</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <defaultListForm>Enum.ВидНесоответствия.Form.ФормаСписка</defaultListForm>
+  <enumValues uuid="da3a75f0-4214-4c44-a4c8-68c0adab9871">
+    <name>Обычный</name>
+    <synonym>
+      <key>ru</key>
+      <value>Обычный акт несоответствия</value>
+    </synonym>
+    <comment>Обычный акт несоответствия</comment>
+  </enumValues>
+  <enumValues uuid="405ff299-2876-4bde-83b9-332f973d0e6e">
+    <name>Специальный</name>
+    <synonym>
+      <key>ru</key>
+      <value>Специальный</value>
+    </synonym>
+  </enumValues>
+  <forms uuid="ecda470a-e8a1-4b06-814f-c4bc1376aedd">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:Enum>

@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4943edf9-4687-44c3-ab3c-97fe9fc21620">
+  <producedTypes>
+    <refType typeId="6841b635-9acf-4beb-ab86-d20d0bde3c5d" valueTypeId="7ba5b33b-3ff5-4d14-8941-f9bba80eddbf"/>
+    <listType typeId="78b7e3d0-3df4-4fe3-81b4-7586c077506d" valueTypeId="1b93ccb6-ea9b-4738-9ea7-e0e0a6c50348"/>
+    <managerType typeId="017e977a-98fd-4e24-a821-514254803151" valueTypeId="8c7d41ad-8f3a-4b14-b0b7-a71cd4870e16"/>
+  </producedTypes>
+  <name>СтатусОперацииМобСУТЗ</name>
+  <synonym>
+    <key>ru</key>
+    <value>Статус операции моб.СУТЗ</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="c923ccf1-5895-453a-8209-f8f988c5f68f">
+    <name>НеДоступенДляРаботы</name>
+    <synonym>
+      <key>ru</key>
+      <value>.Не доступен для работы</value>
+    </synonym>
+    <comment>Не доступен для работы</comment>
+  </enumValues>
+  <enumValues uuid="c53b3a35-160f-4ac3-8c01-d3549962cdc9">
+    <name>ДоступенДляРаботы</name>
+    <synonym>
+      <key>ru</key>
+      <value>.Доступен для работы</value>
+    </synonym>
+    <comment>Доступен для работы</comment>
+  </enumValues>
+  <enumValues uuid="1793e046-9cfc-4ca3-aa0e-5cce62c0e58a">
+    <name>ВПроцессеОтправки</name>
+    <synonym>
+      <key>ru</key>
+      <value>.В процессе отправки</value>
+    </synonym>
+    <comment>В процессе отправки в моб.сутз</comment>
+  </enumValues>
+  <enumValues uuid="bc1fe1a8-e5c8-4bb9-a43d-b07e6c5df2b6">
+    <name>ВРаботе</name>
+    <synonym>
+      <key>ru</key>
+      <value>.В работе</value>
+    </synonym>
+    <comment>В работе</comment>
+  </enumValues>
+  <enumValues uuid="a996f55b-5594-4354-8ddf-59930f6e1c96">
+    <name>Выполнен</name>
+    <synonym>
+      <key>ru</key>
+      <value>.Выполнен</value>
+    </synonym>
+    <comment>Задание выполнено</comment>
+  </enumValues>
+  <enumValues uuid="0136c0d1-822e-4eb2-914c-8111a9cc3c62">
+    <name>ВПроцессеОтзыва</name>
+    <synonym>
+      <key>ru</key>
+      <value>.В процессе отзыва</value>
+    </synonym>
+    <comment>Задание в процессе отзыва</comment>
+  </enumValues>
+  <enumValues uuid="0264b622-9cb6-465a-b377-31f236d3baac">
+    <name>ОтозванИзРаботы</name>
+    <synonym>
+      <key>ru</key>
+      <value>.Отозван из работы</value>
+    </synonym>
+    <comment>Задание отозвано из работы</comment>
+  </enumValues>
+  <enumValues uuid="dac6116c-b265-4f74-bb95-2e907e8cef32">
+    <name>ВыполненСОшибками</name>
+    <synonym>
+      <key>ru</key>
+      <value>.Выполнен с ошибками</value>
+    </synonym>
+    <comment>Задание выполнено с ошибками</comment>
+  </enumValues>
+  <enumValues uuid="de7da7cf-ab43-41cb-bba4-285a574bdc9d">
+    <name>ОшибкаПроведения</name>
+    <synonym>
+      <key>ru</key>
+      <value>.Ошибка проведения</value>
+    </synonym>
+    <comment>Ошибка проведения документа</comment>
+  </enumValues>
+  <enumValues uuid="c3004438-2cbb-4777-972a-d3dfdedc83d9">
+    <name>НеПомещаетсяПоВысоте</name>
+    <synonym>
+      <key>ru</key>
+      <value>Не помещается по высоте</value>
+    </synonym>
+    <comment>Не помещается по высоте</comment>
+  </enumValues>
+  <enumValues uuid="e7493ef6-c272-4a6a-aa4c-8ec956a75008">
+    <name>НеХватаетТовараДляОтбора</name>
+    <synonym>
+      <key>ru</key>
+      <value>Не хватает товара для отбора</value>
+    </synonym>
+    <comment>Не хватает товара для отбора</comment>
+  </enumValues>
+</mdclass:Enum>

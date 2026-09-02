@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d56798d1-56b9-4862-9b59-3d5c55948995">
+  <producedTypes>
+    <selectionType typeId="a9405f72-116c-4a5d-9c9c-c00ffdceba4c" valueTypeId="aae5d92e-5cf1-4bec-ae21-f1dffb9f5a89"/>
+    <listType typeId="1767ea50-4668-48ee-9ba9-d0ab18e323ae" valueTypeId="ffaeccee-9a5c-4827-838c-c57c8e2215c1"/>
+    <managerType typeId="572eab3b-7b7c-46ca-a703-ea8cfa71b6d9" valueTypeId="49aafc7b-14ca-4d98-8db7-883671c662c8"/>
+    <recordSetType typeId="edd28ac5-7a55-4082-9522-934af8b57f26" valueTypeId="e4eb6d14-bc70-48f7-9879-1b5d35e35b6f"/>
+    <recordKeyType typeId="fcf2b023-d93a-4f8d-b3a5-b105fe722538" valueTypeId="e3f8649a-4304-4dc3-9d6c-d71e17990214"/>
+    <recordType typeId="abd921a5-e268-49dd-a7d2-105f545ac9a9" valueTypeId="0027aab1-ae1d-4091-bd80-7a7807a53258"/>
+    <recordManagerType typeId="0861f1be-2040-4af9-a0d1-7d2cbbbb544a" valueTypeId="b1cb5d77-b84a-401a-b5ca-1c3f53f105db"/>
+  </producedTypes>
+  <name>СтатусыДинамическогоПополнения</name>
+  <synonym>
+    <key>ru</key>
+    <value>Статусы динамического пополнения</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <defaultRecordForm>InformationRegister.СтатусыДинамическогоПополнения.Form.ФормаЗаписи</defaultRecordForm>
+  <defaultListForm>InformationRegister.СтатусыДинамическогоПополнения.Form.ФормаСписка</defaultListForm>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <enableTotalsSliceLast>true</enableTotalsSliceLast>
+  <recordPresentation>
+    <key>ru</key>
+    <value>Статус динамического пополнения</value>
+  </recordPresentation>
+  <extendedRecordPresentation>
+    <key>ru</key>
+    <value>Статус динамического пополнения</value>
+  </extendedRecordPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>Статусы динамического пополнения</value>
+  </listPresentation>
+  <extendedListPresentation>
+    <key>ru</key>
+    <value>Статусы динамического пополнения</value>
+  </extendedListPresentation>
+  <resources uuid="92b9a282-cc42-4685-a889-7d375de851a3">
+    <name>ДокПополненияДинамики</name>
+    <synonym>
+      <key>ru</key>
+      <value>Док пополнения динамики</value>
+    </synonym>
+    <type>
+      <types>DocumentRef.СпецификацияПеремещения</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <indexing>Index</indexing>
+  </resources>
+  <resources uuid="e5afe4ba-2cee-435e-bd9d-8b7c2b19e11e">
+    <name>СтатусПополненияДинамики</name>
+    <synonym>
+      <key>ru</key>
+      <value>Статус пополнения динамики</value>
+    </synonym>
+    <type>
+      <types>EnumRef.СтатусПополненияДинамики</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="90a9bd9e-b4d5-45dc-9d4a-24d53c1deedd">
+    <name>РасходныйДокумент</name>
+    <synonym>
+      <key>ru</key>
+      <value>Расходный документ</value>
+    </synonym>
+    <type>
+      <types>DocumentRef.ЗаявкаПокупателя</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <denyIncompleteValues>true</denyIncompleteValues>
+    <indexing>Index</indexing>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <forms uuid="ee00fb6b-8a14-4bd6-abf0-04bdc6a2ff93">
+    <name>ФормаЗаписи</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма записи</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="e5542df7-cfff-4875-9c40-a5f9a74a2a33">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:InformationRegister>

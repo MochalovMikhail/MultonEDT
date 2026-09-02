@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="fbee4f2d-23e6-42ef-b838-7a111899b1df">
+  <name>ВключитьЧастичноеПроведение</name>
+  <synonym>
+    <key>ru</key>
+    <value>Включить частичное проведение</value>
+  </synonym>
+  <comment>Включение частичного проведения в документах СУТЗ</comment>
+  <location>Constant.ВключитьЧастичноеПроведение</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>Document.АктПриема.TabularSection.Товары.Attribute.ЧП_Проводить</content>
+  <content>Enum.СтатусЧастичногоПроведения</content>
+</mdclass:FunctionalOption>

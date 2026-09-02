@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="cc91bca6-87d2-4bfe-9354-10a1cab3e9b8">
+  <producedTypes>
+    <objectType typeId="7bd2408e-0964-426f-9d64-651fc57d38dd" valueTypeId="7e79903d-7afc-4cba-84dc-b138a898b2fa"/>
+    <managerType typeId="0c0090c7-eefc-4e4c-bfa6-70bc3cd8de80" valueTypeId="bcbae475-4f1c-48d2-8be6-76fbfdf9d33e"/>
+  </producedTypes>
+  <name>ОбменСМобилкой</name>
+  <synonym>
+    <key>ru</key>
+    <value>Работа с мобильным приложением</value>
+  </synonym>
+  <comment>Работа с мобильным приложением</comment>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>DataProcessor.ОбменСМобилкой.Form.ФормаВыбораПараметров</defaultForm>
+  <forms uuid="eb403c99-13cd-4013-a645-e2e07b832c8e">
+    <name>ФормаВыбораПараметров</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма выбора параметров</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <extendedPresentation>
+      <key>ru</key>
+      <value>Отправка в моб.СУТЗ</value>
+    </extendedPresentation>
+  </forms>
+</mdclass:DataProcessor>

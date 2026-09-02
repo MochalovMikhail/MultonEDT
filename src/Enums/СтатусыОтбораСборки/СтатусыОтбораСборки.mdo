@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a2703d9a-ec63-48ef-ab55-1402b5208614">
+  <producedTypes>
+    <refType typeId="e132f863-210e-4517-b62c-e153df3bd788" valueTypeId="27d774bd-8b0f-42e5-8ce6-a99f9f68532e"/>
+    <listType typeId="cc44732d-bd1d-420a-acd0-c6cd7b17bf96" valueTypeId="6a4bf103-bad0-4db9-8250-a13cd03fae3f"/>
+    <managerType typeId="1eceb7f7-6cfd-4e52-8e89-bb87772e3157" valueTypeId="d2ca9318-c8d2-4a24-848b-6296a25d4adb"/>
+  </producedTypes>
+  <name>СтатусыОтбораСборки</name>
+  <synonym>
+    <key>ru</key>
+    <value>Статусы отбора сборки</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="32422dfd-4417-4f78-ae4d-a4889167f6a9">
+    <name>АнализНеВыполнен</name>
+    <synonym>
+      <key>ru</key>
+      <value>Анализ не выполнен</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="bd7c9d45-3106-4ff2-bbf0-831ec1468442">
+    <name>НетСборки</name>
+    <synonym>
+      <key>ru</key>
+      <value>В документе нет сборки</value>
+    </synonym>
+    <comment>В документе нет сборки</comment>
+  </enumValues>
+  <enumValues uuid="2452b2a2-e25d-44a2-b865-101e0a3ff946">
+    <name>СборкаНеСформирована</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сборка не сформирована</value>
+    </synonym>
+    <comment>Сборка в документе есть, пока не созданы ОЛ</comment>
+  </enumValues>
+  <enumValues uuid="1e56f88f-73df-4bee-b9ed-1c1b58e05a6d">
+    <name>СборкаСформирована</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сборка сформирована</value>
+    </synonym>
+    <comment>Сборка в документе есть, она полностью сформирована, но не отобрана</comment>
+  </enumValues>
+  <enumValues uuid="83ab723c-bf96-4f58-979c-c7c6e636e555">
+    <name>СборкаОтобрана</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сборка отобрана</value>
+    </synonym>
+    <comment>Сборка в документе есть, она полностью отобрана</comment>
+  </enumValues>
+  <enumValues uuid="b868448a-9355-4432-9ace-7c120f2fdcab">
+    <name>СборкаСформированаЧастично</name>
+    <synonym>
+      <key>ru</key>
+      <value>Частичная сборка</value>
+    </synonym>
+    <comment>Сборка в документе есть, она частично отобрана</comment>
+  </enumValues>
+</mdclass:Enum>

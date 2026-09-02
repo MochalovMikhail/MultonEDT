@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="1c7ef0a8-00b2-4911-87e3-3522266d90bd">
+  <producedTypes>
+    <managerType typeId="3c09d8e5-59bb-4c48-994d-b218e8ea5f7b" valueTypeId="7865a448-da4c-453b-a078-b82b5879a787"/>
+    <valueManagerType typeId="e84a281b-a79c-49a4-b31c-578f51e420be" valueTypeId="9bf76933-aedf-4dd8-a01e-422258a53080"/>
+    <valueKeyType typeId="cba0d653-7f05-451e-a0ca-5c110a70b8c5" valueTypeId="833a5c9a-429f-4bb7-8840-50c910674e4e"/>
+  </producedTypes>
+  <name>РазрешитьРаботуСДвижениемПоСкладу</name>
+  <synonym>
+    <key>ru</key>
+    <value>Разрешить работу с документом &quot;Движение по складу&quot;</value>
+  </synonym>
+  <comment>Включает механизм работы с документом &quot;Движение по складу&quot;</comment>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c19b769e-d3f8-4d73-b5e9-63f3fd4bea44">
+  <name>РасчетУслугОХ</name>
+  <synonym>
+    <key>ru</key>
+    <value>Расчет услуг ОХ</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>InformationRegister.ПравилаРасчетаУслугОХ</content>
+  <parentSubsystem>Subsystem.СправочнаяИнформация.Subsystem.Логистика</parentSubsystem>
+</mdclass:Subsystem>

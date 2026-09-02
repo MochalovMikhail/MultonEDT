@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DefinedType xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="cdef5df6-f3a1-4950-b197-4f375914f885">
+  <producedTypes>
+    <containerType typeId="d1afa1a2-4abd-4a1b-82cc-2f3def9fedbe" valueTypeId="ed4788ec-70ab-436c-8f91-8d86683c8bc5"/>
+  </producedTypes>
+  <name>ОбъектСДополнительнымиКомандами</name>
+  <synonym>
+    <key>ru</key>
+    <value>Объект с дополнительными командами</value>
+  </synonym>
+  <type>
+    <types>DocumentRef.УправленческийОстаток</types>
+    <types>DocumentRef.ЗаказПоставщику</types>
+    <types>DocumentRef.ВозвратТоваровОтПокупателя</types>
+    <types>DocumentRef.ПереводВКарантин</types>
+    <types>DocumentRef.УпаковкаМастерКороба</types>
+    <types>DocumentRef.ТребованиеНаРазгрузку</types>
+    <types>DocumentRef.ПересчетСклада</types>
+    <types>DocumentRef.СозданиеКомплекта</types>
+    <types>DocumentRef.ТранспортныйЛист</types>
+    <types>DocumentRef.ЗаявкаПокупателя</types>
+    <types>DocumentRef.ВозвратПересортицы</types>
+    <types>DocumentRef.СпецификацияПрихода</types>
+    <types>CatalogRef.ПаллетныеЭтикетки</types>
+    <types>DocumentRef.ВнутреннийЗаказ</types>
+    <types>DocumentRef.СписаниеТМЦ</types>
+    <types>DocumentRef.ЗаявкаНаФасовку</types>
+    <types>DocumentRef.ПереводВБрак</types>
+    <types>DocumentRef.ОтгрузочныйЛистПоТоварам</types>
+    <types>DocumentRef.СпецификацияПеремещения</types>
+    <types>DocumentRef.УпаковкаЗаказа</types>
+    <types>DocumentRef.МаршрутныйЛист</types>
+    <types>DocumentRef.ВыводИзКарантина</types>
+    <types>DocumentRef.ДвижениеПоСкладу</types>
+    <types>DocumentRef.КорректировкаДинамики</types>
+    <types>DocumentRef.ОприходованиеТМЦ</types>
+    <types>DocumentRef.АктПриема</types>
+    <types>DocumentRef.ПроверкаЗаказа</types>
+    <types>DocumentRef.КомплектацияНоменклатуры</types>
+    <types>DocumentRef.ПриходнаяНакладная</types>
+    <types>DocumentRef.ОтгрузочныйЛист</types>
+    <types>CatalogRef.ИдентификаторыОбъектовМетаданных</types>
+    <types>CatalogRef.Контрагенты</types>
+    <types>DocumentRef.ВозвратТоваровПоставщику</types>
+    <types>DocumentRef.СпецификацияРасхода</types>
+  </type>
+</mdclass:DefinedType>

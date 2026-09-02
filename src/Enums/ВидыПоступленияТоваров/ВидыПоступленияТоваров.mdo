@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c269088d-24e2-41b6-a2d8-022a94fa183b">
+  <producedTypes>
+    <refType typeId="840b945f-6434-4848-8ca8-6cc0d7d746da" valueTypeId="94b33d88-40fa-4f2f-a632-0b9c91b0ea0b"/>
+    <listType typeId="958bb585-6eb8-48c0-89ef-5f08b9be5cea" valueTypeId="d6cbdc01-acc8-4d4a-b1e9-a484933f9bc8"/>
+    <managerType typeId="97635d53-33d3-48a2-8a6b-d50fdf815c87" valueTypeId="ac707b77-dc2d-4743-b85e-07c406a35bf3"/>
+  </producedTypes>
+  <name>ВидыПоступленияТоваров</name>
+  <synonym>
+    <key>ru</key>
+    <value>Виды поступления товаров</value>
+  </synonym>
+  <comment>(Общ)</comment>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="d66a6b99-06a1-429b-a60b-9418c032bf02">
+    <name>НаСклад</name>
+    <synonym>
+      <key>ru</key>
+      <value>На склад</value>
+    </synonym>
+    <comment>(Общ) Поступление на склад</comment>
+  </enumValues>
+  <enumValues uuid="61be4011-cbca-46c6-b1c9-c5d6896b6cc6">
+    <name>ПоОрдеру</name>
+    <synonym>
+      <key>ru</key>
+      <value>По ордеру</value>
+    </synonym>
+    <comment>(Упр) Поступление по приходному ордеру</comment>
+  </enumValues>
+</mdclass:Enum>

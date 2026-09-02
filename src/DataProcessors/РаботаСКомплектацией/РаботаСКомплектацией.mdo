@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="5f47f2fc-86a2-4662-b5b8-81c44cbd930c">
+  <producedTypes>
+    <objectType typeId="33574e1f-71ba-4268-af34-ed55d0ddd347" valueTypeId="9039ab22-24df-4857-925f-954b9cc3c9fe"/>
+    <managerType typeId="d7612a8a-aa76-4a47-a462-5cad4a3deb0e" valueTypeId="6bb97665-d0bb-41d4-bc1a-b0ef50f3201c"/>
+  </producedTypes>
+  <name>РаботаСКомплектацией</name>
+  <synonym>
+    <key>ru</key>
+    <value>Работа с комплектацией</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>DataProcessor.РаботаСКомплектацией.Form.ФормаКомплектацияОтбор</defaultForm>
+  <tabularSections uuid="24794c1d-a4ed-4f3c-9197-2b9b3836f805">
+    <producedTypes>
+      <objectType typeId="ad1b9c7c-837d-49fd-be5f-312ff25d2b37" valueTypeId="7a991579-8c2d-4336-9f40-9ac6f889355d"/>
+      <rowType typeId="6e7ece24-a10a-468a-bacb-8ab226055c11" valueTypeId="5ac5bad6-4d9a-4e46-b1cc-6f8dc1ead930"/>
+    </producedTypes>
+    <name>ТоварыКомплекты</name>
+    <synonym>
+      <key>ru</key>
+      <value>Товары комплекты</value>
+    </synonym>
+    <attributes uuid="790f83b8-79e0-4fdd-9527-096ffe80fdc5">
+      <name>ТоварКомплект</name>
+      <synonym>
+        <key>ru</key>
+        <value>Товар комплект</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.Номенклатура</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:UndefinedValue"/>
+    </attributes>
+    <attributes uuid="ba8261d3-d3d5-400d-954f-ddba99508b65">
+      <name>КоличествоКнижное</name>
+      <synonym>
+        <key>ru</key>
+        <value>Количество книжное</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>10</precision>
+          <nonNegative>true</nonNegative>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:UndefinedValue"/>
+    </attributes>
+    <attributes uuid="06a71b8b-78b4-47da-87fd-f27817fa196e">
+      <name>КоличествоФакт</name>
+      <synonym>
+        <key>ru</key>
+        <value>Количество факт</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>10</precision>
+          <nonNegative>true</nonNegative>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:UndefinedValue"/>
+    </attributes>
+    <attributes uuid="cb2f38c5-a0ac-4712-be31-8c4df658ce3e">
+      <name>Разница</name>
+      <synonym>
+        <key>ru</key>
+        <value>Разница</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>10</precision>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:UndefinedValue"/>
+    </attributes>
+  </tabularSections>
+  <tabularSections uuid="a7558729-be1b-4b2c-a544-3990a904a738">
+    <producedTypes>
+      <objectType typeId="85af31fb-e465-455f-86e7-a18ff2506a95" valueTypeId="c1652b43-4bc3-4bab-92ab-5c2365123fcc"/>
+      <rowType typeId="3d1bd9b9-0a2a-46da-8d47-00725a464078" valueTypeId="3ba1a906-6705-49c9-89d6-7c416d568da0"/>
+    </producedTypes>
+    <name>ТоварыКомплектация</name>
+    <synonym>
+      <key>ru</key>
+      <value>Товары комплектация</value>
+    </synonym>
+    <standardAttributes>
+      <dataHistory>Use</dataHistory>
+      <name>LineNumber</name>
+      <fillValue xsi:type="core:UndefinedValue"/>
+      <fullTextSearch>Use</fullTextSearch>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+    </standardAttributes>
+    <attributes uuid="d842c72c-e716-439d-a35a-5192ce7528f8">
+      <name>Товар</name>
+      <synonym>
+        <key>ru</key>
+        <value>Товар</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.Номенклатура</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:UndefinedValue"/>
+    </attributes>
+    <attributes uuid="fcabb9e8-bfab-41d2-92df-03b3a5026e9d">
+      <name>КоличествоКнижное</name>
+      <synonym>
+        <key>ru</key>
+        <value>Количество книжное</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>10</precision>
+          <nonNegative>true</nonNegative>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:UndefinedValue"/>
+    </attributes>
+    <attributes uuid="4646da1b-f335-42b7-938b-4eda7c834d42">
+      <name>КоличествоФакт</name>
+      <synonym>
+        <key>ru</key>
+        <value>Количество факт</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>10</precision>
+          <nonNegative>true</nonNegative>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:UndefinedValue"/>
+    </attributes>
+    <attributes uuid="a346a403-a50d-4663-8897-653c31998f0b">
+      <name>Разница</name>
+      <synonym>
+        <key>ru</key>
+        <value>Разница</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>10</precision>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:UndefinedValue"/>
+    </attributes>
+    <attributes uuid="b1a77279-76e4-423d-9c18-bc9e14c99c5d">
+      <name>Норматив</name>
+      <synonym>
+        <key>ru</key>
+        <value>Норматив</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>10</precision>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:UndefinedValue"/>
+    </attributes>
+    <attributes uuid="c7d5ed76-7905-479f-a16e-18fcc527f6ed">
+      <name>ТоварКомплект</name>
+      <synonym>
+        <key>ru</key>
+        <value>Товар комплект</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.Номенклатура</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:UndefinedValue"/>
+    </attributes>
+    <attributes uuid="134f7404-c340-4cbc-9b7f-da49f726bc3b">
+      <name>ТоварВладелец</name>
+      <synonym>
+        <key>ru</key>
+        <value>Товар владелец</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.Номенклатура</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:UndefinedValue"/>
+    </attributes>
+  </tabularSections>
+  <forms uuid="44c27c90-b5d3-4aac-9160-b417cbd5b198">
+    <name>ФормаКомплектацияОтбор</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма комплектация отбор</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <commands uuid="9795b346-fea9-44a6-836c-0ef1e95ac3e7">
+    <name>РаботаСКомплектацией</name>
+    <synonym>
+      <key>ru</key>
+      <value>Работа с комплектацией</value>
+    </synonym>
+    <group>FormNavigationPanelImportant</group>
+    <commandParameterType>
+      <types>DocumentRef.ТранспортныйЛист</types>
+      <types>DocumentRef.ЗаявкаПокупателя</types>
+    </commandParameterType>
+    <representation>Auto</representation>
+  </commands>
+</mdclass:DataProcessor>

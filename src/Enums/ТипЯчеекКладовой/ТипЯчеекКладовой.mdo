@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="360c8b6a-1dbb-4531-ab79-b7cc9dafd90c">
+  <producedTypes>
+    <refType typeId="405e3d2e-fb4b-4f4a-b397-5b4a06fefac2" valueTypeId="df015e8f-26c9-4bf4-b9fb-7ac1d7606965"/>
+    <listType typeId="018fba16-9638-4ba2-a2a2-b4ff70ea42d5" valueTypeId="0df72bcc-d4f5-4e51-9c42-d776b9a6a749"/>
+    <managerType typeId="2b75dd20-ca37-4214-b439-3206507ef138" valueTypeId="6222562d-2695-4729-b3ee-03b69bbe6c7a"/>
+  </producedTypes>
+  <name>ТипЯчеекКладовой</name>
+  <synonym>
+    <key>ru</key>
+    <value>Тип ячеек кладовой</value>
+  </synonym>
+  <comment>Тип ячеек кладовой</comment>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="7d8f9295-f2eb-44af-9659-f29829a77c24">
+    <name>Целые</name>
+    <synonym>
+      <key>ru</key>
+      <value>Целые</value>
+    </synonym>
+    <comment>Целые паллето-места</comment>
+  </enumValues>
+  <enumValues uuid="3cf0e30c-baa4-4d9d-9a20-b629e6eabd9b">
+    <name>Половины</name>
+    <synonym>
+      <key>ru</key>
+      <value>Половины</value>
+    </synonym>
+    <comment>Деление на половины паллета</comment>
+  </enumValues>
+  <enumValues uuid="830c2f52-37ac-45bc-9811-b0241a3a16bd">
+    <name>Множественное</name>
+    <synonym>
+      <key>ru</key>
+      <value>Множественное</value>
+    </synonym>
+    <comment>Множественное хранение в ячейке</comment>
+  </enumValues>
+</mdclass:Enum>

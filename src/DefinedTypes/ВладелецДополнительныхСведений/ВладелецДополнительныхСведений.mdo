@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DefinedType xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d3a1d247-8f4a-45af-9861-7e313a100209">
+  <producedTypes>
+    <containerType typeId="2da879f6-1141-480b-b647-fdf6698f8aba" valueTypeId="2fb0cc68-a5c8-4902-9bc9-4adbdf1b6d1a"/>
+  </producedTypes>
+  <name>ВладелецДополнительныхСведений</name>
+  <synonym>
+    <key>ru</key>
+    <value>Владелец дополнительных сведений</value>
+  </synonym>
+  <type>
+    <types>DocumentRef.ЗаказПоставщику</types>
+    <types>DocumentRef.ВозвратТоваровОтПокупателя</types>
+    <types>CatalogRef.Номенклатура</types>
+    <types>DocumentRef.ТребованиеНаРазгрузку</types>
+    <types>DocumentRef.ПересчетСклада</types>
+    <types>DocumentRef.ТранспортныйЛист</types>
+    <types>CatalogRef.ПапкиФайлов</types>
+    <types>CatalogRef.ВнешниеПользователи</types>
+    <types>DocumentRef.ЗаявкаПокупателя</types>
+    <types>DocumentRef.ВозвратПересортицы</types>
+    <types>DocumentRef.СпецификацияПрихода</types>
+    <types>CatalogRef.ПаллетныеЭтикетки</types>
+    <types>DocumentRef.АктНесоответствия</types>
+    <types>DocumentRef.ВнутреннийЗаказ</types>
+    <types>DocumentRef.ОтгрузочныйЛистПоТоварам</types>
+    <types>DocumentRef.СпецификацияПеремещения</types>
+    <types>CatalogRef.Файлы</types>
+    <types>DocumentRef.МаршрутныйЛист</types>
+    <types>DocumentRef.ДвижениеПоСкладу</types>
+    <types>DocumentRef.КорректировкаДинамики</types>
+    <types>CatalogRef.Логистика</types>
+    <types>DocumentRef.АктПриема</types>
+    <types>DocumentRef.ПроверкаЗаказа</types>
+    <types>DocumentRef.ПриходнаяНакладная</types>
+    <types>CatalogRef.Пользователи</types>
+    <types>DocumentRef.ОтгрузочныйЛист</types>
+    <types>CatalogRef.Кладовые</types>
+    <types>CatalogRef.Контрагенты</types>
+    <types>DocumentRef.СпецификацияРасхода</types>
+    <types>CatalogRef.ОперацииСклада</types>
+  </type>
+</mdclass:DefinedType>

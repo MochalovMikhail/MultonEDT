@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="516e6d20-4ed1-497f-9dc0-afbceb59fd88">
+  <producedTypes>
+    <selectionType typeId="0e601b8a-1304-409b-bbca-0d79b8363b9a" valueTypeId="e6580ce2-4d81-4573-a257-a3d213a004a4"/>
+    <listType typeId="bbe58052-554e-4976-9967-4312d40bdb23" valueTypeId="ab0357c8-ae7a-413e-ae11-241677c388df"/>
+    <managerType typeId="446b566e-efb5-4366-b4f5-d0706fad94b5" valueTypeId="5f9f5d11-6a13-4bb1-804c-a3d1b1210c78"/>
+    <recordSetType typeId="d1c3173c-871c-4e04-89ec-ce0f39afa01e" valueTypeId="7b4cd1a8-efec-45ee-9453-09afddf8ba1d"/>
+    <recordKeyType typeId="5b512650-63c6-44ac-9215-4638e50bf728" valueTypeId="b856e56e-367b-4f04-b911-9e07990f6e5d"/>
+    <recordType typeId="6d7ae999-0c9c-4b25-b7f4-1c2a58268783" valueTypeId="11acae8f-8cc0-42ef-a0b1-1267d54544cf"/>
+    <recordManagerType typeId="84c10c30-b780-4ad4-98d4-96573e30b696" valueTypeId="ae4e2b66-ac75-4eec-baaa-b23e93d1622e"/>
+  </producedTypes>
+  <name>ПиктограммыДокументов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Пиктограммы документов</value>
+  </synonym>
+  <editType>InDialog</editType>
+  <defaultRecordForm>InformationRegister.ПиктограммыДокументов.Form.ФормаЗаписи</defaultRecordForm>
+  <defaultListForm>InformationRegister.ПиктограммыДокументов.Form.ФормаСписка</defaultListForm>
+  <informationRegisterPeriodicity>Second</informationRegisterPeriodicity>
+  <mainFilterOnPeriod>true</mainFilterOnPeriod>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <recordPresentation>
+    <key>ru</key>
+    <value>Пиктограмма документа</value>
+  </recordPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>Пиктограммы документов</value>
+  </listPresentation>
+  <resources uuid="1fa33ea1-08a0-4bcb-ab44-cfe8194fa368">
+    <name>ПервыйЗнак</name>
+    <synonym>
+      <key>ru</key>
+      <value>Первый знак</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>3</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="bb9846e5-e4c4-47f1-aae8-a6fe861d973f">
+    <name>ВторойЗнак</name>
+    <synonym>
+      <key>ru</key>
+      <value>Второй знак</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>3</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="3d7d011e-2c95-49a3-86c3-77d6d3e99b7d">
+    <name>ТретийЗнак</name>
+    <synonym>
+      <key>ru</key>
+      <value>Третий знак</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>3</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="e36327f1-1913-408c-8f3f-5b1ff2fe4a1f">
+    <name>ЧетвертыйЗнак</name>
+    <synonym>
+      <key>ru</key>
+      <value>Четвертый знак</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>3</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="5594e52a-ef5c-491a-aca7-f0b0db0e68cd">
+    <name>ПятыйЗнак</name>
+    <synonym>
+      <key>ru</key>
+      <value>Пятый знак</value>
+    </synonym>
+    <comment>Хранит статус выгрузки документа в SAP. Описание статусов выгрузк см в подсказке.</comment>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>3</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>1 - поставлен в очередь выгрузки в SAP;
+2 - перенесен в базу обмена с SAP
+3 - успешно передан в SAP</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="406a9200-9896-48c2-8501-6a75902d2f37">
+    <name>ШестойЗнак</name>
+    <synonym>
+      <key>ru</key>
+      <value>Шестой знак</value>
+    </synonym>
+    <comment>Признак маркировки товара</comment>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>3</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="594b42df-1d8c-4be9-92f6-87593173d0d7">
+    <name>Документ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Документ</value>
+    </synonym>
+    <type>
+      <types>DocumentRef</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <forms uuid="27edf825-4554-4103-88da-133265d79881">
+    <name>ФормаЗаписи</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма записи</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="cbe91a66-1610-4775-abf5-4315ab49ecc0">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="0332275c-0c3c-4b08-9076-3b5916cc8923">
+    <name>ФормаНабораЗаписей</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма набора записей</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <commands uuid="672e8a91-4220-4114-b9fa-77f9413dd487">
+    <name>ПиктограммыДокументов</name>
+    <synonym>
+      <key>ru</key>
+      <value>Пиктограммы документов</value>
+    </synonym>
+    <group>CommandGroup.Информация</group>
+    <representation>Auto</representation>
+  </commands>
+</mdclass:InformationRegister>

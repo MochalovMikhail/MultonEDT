@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="15eab691-e1ac-4ff5-8742-60185542b4a3">
+  <producedTypes>
+    <refType typeId="524d7e41-1d5b-4f1e-bdcf-50991899cab2" valueTypeId="5b2eb747-2883-404f-a196-3ec2e73a969b"/>
+    <listType typeId="d8935713-1eba-4696-9786-636341935379" valueTypeId="1ce03069-aaa0-4c4e-a482-feb5a3e2b2b9"/>
+    <managerType typeId="09bd1111-96a2-4e33-8c48-7010426f2e3a" valueTypeId="464e8607-78e9-48ba-a2d9-a546a0388dbe"/>
+  </producedTypes>
+  <name>НаправленияПриходаТовара</name>
+  <synonym>
+    <key>ru</key>
+    <value>Направления прихода товара</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="fae39457-deef-4836-9655-957c4668e3b6">
+    <name>ПриходСМашины</name>
+    <synonym>
+      <key>ru</key>
+      <value>Приход из машины</value>
+    </synonym>
+    <comment>приход из машины</comment>
+  </enumValues>
+  <enumValues uuid="21d08e97-9d64-4b85-b2e2-b82b382e6fb2">
+    <name>ПриходИзПроизводства</name>
+    <synonym>
+      <key>ru</key>
+      <value>Приход из производства</value>
+    </synonym>
+    <comment>Приход из производства</comment>
+  </enumValues>
+</mdclass:Enum>

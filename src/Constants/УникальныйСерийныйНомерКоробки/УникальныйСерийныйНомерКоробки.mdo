@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e4cededa-153f-4cc7-a364-1e30847edfb0">
+  <producedTypes>
+    <managerType typeId="524455ea-d6ea-4d35-af57-ba50b45bbb0c" valueTypeId="1048ec47-8808-493c-81e8-241b45e48b58"/>
+    <valueManagerType typeId="2fe04650-5209-4d7f-84c4-103550c45988" valueTypeId="daed8c93-c90c-43b8-b6c7-3a226b96f92a"/>
+    <valueKeyType typeId="ca5ef388-c2ea-4732-818a-fe3ffc962936" valueTypeId="5b723f4e-13eb-491b-baaf-85eafe88fca0"/>
+  </producedTypes>
+  <name>УникальныйСерийныйНомерКоробки</name>
+  <synonym>
+    <key>ru</key>
+    <value>Уникальный серийный номер коробки</value>
+  </synonym>
+  <type>
+    <types>Number</types>
+    <numberQualifiers>
+      <precision>10</precision>
+      <nonNegative>true</nonNegative>
+    </numberQualifiers>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

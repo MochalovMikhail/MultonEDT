@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="3dc41613-974c-4370-9381-75b197724a04">
+  <producedTypes>
+    <objectType typeId="c5a5d56e-e050-4982-88a5-1de255159e42" valueTypeId="7217e2fb-0d49-4df9-b47b-f19e0f72bbb4"/>
+    <managerType typeId="b3371145-8a01-4b9c-a5aa-c11f2eb9a86f" valueTypeId="212d8a20-cbb7-4b3b-bf1f-9508db861aed"/>
+  </producedTypes>
+  <name>КартаРаботыСмены</name>
+  <synonym>
+    <key>ru</key>
+    <value>Карта работы смены</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>Report.КартаРаботыСмены.Form.ФормаОтчета</defaultForm>
+  <mainDataCompositionSchema>Report.КартаРаботыСмены.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <forms uuid="c29fe388-5736-44fd-b07b-117ce9e21639">
+    <name>ФормаОтчета</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <templates uuid="69685bbf-4c0a-4c82-9ad8-637a42feed7b">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

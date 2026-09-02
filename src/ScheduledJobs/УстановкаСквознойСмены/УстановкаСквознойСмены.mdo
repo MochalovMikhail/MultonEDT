@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:ScheduledJob xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f1ee9a66-fd6c-480d-9b9b-0da040c810d9">
+  <name>УстановкаСквознойСмены</name>
+  <synonym>
+    <key>ru</key>
+    <value>Установка сквозной смены</value>
+  </synonym>
+  <methodName>CommonModule.омВызовРегламентногоЗадания.УстановитьНомерСквознойСмены</methodName>
+  <use>true</use>
+  <restartCountOnFailure>3</restartCountOnFailure>
+  <restartIntervalOnFailure>10</restartIntervalOnFailure>
+</mdclass:ScheduledJob>

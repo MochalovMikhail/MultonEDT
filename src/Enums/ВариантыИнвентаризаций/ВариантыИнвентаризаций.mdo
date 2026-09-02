@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ee759aa2-9de1-4df9-a2b6-37f47a184c61">
+  <producedTypes>
+    <refType typeId="fafca355-a2ac-48fc-92db-6e2b216126fa" valueTypeId="5ce50b25-2e70-4836-8669-be91cae0efab"/>
+    <listType typeId="37795a88-a3f5-4f5f-9d95-fa26223137d5" valueTypeId="8e53ccee-9ecc-4912-983f-899d7a8afee7"/>
+    <managerType typeId="36897117-01ad-4f6d-b7c2-d8840327e085" valueTypeId="8d9617c1-c631-4ee7-b4b1-8802dd7952b9"/>
+  </producedTypes>
+  <name>ВариантыИнвентаризаций</name>
+  <synonym>
+    <key>ru</key>
+    <value>Варианты инвентаризаций</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <defaultListForm>Enum.ВариантыИнвентаризаций.Form.ФормаСписка</defaultListForm>
+  <defaultChoiceForm>Enum.ВариантыИнвентаризаций.Form.ФормаВыбора</defaultChoiceForm>
+  <enumValues uuid="26e436f9-cbc4-4ed9-a028-85099aa2069a">
+    <name>ОстатокПоСкладу</name>
+    <synonym>
+      <key>ru</key>
+      <value>Остаток по складу</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="48b8290d-d217-454f-95af-6c1ef6577a04">
+    <name>УправленческийОстаток</name>
+    <synonym>
+      <key>ru</key>
+      <value>Управленческий остаток</value>
+    </synonym>
+    <comment>Пополнение, если в отправителе не остается остатка</comment>
+  </enumValues>
+  <enumValues uuid="346537ef-e5f7-4713-9a69-7c0cab041c46">
+    <name>ПоСкладуИУправленческий</name>
+    <synonym>
+      <key>ru</key>
+      <value>По складу и управленческий</value>
+    </synonym>
+    <comment>Пополнение по списку товаров</comment>
+  </enumValues>
+  <forms uuid="00af9903-7906-4c5f-8133-b6beeb8e662a">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="ddb89a86-c2eb-4743-99b7-6563fba2643c">
+    <name>ФормаВыбора</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма выбора</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:Enum>

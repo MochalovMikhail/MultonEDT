@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e09f95b8-2287-468a-87c1-c8e03a7958a7">
+  <producedTypes>
+    <refType typeId="4fa3a8a4-811e-4679-b87d-cce685c0a90f" valueTypeId="cbb388f1-580a-4230-b1d2-43c81cc560dd"/>
+    <listType typeId="ad19916a-894a-4e76-871e-ecc70b6aa280" valueTypeId="5a1e0997-065a-41c1-b163-e058ef3b7e26"/>
+    <managerType typeId="41195c90-feaf-4559-a7e6-d2649388a854" valueTypeId="f5447eb6-f118-4dbd-9e34-7f441861ba68"/>
+  </producedTypes>
+  <name>СпособыВызоваДополнительныхОбработок</name>
+  <synonym>
+    <key>ru</key>
+    <value>Способы вызова дополнительных обработок</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="c1d60576-2709-406a-b99a-81c94d35644c">
+    <name>ВызовКлиентскогоМетода</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вызов клиентского метода</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="2a423bd1-7b73-4fa1-bfb3-7418b66ec4f3">
+    <name>ВызовСерверногоМетода</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вызов серверного метода</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="93f49e9e-1db4-4713-923f-3cfea9996b41">
+    <name>ЗаполнениеФормы</name>
+    <synonym>
+      <key>ru</key>
+      <value>Заполнение формы</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="f2cd16a2-cf5b-48d9-8e6a-4262c2a194c7">
+    <name>ОткрытиеФормы</name>
+    <synonym>
+      <key>ru</key>
+      <value>Открытие формы</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="f90b8d27-4f4b-4636-a48e-ef3d36d4316a">
+    <name>СценарийВБезопасномРежиме</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сценарий в безопасном режиме</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="71b7938d-8809-4f94-917b-97ccf6bb5977">
+    <name>ЗагрузкаДанныхИзФайла</name>
+    <synonym>
+      <key>ru</key>
+      <value>Загрузка данных из файла</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

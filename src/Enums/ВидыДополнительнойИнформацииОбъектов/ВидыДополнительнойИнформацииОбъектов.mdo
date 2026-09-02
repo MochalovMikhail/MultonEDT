@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="cef735d1-d3a3-46b2-9d19-e87777b70f61">
+  <producedTypes>
+    <refType typeId="f1390b1e-2042-42c6-a836-eeedd6e74a7d" valueTypeId="f97c0f9f-4ac4-49a7-a22d-40d4a9848819"/>
+    <listType typeId="bda8e8d0-5f38-4881-a88b-4ebd4c733904" valueTypeId="b79b71a8-64b7-439c-958f-d553fb5983fc"/>
+    <managerType typeId="4ea0915e-2cd3-4868-860d-01a097388099" valueTypeId="447814a7-69e2-4129-9f54-eeeb92382afd"/>
+  </producedTypes>
+  <name>ВидыДополнительнойИнформацииОбъектов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Виды дополнительной информации объектов</value>
+  </synonym>
+  <comment>(Общ)</comment>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="10ae957f-a7f4-4548-baa6-febdc1b46032">
+    <name>Файл</name>
+    <synonym>
+      <key>ru</key>
+      <value>Файл</value>
+    </synonym>
+    <comment>(Общ)</comment>
+  </enumValues>
+  <enumValues uuid="405be54a-18f6-4059-8f17-4f5f8f807a46">
+    <name>Изображение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Изображение</value>
+    </synonym>
+    <comment>(Общ)</comment>
+  </enumValues>
+  <enumValues uuid="be749215-94b1-4136-89b2-84524282f928">
+    <name>атл_ВнешнийФайл</name>
+    <synonym>
+      <key>ru</key>
+      <value>Внешний файл</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="564f3087-e271-4e0a-b499-5af2d4eeb435">
+    <name>атл_ВнешнееИзображение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Внешнее изображение</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

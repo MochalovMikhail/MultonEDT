@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4d16a7d7-5c71-4108-b9d7-233d5263b449">
+  <producedTypes>
+    <selectionType typeId="b81f335e-a439-4751-9aa1-b0019d1befa8" valueTypeId="1a9638f6-0d05-46d1-9a7c-5c4382e1f338"/>
+    <listType typeId="b1f70ab3-ee34-4409-aee1-57c647ce815f" valueTypeId="8aabf58f-e311-420d-b0b2-a8d724d00636"/>
+    <managerType typeId="4f22333e-2a0c-4370-9c95-e7de0650a9f9" valueTypeId="67bd5631-cf8b-41d9-b09b-3913ede19ca2"/>
+    <recordSetType typeId="ba5a4987-47d1-42b1-9c6c-0b4b42594952" valueTypeId="312ab9f7-34c0-4622-b72e-4d411c81398b"/>
+    <recordKeyType typeId="812a2fee-7db0-484e-8b1b-82cb1039ade4" valueTypeId="d228f08d-739a-474f-8b43-9ec0417ff574"/>
+    <recordType typeId="6b797217-aeb0-4c4f-8e2a-4a11abfede12" valueTypeId="6b5c4f30-d535-48dd-8e11-94439f387fe1"/>
+    <recordManagerType typeId="4b8deafb-40cc-4c6c-86f9-4b8f2b80493b" valueTypeId="e7949f25-48b1-44fe-b1ab-c1c99636a960"/>
+  </producedTypes>
+  <name>УникальныеСчетчикиОрганизаций</name>
+  <synonym>
+    <key>ru</key>
+    <value>Уникальные счетчики организаций</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <defaultRecordForm>InformationRegister.УникальныеСчетчикиОрганизаций.Form.ФормаЗаписи</defaultRecordForm>
+  <defaultListForm>InformationRegister.УникальныеСчетчикиОрганизаций.Form.ФормаСписка</defaultListForm>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="cd191d51-6228-4513-83b4-b0d1565dc289">
+    <name>Счетчик</name>
+    <synonym>
+      <key>ru</key>
+      <value>Счетчик</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="c62f610d-59de-4ac4-b20d-cc2951fb12f1">
+    <name>Организация</name>
+    <synonym>
+      <key>ru</key>
+      <value>Организация</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Организации</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <indexing>Index</indexing>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="1ac39af3-c15d-4d9f-8ecc-90cf5f2bcf55">
+    <name>КодСчетчика</name>
+    <synonym>
+      <key>ru</key>
+      <value>Код счетчика</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>20</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue">
+      <value>          </value>
+    </fillValue>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <forms uuid="9d14123e-427a-4171-834f-ba9ac4180e69">
+    <name>ФормаЗаписи</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма записи</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="f648b9b0-0597-4f3b-88f7-660db4ccab31">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:InformationRegister>

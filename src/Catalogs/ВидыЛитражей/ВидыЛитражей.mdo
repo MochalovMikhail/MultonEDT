@@ -1,0 +1,295 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d3edfefc-fa02-43a2-9cf7-56a3141b63d5">
+  <producedTypes>
+    <objectType typeId="48682dcd-8b51-4aff-8097-f4a6c050a381" valueTypeId="194a4ee6-870f-4b69-bc0e-ff65031112d8"/>
+    <refType typeId="ea215da3-5df1-4f42-8d78-e06100c1c1b1" valueTypeId="03f51515-37c5-4b0e-be6c-385bded8ccde"/>
+    <selectionType typeId="0bcde7aa-c5e4-4265-be35-7271108fb44e" valueTypeId="e8dabe9d-1520-496d-bc73-2ab43787f13a"/>
+    <listType typeId="60c0a187-456d-4e81-a575-943a10882c53" valueTypeId="3964902a-3ef9-4ae0-b941-83ee8e399b74"/>
+    <managerType typeId="d53dca22-2621-4be8-a178-a9bcdb1d9b8a" valueTypeId="ee876cc5-0d36-4146-acd9-34266173709b"/>
+  </producedTypes>
+  <name>ВидыЛитражей</name>
+  <synonym>
+    <key>ru</key>
+    <value>Виды литражей</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.ВидыЛитражей.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.ВидыЛитражей.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>PredefinedDataName</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Predefined</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>DeletionMark</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>IsFolder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Owner</name>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Parent</name>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Description</name>
+    <synonym>
+      <key>ru</key>
+      <value>Представление</value>
+    </synonym>
+    <comment>Представление</comment>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Code</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>6</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <predefined>
+    <items id="ec106705-a21e-4018-8b00-75d2fdabe8fd">
+      <name>Пюре110</name>
+      <description>0,11</description>
+      <code xsi:type="core:NumberValue">
+        <value>10</value>
+      </code>
+    </items>
+    <items id="ac11d81f-a6a2-468f-8e15-e3e0f0eeb58d">
+      <name>Сок250мл</name>
+      <description>0,25л</description>
+      <code xsi:type="core:NumberValue">
+        <value>4</value>
+      </code>
+    </items>
+    <items id="43d88379-75b4-4b8c-9d2c-c4098cf37c89">
+      <name>Сок200мл</name>
+      <description>0,2л</description>
+      <code xsi:type="core:NumberValue">
+        <value>2</value>
+      </code>
+    </items>
+    <items id="506e5a1d-01f7-460e-b720-c30ba1a0deb2">
+      <name>Сок330мл</name>
+      <description>0,33л</description>
+      <code xsi:type="core:NumberValue">
+        <value>7</value>
+      </code>
+    </items>
+    <items id="80c4a0db-fab0-411f-9076-46024e871b96">
+      <name>BQ350мл</name>
+      <description>0,35л</description>
+      <code xsi:type="core:NumberValue">
+        <value>8</value>
+      </code>
+    </items>
+    <items id="282cd37d-fa85-4fd6-bad9-9d915bd80b68">
+      <name>Сок450мл</name>
+      <description>0,45л</description>
+      <code xsi:type="core:NumberValue">
+        <value>11</value>
+      </code>
+    </items>
+    <items id="d9e9bab4-49a4-4613-9e2f-183b5d43572d">
+      <name>Сок05л</name>
+      <description>0,5л</description>
+      <code xsi:type="core:NumberValue">
+        <value>6</value>
+      </code>
+    </items>
+    <items id="e505f44a-cd79-4fed-b81b-dc792dcbc102">
+      <name>BQ900мл</name>
+      <description>0,9л</description>
+      <code xsi:type="core:NumberValue">
+        <value>9</value>
+      </code>
+    </items>
+    <items id="24ec4076-af97-4a4f-9a16-ff89f6e4fd61">
+      <name>Сок15</name>
+      <description>1,5л</description>
+      <code xsi:type="core:NumberValue">
+        <value>3</value>
+      </code>
+    </items>
+    <items id="b52d715c-6e5c-4eef-98bf-0a47ede258ec">
+      <name>КК175</name>
+      <description>1,75л</description>
+      <code xsi:type="core:NumberValue">
+        <value>12</value>
+      </code>
+    </items>
+    <items id="a6a7988c-3719-4654-aa45-a515814d8745">
+      <name>BQ10л</name>
+      <description>10л</description>
+      <code xsi:type="core:NumberValue">
+        <value>15</value>
+      </code>
+    </items>
+    <items id="3de799b2-0582-4f73-a64d-f52030bcb786">
+      <name>Сок1л</name>
+      <description>1л</description>
+      <code xsi:type="core:NumberValue">
+        <value>1</value>
+      </code>
+    </items>
+    <items id="2453d608-5397-492b-87a6-55fe4b72f78c">
+      <name>BQ20л</name>
+      <description>20л</description>
+      <code xsi:type="core:NumberValue">
+        <value>16</value>
+      </code>
+    </items>
+    <items id="ac37122f-9cd1-4922-9911-5f8c9e461fe9">
+      <name>Сок2л</name>
+      <description>2л</description>
+      <code xsi:type="core:NumberValue">
+        <value>5</value>
+      </code>
+    </items>
+    <items id="8a7d17cf-6152-4230-a26b-8b63fbb3ae7d">
+      <name>BQ4_5л</name>
+      <description>4,5 л</description>
+      <code xsi:type="core:NumberValue">
+        <value>14</value>
+      </code>
+    </items>
+    <items id="3c3e3172-cf61-4c02-9495-8f54f794932a">
+      <name>BQ5л</name>
+      <description>5л</description>
+      <code xsi:type="core:NumberValue">
+        <value>13</value>
+      </code>
+    </items>
+  </predefined>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <defaultObjectForm>Catalog.ВидыЛитражей.Form.ФормаЭлемента</defaultObjectForm>
+  <defaultListForm>Catalog.ВидыЛитражей.Form.ФормаСписка</defaultListForm>
+  <defaultChoiceForm>Catalog.ВидыЛитражей.Form.ФормаВыбора</defaultChoiceForm>
+  <attributes uuid="a811fdae-1a38-4690-91c1-6bfb9d7c544a">
+    <name>Литраж</name>
+    <synonym>
+      <key>ru</key>
+      <value>Литраж</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>7</precision>
+        <scale>3</scale>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="652eb326-6cbd-4f6d-bc99-309076aa3c54">
+    <name>Комментарий</name>
+    <synonym>
+      <key>ru</key>
+      <value>Описание</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>30</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <forms uuid="0e1cc798-ebbc-4b91-a9fe-4f93058ef83f">
+    <name>ФормаЭлемента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма элемента</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="df31baf5-c76c-4739-94d9-366837f77dfc">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="d79a5138-b659-4d7b-9a26-284fd1931ce3">
+    <name>ФормаВыбора</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма выбора</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:Catalog>

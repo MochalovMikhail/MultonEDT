@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="37ead58b-9a53-44a7-8fbd-a6de4c6974c0">
+  <producedTypes>
+    <objectType typeId="5fa1d1c6-964c-46bd-af4b-55c37dcad4dd" valueTypeId="6d1c627e-73af-4ad3-af07-19796f4b37ef"/>
+    <managerType typeId="d900f37d-1781-47a4-8205-1954cbf0f587" valueTypeId="597fbda2-06b5-4d99-9525-aebc547f72b3"/>
+  </producedTypes>
+  <name>АРМДинамика</name>
+  <synonym>
+    <key>ru</key>
+    <value>АРМ Динамика</value>
+  </synonym>
+  <comment>Рабочее место динамического отбора</comment>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>DataProcessor.АРМДинамика.Form.Форма</defaultForm>
+  <forms uuid="3a876406-c986-43ca-9620-a7d9944199cf">
+    <name>Форма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:DataProcessor>

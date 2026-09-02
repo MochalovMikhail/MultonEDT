@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d780bbb2-93a8-40fc-aa10-b8110694ef6c">
+  <producedTypes>
+    <refType typeId="e659241a-4712-4f9d-a550-27fca1242264" valueTypeId="059d847f-fb21-4621-9383-c2776d970158"/>
+    <listType typeId="d8860e13-30e6-45bf-88f1-cfef38b5f293" valueTypeId="96f4c86a-5d62-4bce-a613-73b331b42d3b"/>
+    <managerType typeId="0a4d82eb-e765-45ac-a3e9-855789f45bba" valueTypeId="8839aa5b-0497-4da9-a3e2-d28d3b5ae522"/>
+  </producedTypes>
+  <name>НаправленияДвиженияДокумента</name>
+  <synonym>
+    <key>ru</key>
+    <value>Направления движения документа</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="a5b44175-184d-4a56-b4ad-228eba24eea1">
+    <name>Приход</name>
+    <synonym>
+      <key>ru</key>
+      <value>Приход</value>
+    </synonym>
+    <comment>приходное направление</comment>
+  </enumValues>
+  <enumValues uuid="e8214836-d57a-4bdb-b2f2-9f379c6ea25d">
+    <name>Расход</name>
+    <synonym>
+      <key>ru</key>
+      <value>Расход</value>
+    </synonym>
+    <comment>расходное направление</comment>
+  </enumValues>
+  <enumValues uuid="c704f19c-9ea5-4741-a6cb-06eda14b3a30">
+    <name>Другое</name>
+    <synonym>
+      <key>ru</key>
+      <value>Другое</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

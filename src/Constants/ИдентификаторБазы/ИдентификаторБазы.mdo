@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="0b5abfac-7585-4cbf-9bf2-58162a396745">
+  <producedTypes>
+    <managerType typeId="e324ff73-8c5e-47fa-9c0b-0e7c88235274" valueTypeId="781ab8ab-4af6-4f47-b5f3-983679507616"/>
+    <valueManagerType typeId="9d8fd59c-6632-40d7-9416-abf900e32a23" valueTypeId="45caf800-dd7c-456a-ba6d-60b110de0cc5"/>
+    <valueKeyType typeId="a0f25709-97a5-50d5-80fd-2411ff4599bf" valueTypeId="44d63c08-5c0c-5a42-ab81-efe06ac7d1f6"/>
+  </producedTypes>
+  <name>ИдентификаторБазы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Идентификатор базы</value>
+  </synonym>
+  <type>
+    <types>String</types>
+    <stringQualifiers>
+      <length>36</length>
+      <fixed>true</fixed>
+    </stringQualifiers>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <extendedPresentation>
+    <key>ru</key>
+    <value>Уникальный идентификатор текущей базы, для синхронизации с SUTZ.NET</value>
+  </extendedPresentation>
+  <explanation>
+    <key>ru</key>
+    <value>Уникальный идентификатор текущей базы, для синхронизации с SUTZ.NET</value>
+  </explanation>
+  <toolTip>
+    <key>ru</key>
+    <value>Уникальный идентификатор текущей базы, для синхронизации с SUTZ.NET</value>
+  </toolTip>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

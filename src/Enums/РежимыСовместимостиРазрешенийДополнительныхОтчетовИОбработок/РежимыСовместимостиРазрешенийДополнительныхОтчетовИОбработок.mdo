@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e6edae8a-72ab-4217-909d-d728232d6dc1">
+  <producedTypes>
+    <refType typeId="8cd61ca8-2978-4e9f-959e-d1bf5afa1ed7" valueTypeId="0b90a330-3719-46ff-af86-22fc5913343b"/>
+    <listType typeId="f5c89e72-2f4d-4471-bddf-e3b3a6e96163" valueTypeId="a3b75504-1e41-40cb-b0bf-bd5284ceec88"/>
+    <managerType typeId="6d1139a9-83a7-4d52-a649-0babb22c7fa4" valueTypeId="f17f285c-c38f-467b-8166-d9738a9831c6"/>
+  </producedTypes>
+  <name>РежимыСовместимостиРазрешенийДополнительныхОтчетовИОбработок</name>
+  <synonym>
+    <key>ru</key>
+    <value>Режимы совместимости разрешений дополнительных отчетов и обработок</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="91d0cb82-ab42-4d14-bc2d-c98e140c0d47">
+    <name>Версия_2_1_3</name>
+    <synonym>
+      <key>ru</key>
+      <value>Версия 2.1.3</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="76d70e74-a934-4223-b386-22ba0b10c359">
+    <name>Версия_2_2_2</name>
+    <synonym>
+      <key>ru</key>
+      <value>Версия 2.2.2</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

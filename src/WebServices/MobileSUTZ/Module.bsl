@@ -1,0 +1,78 @@
+
+ 
+Функция setPalletLabelOutboundCheck(sendMessageIn)
+	Возврат омРаботаСМобильнойСУТЗ_WebServiceFullShipment.ДиспечерОперацииОтбораПроверкиОтгрузки(sendMessageIn);
+КонецФункции
+
+Функция getPrinterPathByBarcode(sendMessageIn)
+	Возврат омРаботаСМобильнойСУТЗ_WebService.ПолучитьПутьКПринтеруПоШтрихкоду(sendMessageIn);
+КонецФункции
+
+Функция getGeneralDocumentByBarcode(sendMessageIn, BarcodeType)
+	Возврат омРаботаСМобильнойСУТЗ_WebServiceShared.WebПолучитьДокументОбщегоВидаПоШтрихкоду(sendMessageIn, BarcodeType);	
+КонецФункции // getGeneralDocumentByBarcode()
+
+Функция AutorizationSystem(sendMessageIn)
+	Возврат омРаботаСМобильнойСУТЗ_WebServiceAutorization.WebВыполнитьМодульАвторизации(sendMessageIn);	
+КонецФункции
+
+Функция setWarehouseOperations(sendMessageIn, arrayOfWHOperations)
+	Возврат омРаботаСМобильнойСУТЗ_WebServiceSetWarehouseOperations.ДиспечерОперации(sendMessageIn, arrayOfWHOperations);
+КонецФункции
+
+Функция getWarehouseOperations(SendMessageIn)
+	Возврат омРаботаСМобильнойСУТЗ_WebServiceSetWarehouseOperations.ДиспечерОперации(sendMessageIn);
+КонецФункции
+
+#Область МодулиПроверкиЗаказа
+Функция OperationFullCheckShipment(arrayOfProperty)
+	Возврат омРаботаСМобильнойСУТЗ_WebServiceCheckShipment.WebВыполнитьМодульFullCheckShipment(ArrayOfProperty);
+КонецФункции
+
+Функция OperationCheckBySSCCShipment(arrayOfProperty)
+	Возврат омМоб_WSCheckBySSCCShipment.CheckBySSCCShipment(ArrayOfProperty);
+КонецФункции
+	
+#КонецОбласти 
+Функция OperationFullPalletPrihod(SendMessageIn, ArrayOfProperty)
+	Возврат омРаботаСМобильнойСУТЗ_WebServiceFullPalletPrihod.WebВыполнитьМодульFullPalletPrihod(SendMessageIn, arrayOfProperty);
+КонецФункции
+
+
+Функция getGoodsByFilters(SendMessageIn, ArrayOfProperty)
+	
+	Возврат омРаботаСМобильнойСУТЗ_WebServiceShared.getGoodsByFilters(SendMessageIn, ArrayOfProperty);
+	
+КонецФункции
+ 
+Функция getSerialNumbersByFilters(SendMessageIn, ArrayOfProperty)
+	
+	Возврат омРаботаСМобильнойСУТЗ_WebServiceShared.getSerialNumbersByFilters(SendMessageIn, ArrayOfProperty);
+	
+КонецФункции
+
+Функция getMaxRulesByFilters(SendMessageIn, ArrayOfProperty)
+	
+	Возврат омРаботаСМобильнойСУТЗ_WebServiceShared.getArrayOfMaxRulesByFilters(SendMessageIn, ArrayOfProperty);
+	
+КонецФункции
+
+Функция getUnitsByFilters(ArrayOfProperty)
+	Возврат омРаботаСМобильнойСУТЗ_WebServiceShared.getUnitsByFilters(ArrayOfProperty);
+КонецФункции
+
+Функция OperationPalletLabel(ArrayOfProperty, PalletLabelIn)
+	Возврат омМоб_WSPalletLabel.WebВыполнитьМодульPalletLabel(ArrayOfProperty, PalletLabelIn);
+КонецФункции
+
+Функция OperationStandardShipment(ArrayOfProperty)
+	Возврат омМоб_WSShipmentStandard.StandardShipment(ArrayOfProperty);
+КонецФункции
+
+Функция OperationWHStandard(ArrayOfProperty)
+	Возврат омМоб_WSOperationStandard.OperationStandard(ArrayOfProperty);
+КонецФункции
+
+Функция OperationWHStandardAnyRefs(ArrayOfProperty, AnyRefs)
+	Возврат омМоб_WSOperationStandard.OperationStandardAnyRefs(ArrayOfProperty, AnyRefs);
+КонецФункции

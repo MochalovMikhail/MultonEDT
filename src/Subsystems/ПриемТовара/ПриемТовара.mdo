@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e871304e-83d5-4e8b-9e3a-31ee8f65aac3">
+  <name>ПриемТовара</name>
+  <synonym>
+    <key>ru</key>
+    <value>Прием товара</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <picture xsi:type="core:PictureRef">
+    <picture>CommonPicture.ПодсистемаЗакупки</picture>
+  </picture>
+  <content>Enum.СостоянияЯчейки</content>
+  <content>AccumulationRegister.РезервРазмещения</content>
+  <content>CommandGroup.СправочникКодыРазмещения</content>
+  <content>Enum.СтатусыДокументовАСУ</content>
+  <content>CommonPicture.ПиктограммыЖурналаДокументов_1</content>
+  <content>FilterCriterion.СтруктураПодчиненности</content>
+  <content>CommonCommand.СтруктураПодчиненности</content>
+  <content>CommonForm.ФормаСтруктурыПодчиненности</content>
+  <content>CommonCommand.СкладскиеСпецификации</content>
+  <content>Enum.СтатусыВозвратаПересортицы</content>
+  <content>Enum.ТипТовараКладовой</content>
+  <content>Enum.ТипыСкладскихОпераций</content>
+  <content>Enum.СтатусОперацииМобСУТЗ</content>
+  <content>Enum.СтатусЧастичногоПроведения</content>
+  <content>Enum.НаправленияПриходаТовара</content>
+  <content>Role.МенеджерСУТЗ</content>
+  <content>Role.АдминистраторСУТЗ</content>
+  <content>CommonCommand.ПанельОтчетовПриемТовара</content>
+  <subsystems>Журналы</subsystems>
+  <subsystems>Документы</subsystems>
+  <subsystems>Справочники</subsystems>
+  <subsystems>Отчеты</subsystems>
+  <subsystems>Обработки</subsystems>
+</mdclass:Subsystem>

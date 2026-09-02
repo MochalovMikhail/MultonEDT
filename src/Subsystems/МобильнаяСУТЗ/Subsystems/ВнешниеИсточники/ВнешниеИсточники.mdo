@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a8fc8a54-69a9-4b3e-89e4-c41a808d86b9">
+  <name>ВнешниеИсточники</name>
+  <synonym>
+    <key>ru</key>
+    <value>Внешние источники</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>ExternalDataSource.SUTZ_77.Table.ПересчетСкладаШапка</content>
+  <content>DataProcessor.ЗагрузкаИзСУТЗ77</content>
+  <content>DataProcessor.ОбменСSAP</content>
+  <subsystems>СУТЗ_77</subsystems>
+  <subsystems>МобильнаяСУТЗNet</subsystems>
+  <subsystems>МобильнаяСУТЗNET_Exchange</subsystems>
+  <subsystems>Пагит</subsystems>
+  <parentSubsystem>Subsystem.МобильнаяСУТЗ</parentSubsystem>
+</mdclass:Subsystem>

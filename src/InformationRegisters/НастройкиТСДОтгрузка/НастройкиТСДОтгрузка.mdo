@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="6cee2f29-a57c-4d52-ab31-b9ba900b0c46">
+  <producedTypes>
+    <selectionType typeId="88b92c08-66ce-4f20-9ace-f5319cc246ea" valueTypeId="b05afdce-f947-405c-8822-5b2e93386158"/>
+    <listType typeId="0f3dc7ce-fec5-4036-855c-6c8f048bbe5b" valueTypeId="4c885106-888f-4d9a-9649-8ac230957dbe"/>
+    <managerType typeId="fbb3176e-7236-449a-b319-3a830a47e6b6" valueTypeId="af2dd8fd-e0d3-484b-b461-772d190d17f6"/>
+    <recordSetType typeId="c84dc96c-d5aa-4c73-b9bc-0aca1b2de832" valueTypeId="c5e33c11-f320-4043-95b7-999d2d18e844"/>
+    <recordKeyType typeId="1ca7f8dd-849f-445b-9fe9-4e081b1ae8f9" valueTypeId="6ff140c6-cbb9-4866-8315-6826e77057c6"/>
+    <recordType typeId="07e5aba1-b938-4e28-8cbb-6601355331cb" valueTypeId="41503aaa-cc9e-490a-b9ad-cf9eca283f2b"/>
+    <recordManagerType typeId="835b34b8-a632-4be6-bfd2-96f2e9565607" valueTypeId="833a1ca7-1ea6-41f2-9702-792f9a598834"/>
+  </producedTypes>
+  <name>НастройкиТСДОтгрузка</name>
+  <synonym>
+    <key>ru</key>
+    <value>Настройки ТСДОтгрузка</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <defaultRecordForm>InformationRegister.НастройкиТСДОтгрузка.Form.ФормаЗаписи</defaultRecordForm>
+  <defaultListForm>InformationRegister.НастройкиТСДОтгрузка.Form.ФормаСписка</defaultListForm>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="c7bd429f-ded1-4006-9d4b-35755ac5458c">
+    <name>ОтгрузочноеОкно</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отгрузочное окно</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ОтгрузочныеОкна</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="242faf8e-148b-453f-9241-eeccb1bd34c1">
+    <name>ОборудованиеТСД</name>
+    <synonym>
+      <key>ru</key>
+      <value>Оборудование ТСД</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ПринтерыСклада</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <attributes uuid="417b3140-5f9f-46b7-9dd0-a9618d7f536f">
+    <name>ВремяПривязки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Время привязки</value>
+    </synonym>
+    <comment>Дата и время привязки сотрудника к окну</comment>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <dimensions uuid="57e75f5e-4e83-495c-a9b1-d754f7aa47a5">
+    <name>СотрудникТСД</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сотрудник ТСД</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Пользователи</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <indexing>Index</indexing>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <forms uuid="03902a17-beb0-4677-a9e1-743cad411e21">
+    <name>ФормаЗаписи</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма записи</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="401e76be-d239-42c4-b376-42d2e11d6078">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:InformationRegister>

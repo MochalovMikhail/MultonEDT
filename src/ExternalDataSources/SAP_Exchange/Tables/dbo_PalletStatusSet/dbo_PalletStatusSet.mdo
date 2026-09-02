@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Table xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4ee2a418-c6f8-4b65-957f-2e73dfb803a0">
+  <producedTypes>
+    <refType typeId="c0584c73-5b03-4d72-900a-7b6140b2311e" valueTypeId="8f919ea4-ff1d-4959-a243-cfbe4cc687af"/>
+    <listType typeId="83fe35b5-ac92-4b70-a7cc-84094f740506" valueTypeId="03c4c1a9-67dc-49eb-8150-df2d4a60e786"/>
+    <objectType typeId="7dbd4209-8645-4ed0-b789-1aa191b9d62e" valueTypeId="99697709-91f5-4f0c-9b68-e770c9f1224b"/>
+    <managerType typeId="c67f0763-a8c1-43bf-841b-a0d76177e19b" valueTypeId="66939b8b-45d1-4bd1-9f51-3d77b4cd0800"/>
+    <recordManagerType typeId="cff9cf2d-0eab-4b20-a8f4-3bb01a3e14b4" valueTypeId="e485d03a-3296-492b-b2ee-5002f58e913c"/>
+    <recordSetType typeId="e3a60cf5-effc-40d0-83ed-06b0f1ec2453" valueTypeId="31221bfa-21c1-44d0-be05-17494b1650d2"/>
+    <recordType typeId="d61ec25e-928a-4c5f-91ef-849ec22abd32" valueTypeId="5ceb8d65-03f7-487d-a3e8-7e38e51d88fd"/>
+    <recordKeyType typeId="2d08fd8d-63c7-4016-a8dc-9f15cb871c71" valueTypeId="62b0aeed-6f43-48da-ad1c-59d559c2eed2"/>
+  </producedTypes>
+  <name>dbo_PalletStatusSet</name>
+  <synonym>
+    <key>ru</key>
+    <value>PalletStatusSet</value>
+  </synonym>
+  <parentDataSource>ExternalDataSource.SAP_Exchange</parentDataSource>
+  <nameInDataSource>dbo.PalletStatusSet</nameInDataSource>
+  <keyFields>ExternalDataSource.SAP_Exchange.Table.dbo_PalletStatusSet.Field.Id</keyFields>
+  <unfilledParentValue xsi:type="core:UndefinedValue"/>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>ExternalDataSource.SAP_Exchange.Table.dbo_PalletStatusSet.Field.Id</inputByString>
+  <defaultObjectForm>ExternalDataSource.SAP_Exchange.Table.dbo_PalletStatusSet.Form.ФормаОбъекта</defaultObjectForm>
+  <defaultListForm>ExternalDataSource.SAP_Exchange.Table.dbo_PalletStatusSet.Form.ФормаСписка</defaultListForm>
+  <editType>InDialog</editType>
+  <tableFields uuid="9005257e-059b-4202-9a51-6f83bd6a8f8a">
+    <name>Id</name>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>19</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:NumberValue">
+      <value>0</value>
+    </fillValue>
+    <nameInDataSource>Id</nameInDataSource>
+    <readOnly>true</readOnly>
+  </tableFields>
+  <tableFields uuid="f0ac97d4-84a4-4193-8848-578d3c30e175">
+    <name>Message_id</name>
+    <synonym>
+      <key>ru</key>
+      <value>Входящее сообщение</value>
+    </synonym>
+    <type>
+      <types>ExternalDataSourceTableRef.SAP_Exchange.dbo_AllIncomingMessages</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <nameInDataSource>Message_id</nameInDataSource>
+  </tableFields>
+  <tableFields uuid="816faf42-c71d-4771-9387-5d1301e142cc">
+    <name>MSGTYPE</name>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>4</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <nameInDataSource>MSGTYPE</nameInDataSource>
+  </tableFields>
+  <tableFields uuid="a897b7a9-3b27-4031-96de-874ce9d7550a">
+    <name>LGNUM</name>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>3</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <nameInDataSource>LGNUM</nameInDataSource>
+  </tableFields>
+  <tableFields uuid="3543d30b-8dee-4d88-9477-fa707d4c4bc1">
+    <name>WERKS</name>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>4</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <nameInDataSource>WERKS</nameInDataSource>
+  </tableFields>
+  <tableFields uuid="7bc482ac-c37c-4235-9dae-10b8f4c8e99e">
+    <name>SEQNUM</name>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>6</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <nameInDataSource>SEQNUM</nameInDataSource>
+  </tableFields>
+  <tableFields uuid="b7783896-0090-403f-9e42-c29aa8d5b330">
+    <name>LENUM</name>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>20</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <nameInDataSource>LENUM</nameInDataSource>
+  </tableFields>
+  <tableFields uuid="3b068d2e-8465-4bc7-baaf-f7b41da95fec">
+    <name>MATNR</name>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>32</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <nameInDataSource>MATNR</nameInDataSource>
+  </tableFields>
+  <tableFields uuid="a12b37f0-2386-4cd4-aedc-b54908e4ff69">
+    <name>STOCK_STA</name>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>2</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <nameInDataSource>STOCK_STA</nameInDataSource>
+  </tableFields>
+  <tableFields uuid="f54014fa-df55-4d57-9f5a-75bf9a1541af">
+    <name>is_read</name>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>3</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:NumberValue">
+      <value>0</value>
+    </fillValue>
+    <nameInDataSource>is_read_v83</nameInDataSource>
+  </tableFields>
+  <tableFields uuid="43f75f0e-eabe-4aa6-acae-6256640b00de">
+    <name>dtimeread</name>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:DateValue">
+      <value>0001-01-01T00:00:00</value>
+    </fillValue>
+    <nameInDataSource>dtimeread</nameInDataSource>
+    <allowNull>true</allowNull>
+  </tableFields>
+  <tableFields uuid="70811972-0f70-428d-8917-663f41ed1c8a">
+    <name>dtimewrite</name>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:DateValue">
+      <value>0001-01-01T00:00:00</value>
+    </fillValue>
+    <nameInDataSource>dtimewrite</nameInDataSource>
+    <allowNull>true</allowNull>
+  </tableFields>
+  <forms uuid="fac93051-0f94-4a9e-97aa-716499b71e42">
+    <name>ФормаОбъекта</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма объекта</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="74fa5ad5-1709-4cef-a2bc-22024f10d4ee">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:Table>

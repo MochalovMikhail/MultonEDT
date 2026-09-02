@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DocumentJournal xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="09efcd6f-5cfd-4eb5-81bf-e008a34dbe43">
+  <producedTypes>
+    <selectionType typeId="4f2620dd-3a39-424f-9497-9e27945d7cea" valueTypeId="c3979a25-08c9-4eb1-926a-3f61644ed44f"/>
+    <listType typeId="02552280-d918-4a90-9b06-cf3c9dda756e" valueTypeId="b96be534-c7fc-4fb7-a425-b5c8b7674a58"/>
+    <managerType typeId="4296ff3a-8ddf-4c81-b1ef-fdf6b727c98f" valueTypeId="7ce9608e-d64c-48fd-9346-35fcf41da96a"/>
+  </producedTypes>
+  <name>СпецификацииКарантин</name>
+  <synonym>
+    <key>ru</key>
+    <value>Спецификации карантин</value>
+  </synonym>
+  <defaultForm>DocumentJournal.СпецификацииКарантин.Form.ФормаСписка</defaultForm>
+  <useStandardCommands>true</useStandardCommands>
+  <registeredDocuments>Document.ВыводИзКарантина</registeredDocuments>
+  <registeredDocuments>Document.ПереводВБрак</registeredDocuments>
+  <registeredDocuments>Document.ПереводВКарантин</registeredDocuments>
+  <registeredDocuments>Document.СписаниеТМЦ</registeredDocuments>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Type</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Date</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Posted</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>DeletionMark</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Number</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <columns uuid="a703cc19-2a8d-4680-a2b8-9374ebf55179">
+    <name>Организация</name>
+    <synonym>
+      <key>ru</key>
+      <value>Организация</value>
+    </synonym>
+    <references>Document.ПереводВКарантин.Attribute.Организация</references>
+    <references>Document.ПереводВБрак.Attribute.Организация</references>
+    <references>Document.ВыводИзКарантина.Attribute.Организация</references>
+    <references>Document.СписаниеТМЦ.Attribute.Организация</references>
+  </columns>
+  <columns uuid="489b10e2-caca-44ac-9b0d-bbca3834c6f6">
+    <name>Количество</name>
+    <synonym>
+      <key>ru</key>
+      <value>Количество</value>
+    </synonym>
+    <references>Document.ПереводВКарантин.Attribute.ИтогоКоличество</references>
+    <references>Document.ПереводВБрак.Attribute.ИтогоКоличество</references>
+    <references>Document.ВыводИзКарантина.Attribute.ИтогоКоличество</references>
+    <references>Document.СписаниеТМЦ.Attribute.ИтогоКоличество</references>
+  </columns>
+  <columns uuid="61cbe4fc-3c21-4100-8893-1f3bf310799d">
+    <name>ВидКарантина</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вид карантина</value>
+    </synonym>
+    <references>Document.ПереводВКарантин.Attribute.ВидКарантина</references>
+    <references>Document.ПереводВБрак.Attribute.СтатусКарантина</references>
+  </columns>
+  <columns uuid="fb75c25d-aef7-445c-808f-664d0cfd764b">
+    <name>ДокументОснование</name>
+    <synonym>
+      <key>ru</key>
+      <value>Документ основание</value>
+    </synonym>
+    <references>Document.ПереводВБрак.Attribute.ДокументОснование</references>
+    <references>Document.ВыводИзКарантина.Attribute.ДокументОснование</references>
+    <references>Document.СписаниеТМЦ.Attribute.ДокументОснование</references>
+  </columns>
+  <columns uuid="e71fc58f-3940-42be-8960-78cf399f5f65">
+    <name>НомерПриказа</name>
+    <synonym>
+      <key>ru</key>
+      <value>Номер приказа</value>
+    </synonym>
+    <indexing>Index</indexing>
+    <references>Document.ПереводВКарантин.Attribute.НомерПриказа</references>
+    <references>Document.ПереводВБрак.Attribute.НомерПриказа</references>
+    <references>Document.ВыводИзКарантина.Attribute.НомерПриказа</references>
+  </columns>
+  <columns uuid="48ce8109-fbc4-4210-bdc4-aeb0c0d68380">
+    <name>ДатаПриказа</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата приказа</value>
+    </synonym>
+    <indexing>Index</indexing>
+    <references>Document.ПереводВКарантин.Attribute.ДатаПриказа</references>
+    <references>Document.ПереводВБрак.Attribute.ДатаПриказа</references>
+    <references>Document.ВыводИзКарантина.Attribute.ДатаПриказа</references>
+  </columns>
+  <forms uuid="f1aee31e-33ec-4687-a2f7-10061040ec5b">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:DocumentJournal>

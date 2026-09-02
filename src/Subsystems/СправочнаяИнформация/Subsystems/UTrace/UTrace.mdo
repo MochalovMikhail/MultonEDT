@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="17cf2033-d56e-4a91-a2b1-b9a2c2735061">
+  <name>UTrace</name>
+  <synonym>
+    <key>ru</key>
+    <value>Utrace</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>HTTPService.HTTPСервисUtraceEmul</content>
+  <content>CommonModule.МултонЩелково_ОбменССерверомUTrace</content>
+  <content>InformationRegister.ОчередьЗагрузкиСообщенийUTrace</content>
+  <content>InformationRegister.ЖурналРегистрацииСобытийДокументов</content>
+  <content>Enum.ТипыОперацийUTrace</content>
+  <content>InformationRegister.ОчередьВыгрузкиСообщенийUTrace</content>
+  <content>DataProcessor.ОбменСUTrace</content>
+  <content>Enum.ТипыУпаковокUTrace</content>
+  <content>CommonModule.МултонЩелково_РаботаСUTraceКлиент</content>
+  <content>CommonModule.МултонЩелково_ПодготовкаДанныхUTrace</content>
+  <content>Enum.СтатусыУпаковокUtrace</content>
+  <content>InformationRegister.КодыМаркировки</content>
+  <content>Catalog.ВидыОшибокКодовМаркировки</content>
+  <parentSubsystem>Subsystem.СправочнаяИнформация</parentSubsystem>
+</mdclass:Subsystem>

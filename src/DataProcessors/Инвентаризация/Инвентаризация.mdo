@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="87667b71-c38b-4e03-85c1-19502d42746b">
+  <producedTypes>
+    <objectType typeId="cf7d2991-82b4-416f-8280-24b00f110f47" valueTypeId="ce8fb2db-3000-4027-8fa7-85d35288b166"/>
+    <managerType typeId="58df486d-bcaa-4661-8809-3587dd0d2455" valueTypeId="f7b2ad3a-12be-4745-9476-b05f2c3ebf7d"/>
+  </producedTypes>
+  <name>Инвентаризация</name>
+  <synonym>
+    <key>ru</key>
+    <value>Инвентаризация</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>DataProcessor.Инвентаризация.Form.ОсновнаяФорма</defaultForm>
+  <attributes uuid="155ba9e2-ad69-4b0f-88a4-5604f6e2038e">
+    <name>НачПериодаПоиска</name>
+    <synonym>
+      <key>ru</key>
+      <value>Нач периода поиска</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+  </attributes>
+  <attributes uuid="21aaef6f-2321-493b-8c5f-5991a5beb9a4">
+    <name>КонПериодаПоиска</name>
+    <synonym>
+      <key>ru</key>
+      <value>Кон периода поиска</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+  </attributes>
+  <tabularSections uuid="52d5d60e-0f7f-438c-9254-fd7b07f85b0a">
+    <producedTypes>
+      <objectType typeId="ae17bb64-0c73-4538-a96b-c77c6583e91d" valueTypeId="666e702c-908e-431d-be7b-f54911a0930b"/>
+      <rowType typeId="f15b3409-3fde-48a5-acc7-811806dcb899" valueTypeId="c49efb62-f0d1-420b-8e84-31b9caec13fd"/>
+    </producedTypes>
+    <name>ДокументыПС</name>
+    <synonym>
+      <key>ru</key>
+      <value>Документы ПС</value>
+    </synonym>
+    <standardAttributes>
+      <dataHistory>Use</dataHistory>
+      <name>LineNumber</name>
+      <fillValue xsi:type="core:UndefinedValue"/>
+      <fullTextSearch>Use</fullTextSearch>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+    </standardAttributes>
+    <attributes uuid="cfd75992-7f47-4f7d-89dd-c4bac6010715">
+      <name>Инвентаризация</name>
+      <synonym>
+        <key>ru</key>
+        <value>Инвентаризация</value>
+      </synonym>
+      <type>
+        <types>DocumentRef.ПересчетСклада</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:UndefinedValue"/>
+    </attributes>
+  </tabularSections>
+  <tabularSections uuid="afef031b-c14a-4849-b863-456e675235b0">
+    <producedTypes>
+      <objectType typeId="664db3de-7c21-4a4c-b8e0-ab2cb80d382c" valueTypeId="64a1f141-8df1-45de-be96-f03aed2f7dad"/>
+      <rowType typeId="d63cba0e-e942-407b-a6c8-772b1ca774b8" valueTypeId="c925668d-dafe-4c88-a1b4-a2a90bd30b4b"/>
+    </producedTypes>
+    <name>ДокументыУО</name>
+    <synonym>
+      <key>ru</key>
+      <value>Документы остатков SAP</value>
+    </synonym>
+    <standardAttributes>
+      <dataHistory>Use</dataHistory>
+      <name>LineNumber</name>
+      <fillValue xsi:type="core:UndefinedValue"/>
+      <fullTextSearch>Use</fullTextSearch>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+    </standardAttributes>
+    <attributes uuid="abdf3446-f4c9-43b7-b0d3-f41f9dfaf7f6">
+      <name>УправленческийОстаток</name>
+      <synonym>
+        <key>ru</key>
+        <value>Управленческий остаток</value>
+      </synonym>
+      <type>
+        <types>DocumentRef.УправленческийОстаток</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:UndefinedValue"/>
+    </attributes>
+  </tabularSections>
+  <forms uuid="35e53982-e37a-4bd2-b0fd-550c1d218a1a">
+    <name>ОсновнаяФорма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная форма</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:DataProcessor>

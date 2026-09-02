@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonCommand xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ff2b44af-ec83-48c7-a24d-678a569f206b">
+  <name>СтруктураПодчиненности</name>
+  <synonym>
+    <key>ru</key>
+    <value>Структура подчиненности</value>
+  </synonym>
+  <group>FormNavigationPanelGoTo</group>
+  <commandParameterType>
+    <types>DocumentRef.УправленческийОстаток</types>
+    <types>DocumentRef.ЗаказПоставщику</types>
+    <types>DocumentRef.ВозвратТоваровОтПокупателя</types>
+    <types>DocumentRef.ПереводВКарантин</types>
+    <types>DocumentRef.УпаковкаМастерКороба</types>
+    <types>DocumentRef.ТребованиеНаРазгрузку</types>
+    <types>DocumentRef.ПересчетСклада</types>
+    <types>DocumentRef.СозданиеКомплекта</types>
+    <types>DocumentRef.ТранспортныйЛист</types>
+    <types>DocumentRef.ЗаявкаПокупателя</types>
+    <types>DocumentRef.ВозвратПересортицы</types>
+    <types>DocumentRef.СпецификацияПрихода</types>
+    <types>DocumentRef.АктНесоответствия</types>
+    <types>DocumentRef.ВнутреннийЗаказ</types>
+    <types>DocumentRef.СписаниеТМЦ</types>
+    <types>DocumentRef.ЗаявкаНаФасовку</types>
+    <types>DocumentRef.ПереводВБрак</types>
+    <types>DocumentRef.ОтгрузочныйЛистПоТоварам</types>
+    <types>DocumentRef.СпецификацияПеремещения</types>
+    <types>DocumentRef.УпаковкаЗаказа</types>
+    <types>DocumentRef.МаршрутныйЛист</types>
+    <types>DocumentRef.ВыводИзКарантина</types>
+    <types>DocumentRef.ДвижениеПоСкладу</types>
+    <types>DocumentRef.ОприходованиеТМЦ</types>
+    <types>DocumentRef.АктПриема</types>
+    <types>DocumentRef.ПроверкаЗаказа</types>
+    <types>DocumentRef.КомплектацияНоменклатуры</types>
+    <types>DocumentRef.ПриходнаяНакладная</types>
+    <types>DocumentRef.ОтгрузочныйЛист</types>
+    <types>DocumentRef.БлокировкаДвиженийСУТЗ</types>
+    <types>DocumentRef.ВозвратТоваровПоставщику</types>
+    <types>DocumentRef.СпецификацияРасхода</types>
+  </commandParameterType>
+  <representation>PictureAndText</representation>
+  <toolTip>
+    <key>ru</key>
+    <value>Подч</value>
+  </toolTip>
+  <picture xsi:type="core:PictureRef">
+    <picture>CommonPicture.СтруктураПодчиненности</picture>
+  </picture>
+</mdclass:CommonCommand>

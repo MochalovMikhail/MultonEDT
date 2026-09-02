@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="7701894f-2f41-41ca-a9c9-479b9e313442">
+  <producedTypes>
+    <managerType typeId="2d003f10-5678-4835-b20c-86b75a01e488" valueTypeId="0affe73b-1b1c-4204-bae7-bc9ed06b9fe2"/>
+    <valueManagerType typeId="f8ff5671-e1f6-4529-b702-81bb026b05e8" valueTypeId="bd0e1981-365b-45c4-a3a9-ea32b6b49c05"/>
+    <valueKeyType typeId="de694123-4121-5183-80be-8b9db798e420" valueTypeId="30a3ae3f-3392-55ee-82d9-80918d28cd46"/>
+  </producedTypes>
+  <name>УчетСроковГодности</name>
+  <synonym>
+    <key>ru</key>
+    <value>Учет сроков годности</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

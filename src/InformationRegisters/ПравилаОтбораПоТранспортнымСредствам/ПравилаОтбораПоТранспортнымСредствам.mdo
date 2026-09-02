@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b1535faa-cf88-4d1d-b5c5-0b07c0d0a4d7">
+  <producedTypes>
+    <selectionType typeId="8c16c5c7-d846-43cd-bee1-48bd8f207a4e" valueTypeId="37ce0797-9973-416b-bc6e-028d0beef28f"/>
+    <listType typeId="228feaef-0d90-4020-8522-63a92b5b29a8" valueTypeId="fe2d187b-9b51-4512-8265-8b5d1e358a74"/>
+    <managerType typeId="1f181442-6225-4f3b-ba7b-2351939bc8a8" valueTypeId="e8138b5c-7cda-44a9-a65e-8362944adaab"/>
+    <recordSetType typeId="7b953b70-8075-4332-9b11-1bb61cacf2fb" valueTypeId="203622b1-4b64-4395-bfb7-f78dce1f8d23"/>
+    <recordKeyType typeId="d528c285-e1fe-49c9-83ea-89df62c15fa4" valueTypeId="4b06b398-f458-45d4-826c-bb07beb5f618"/>
+    <recordType typeId="7965099d-ab80-44af-aa8f-500607286ce5" valueTypeId="01afe094-043e-4a4d-b05b-ee82a4348c40"/>
+    <recordManagerType typeId="4e80a6ca-78c0-4e7b-bede-021f0860aeb6" valueTypeId="fd1b5fd8-ca46-41ce-8411-37183062a9d9"/>
+  </producedTypes>
+  <name>ПравилаОтбораПоТранспортнымСредствам</name>
+  <synonym>
+    <key>ru</key>
+    <value>Правила отбора по транспортным средствам</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <defaultRecordForm>InformationRegister.ПравилаОтбораПоТранспортнымСредствам.Form.ФормаЗаписи</defaultRecordForm>
+  <defaultListForm>InformationRegister.ПравилаОтбораПоТранспортнымСредствам.Form.ФормаСписка</defaultListForm>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <dimensions uuid="3905ea8a-bc25-4a7e-a290-5da0315cfb76">
+    <name>ТипТранспортногоСредства</name>
+    <synonym>
+      <key>ru</key>
+      <value>Тип транспортного средства</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ТипыТранспортныхСредств</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="3162e26f-310c-425a-bf6e-44cc27bfc43a">
+    <name>ОперацияСклада</name>
+    <synonym>
+      <key>ru</key>
+      <value>Операция склада</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ОперацииСклада</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <forms uuid="766a9538-a608-4bcf-a406-7a9b201d5864">
+    <name>ФормаЗаписи</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма записи</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="90c30bce-2dc5-4981-b57b-0729a268b880">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:InformationRegister>

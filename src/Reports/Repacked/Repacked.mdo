@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="79b3c46e-de0a-4ac0-a4b3-e105adf3ffff">
+  <producedTypes>
+    <objectType typeId="84f7ceac-9133-42ff-b765-2cdd1c2db1dd" valueTypeId="0bbac7d1-d909-4870-adee-259936865d5e"/>
+    <managerType typeId="3b40e29f-6e44-4838-a788-d0a9e1771163" valueTypeId="4b4e4ddb-b6ac-4208-b2ec-72b5b4e85b7d"/>
+  </producedTypes>
+  <name>Repacked</name>
+  <synonym>
+    <key>ru</key>
+    <value>Repacked (отчет по переупаковке SSCC)</value>
+  </synonym>
+  <comment>Repacked (отчет по переупаковке SSCC)</comment>
+  <useStandardCommands>true</useStandardCommands>
+  <mainDataCompositionSchema>Report.Repacked.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <variantsStorage>SettingsStorage.ХранилищеВариантовОтчетов</variantsStorage>
+  <templates uuid="d719e708-d451-479e-ac4d-581502edee72">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

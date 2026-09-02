@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="3103ad73-c018-417c-8c0c-07e914344ff1">
+  <producedTypes>
+    <objectType typeId="0ba767bc-c1ba-418b-9211-436efbe5c60a" valueTypeId="6e6f0dc7-87ef-49f4-963e-da07fc1bca2b"/>
+    <managerType typeId="1070cfef-23b6-4140-a14c-8e503cff4a68" valueTypeId="b4afab73-22e1-4fcd-b8c6-c4362c23fbb8"/>
+  </producedTypes>
+  <name>АРМ_ПроведениеПривязкаОЛ</name>
+  <synonym>
+    <key>ru</key>
+    <value>АРМ проведение привязка ОЛ</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>DataProcessor.АРМ_ПроведениеПривязкаОЛ.Form.ПривязкаОЛ</defaultForm>
+  <attributes uuid="9889304f-675f-4219-ac2a-053364c52430">
+    <name>РасходныйДокумент</name>
+    <synonym>
+      <key>ru</key>
+      <value>Расходный документ</value>
+    </synonym>
+    <type>
+      <types>DocumentRef</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="b0d5c9cc-ffcb-445b-9332-71a450f8fe56">
+    <name>РежимСканирования</name>
+    <synonym>
+      <key>ru</key>
+      <value>Режим сканирования</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>50</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="0d9171a9-b21d-4fa0-a2c9-c21b4788d6c7">
+    <name>ТекущийПользователь</name>
+    <synonym>
+      <key>ru</key>
+      <value>Текущий пользователь</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Пользователи</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="27443e38-7b1c-4924-a5ad-5dd3b0353ab5">
+    <name>ИнфоСообщение1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Инфо сообщение1</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="09d50f6d-bd17-484d-9042-a0a1c822fc60">
+    <name>ИнфоСообщение2</name>
+    <synonym>
+      <key>ru</key>
+      <value>Инфо сообщение2</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="c316c2aa-8b95-4920-aa67-b637ea29cb72">
+    <name>ОшибкаСообщение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ошибка сообщение</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="f3136b9b-c3c9-4d80-b83c-b3e13c1c77a6">
+    <name>ВремяНачалаРаботы</name>
+    <synonym>
+      <key>ru</key>
+      <value>Время начала работы</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <forms uuid="aa524b67-79d9-4d65-8f72-8db3bbe12031">
+    <name>ПривязкаОЛ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Проведение Отборочных и привязка сотрудников задания</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+    <extendedPresentation>
+      <key>ru</key>
+      <value>Проведение Отборочных и привязка сотрудников задания</value>
+    </extendedPresentation>
+  </forms>
+  <commands uuid="f66381ba-f397-4971-a405-beca519af950">
+    <name>КомандаОткрытьОбработкуПривязкиОЛ</name>
+    <synonym>
+      <key>ru</key>
+      <value>АРМ закрытие ОЛ и привязка сотрудников</value>
+    </synonym>
+    <group>ActionsPanelTools</group>
+    <representation>Auto</representation>
+  </commands>
+</mdclass:DataProcessor>

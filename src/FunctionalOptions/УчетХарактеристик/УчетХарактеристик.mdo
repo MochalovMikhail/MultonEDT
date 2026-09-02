@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="322488ce-d64d-4a0f-81b9-83ef8b4dd2c4">
+  <name>УчетХарактеристик</name>
+  <synonym>
+    <key>ru</key>
+    <value>Учет характеристик</value>
+  </synonym>
+  <comment>Включение/выключение </comment>
+  <location>Constant.УчетХарактеристик</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>Document.АктПриема.TabularSection.Товары.Attribute.ХарактеристикаНоменклатуры</content>
+  <content>Catalog.Номенклатура.Attribute.ВыключитьУчетХарактеристик</content>
+  <content>Catalog.ХарактеристикиНоменклатуры</content>
+  <content>Catalog.Номенклатура.Attribute.СмешиватьХарактеристики</content>
+  <content>Document.ВнутреннийЗаказ.TabularSection.Товары.Attribute.ХарактеристикаНоменклатуры</content>
+  <content>Document.ВозвратТоваровОтПокупателя.TabularSection.Товары.Attribute.ХарактеристикаНоменклатуры</content>
+  <content>Document.ВозвратТоваровПоставщику.TabularSection.Товары.Attribute.ХарактеристикаНоменклатуры</content>
+  <content>Document.ЗаказПоставщику.TabularSection.Товары.Attribute.ХарактеристикаНоменклатуры</content>
+  <content>Document.ЗаявкаНаФасовку.TabularSection.Товары.Attribute.ХарактеристикаНоменклатуры</content>
+  <content>Document.ЗаявкаПокупателя.TabularSection.Товары.Attribute.ХарактеристикаНоменклатуры</content>
+  <content>Document.КомплектацияНоменклатуры.Attribute.Характеристика</content>
+  <content>Document.КомплектацияНоменклатуры.TabularSection.Товары.Attribute.ХарактеристикаНоменклатуры</content>
+  <content>Document.ПриходнаяНакладная.TabularSection.Товары.Attribute.ХарактеристикаНоменклатуры</content>
+  <content>Document.ПересчетСклада.TabularSection.Товары.Attribute.ХарактеристикаПлан</content>
+  <content>Document.ПересчетСклада.TabularSection.Товары.Attribute.ХарактеристикаФакт</content>
+  <content>Document.ПроверкаЗаказа.TabularSection.Товары.Attribute.ХарактеристикаНоменклатуры</content>
+  <content>Document.СозданиеКомплекта.TabularSection.Товары.Attribute.ХарактеристикаНоменклатуры</content>
+  <content>Document.СпецификацияПрихода.TabularSection.Товары.Attribute.ХарактеристикаНоменклатуры</content>
+  <content>Document.СпецификацияПеремещения.TabularSection.Товары.Attribute.ХарактеристикаНоменклатуры</content>
+  <content>Document.СпецификацияРасхода.TabularSection.Товары.Attribute.ХарактеристикаНоменклатуры</content>
+  <content>Document.ТребованиеНаРазгрузку.TabularSection.Товары.Attribute.ХарактеристикаНоменклатуры</content>
+  <content>Document.УпаковкаЗаказа.TabularSection.Товары.Attribute.ХарактеристикаНоменклатуры</content>
+  <content>AccumulationRegister.РазмещениеТовара.Dimension.Характеристика</content>
+  <content>AccumulationRegister.РезервРазмещения.Dimension.Характеристика</content>
+  <content>AccumulationRegister.ОжидаемыйПриход.Dimension.Характеристика</content>
+  <content>DataProcessor.АРМ_ПроверкаЗаказов</content>
+  <content>Subsystem.АРМЫ.Subsystem.АРМ_Проверка</content>
+  <content>DataProcessor.АРМ_УпаковкаЗаказа</content>
+  <content>Document.АктНесоответствия.TabularSection.Товары.Attribute.ХарактеристикаНоменклатуры</content>
+  <content>Document.БуферИзменений.TabularSection.Товары.Attribute.Характеристика</content>
+  <content>Document.ВозвратПересортицы.TabularSection.Товары.Attribute.ХарактеристикаНоменклатуры</content>
+  <content>Document.СписаниеТМЦ.TabularSection.Товары.Attribute.ХарактеристикаНоменклатуры</content>
+  <content>Document.ПереводВКарантин.TabularSection.Товары.Attribute.ХарактеристикаНоменклатуры</content>
+  <content>Document.ПереводВБрак.TabularSection.Товары.Attribute.ХарактеристикаНоменклатуры</content>
+  <content>Document.ВыводИзКарантина.TabularSection.Товары.Attribute.ХарактеристикаНоменклатуры</content>
+</mdclass:FunctionalOption>

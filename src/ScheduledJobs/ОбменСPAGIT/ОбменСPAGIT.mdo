@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:ScheduledJob xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="1e2d53bc-41b3-4201-8958-e6731a609cd7">
+  <name>ОбменСPAGIT</name>
+  <synonym>
+    <key>ru</key>
+    <value>Обмен СPAGIT</value>
+  </synonym>
+  <methodName>CommonModule.омВызовРегламентногоЗадания.ВыполнитьОбменСПагит</methodName>
+  <use>true</use>
+  <restartCountOnFailure>3</restartCountOnFailure>
+  <restartIntervalOnFailure>10</restartIntervalOnFailure>
+</mdclass:ScheduledJob>

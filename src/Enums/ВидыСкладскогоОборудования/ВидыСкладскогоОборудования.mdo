@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="53b9daf9-08f0-4cb4-a880-ab96fd80b2e3">
+  <producedTypes>
+    <refType typeId="17e9bf1f-ed86-4b27-bbfc-c29de31027b5" valueTypeId="cee671d8-004d-40be-9750-846b7fafc945"/>
+    <listType typeId="0a8455a1-07e3-473d-92a1-04477da2960d" valueTypeId="d267b1c6-0614-4242-8f2e-0a6004cba5a3"/>
+    <managerType typeId="5f73d0bc-cfef-4557-9fd8-30a121c1812c" valueTypeId="8a46a52a-1efa-4c98-b702-35a418653ef8"/>
+  </producedTypes>
+  <name>ВидыСкладскогоОборудования</name>
+  <synonym>
+    <key>ru</key>
+    <value>Виды складского оборудования</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="fb747cc0-83cc-42d4-b377-e118f11ba974">
+    <name>МобильныйПринтерZEBRA420</name>
+    <synonym>
+      <key>ru</key>
+      <value>Мобильный принтер ZEBRA QLN 420</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="f4c4e5c2-c7d3-40b8-9672-d74a75392b48">
+    <name>СтационарныйПринтер_А4</name>
+    <synonym>
+      <key>ru</key>
+      <value>Стационарный принтер A4</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="482b3669-695a-4aa8-934e-1593e9fafcb1">
+    <name>ТСД_Motorola9090</name>
+    <synonym>
+      <key>ru</key>
+      <value>ТСД Motorola 9090</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="dd80f746-0e7b-4ecb-bc1c-c22728e2956d">
+    <name>ТСД_Motorola9190</name>
+    <synonym>
+      <key>ru</key>
+      <value>ТСД Motorola 9190</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="5181d692-13ed-46b6-b6a0-7ecc7226c7da">
+    <name>ТСД_MotorolaVC70N</name>
+    <synonym>
+      <key>ru</key>
+      <value>ТСД Motorola 10`</value>
+    </synonym>
+    <comment>Терминал (монитор) с диагональю 10 дюймов</comment>
+  </enumValues>
+</mdclass:Enum>

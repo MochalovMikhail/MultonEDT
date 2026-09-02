@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a67b3f79-8960-445c-8a32-2f407b838c97">
+  <producedTypes>
+    <managerType typeId="bd62cd60-f948-4ebf-9809-766c3ad6d0fd" valueTypeId="f10470d4-24b4-4f15-ad0b-b53d73391425"/>
+    <valueManagerType typeId="70469d07-931d-4c4f-a032-7aa86b191cf3" valueTypeId="916a8409-cd35-4c4c-8dfe-99a4cb0aa50b"/>
+    <valueKeyType typeId="e1b21abe-1720-5cab-a7db-e9f88cd5abc3" valueTypeId="751f193c-507f-5619-b0fe-0dea85f93ab2"/>
+  </producedTypes>
+  <name>УчетСерийныхНомеров</name>
+  <synonym>
+    <key>ru</key>
+    <value>Учет серийных номеров</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

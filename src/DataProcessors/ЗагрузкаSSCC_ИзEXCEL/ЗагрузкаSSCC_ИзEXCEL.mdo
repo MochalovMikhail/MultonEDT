@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c670e45a-6194-4398-a482-48d1fcd891ab">
+  <producedTypes>
+    <objectType typeId="ca5bded1-93b3-4c99-86ad-e929d91702e6" valueTypeId="69696398-4ef3-4efe-a8f9-51e140bd148f"/>
+    <managerType typeId="2dfdcfbd-9162-45df-8d96-3e493d84042b" valueTypeId="435190a5-bf7c-4ede-b3db-214c3d5e56c5"/>
+  </producedTypes>
+  <name>ЗагрузкаSSCC_ИзEXCEL</name>
+  <synonym>
+    <key>ru</key>
+    <value>Загрузка SSCC из EXCEL</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>DataProcessor.ЗагрузкаSSCC_ИзEXCEL.Form.Форма</defaultForm>
+  <forms uuid="757ff1be-3c35-48fa-a318-272dc50fda5f">
+    <name>Форма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <commands uuid="6e46df9a-7653-4bfd-b8df-b1b3cd6ec6b4">
+    <name>КомандаОткрытьФорму</name>
+    <synonym>
+      <key>ru</key>
+      <value>Загрузка SSCC из EXCEL</value>
+    </synonym>
+    <group>NavigationPanelOrdinary</group>
+    <representation>Auto</representation>
+  </commands>
+</mdclass:DataProcessor>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:EventSubscription xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c1a3b567-e7fb-4dc6-8a61-349406c88106">
+  <name>ПодпискаНаСобытиеПередЗаписьюРегистраСведений</name>
+  <synonym>
+    <key>ru</key>
+    <value>Подписка на событие перед записью регистра сведений</value>
+  </synonym>
+  <source>
+    <types>InformationRegisterRecordSet.ПравилаМаксУровня</types>
+    <types>InformationRegisterRecordSet.ШтрихкодыНоменклатуры</types>
+    <types>InformationRegisterRecordSet.КомплектующиеНоменклатуры</types>
+  </source>
+  <event>BeforeWrite</event>
+  <handler>CommonModule.омПодпискаНаСобытияРегистровСведений.ПодпискаНаСобытиеПередЗаписьюРегистраСведенийПередЗаписью</handler>
+</mdclass:EventSubscription>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:EventSubscription xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="952637f1-0c86-4238-85a1-1f45f7481771">
+  <name>ПодпискаНаСобытиеПередЗаписьюДокумента</name>
+  <synonym>
+    <key>ru</key>
+    <value>Подписка на событие перед записью документа</value>
+  </synonym>
+  <source>
+    <types>DocumentObject</types>
+  </source>
+  <event>BeforeWrite</event>
+  <handler>CommonModule.омПодпискаНаСобытияДокументов.ОбработчикСобытияПередЗаписьюДокумента</handler>
+</mdclass:EventSubscription>

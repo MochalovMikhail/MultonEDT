@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="6870e562-f81c-4cc9-b1b8-dd2d9d35d07f">
+  <name>Журналы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Журналы</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>DocumentJournal.СпецификацииВнутреннее</content>
+  <content>DocumentJournal.СпецификацииПолный</content>
+  <content>DocumentJournal.ДвиженияПоСкладу</content>
+  <parentSubsystem>Subsystem.СкладскиеДвижения</parentSubsystem>
+</mdclass:Subsystem>

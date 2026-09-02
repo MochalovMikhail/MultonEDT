@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4231e7fb-b089-4fd0-8b42-3dd4f7d5fa55">
+  <producedTypes>
+    <objectType typeId="420219f5-026b-4612-b2ff-f7de55057f67" valueTypeId="514dc3a6-134a-4bf2-b38d-d9aed0b33e6e"/>
+    <managerType typeId="a7a7fd77-a788-4ce9-8481-203d47e73469" valueTypeId="de731952-8f87-4d6e-9e53-9fac0b5897df"/>
+  </producedTypes>
+  <name>ОбменСSAP</name>
+  <synonym>
+    <key>ru</key>
+    <value>Обмен c SAP/PAGIT</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>DataProcessor.ОбменСSAP.Form.Форма</defaultForm>
+  <attributes uuid="7dceba2c-db3c-452c-a878-69d0e7f751e5">
+    <name>ЗагружатьНоменклатуру</name>
+    <synonym>
+      <key>ru</key>
+      <value>Загружать номенклатуру</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="89640609-3705-4d55-a81f-7bf961c83083">
+    <name>ЗагружатьИсходящийТрансфер</name>
+    <synonym>
+      <key>ru</key>
+      <value>Загружать исходящий трансфер</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="9c619ced-3698-40da-a9a3-1c34f1c02de6">
+    <name>ЗагружатьСтатусыПаллет</name>
+    <synonym>
+      <key>ru</key>
+      <value>Загружать статусы паллет</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="8ef91488-6317-4442-92a8-949fbce03c01">
+    <name>ВыгружатьИсходящиеТрансферы</name>
+    <synonym>
+      <key>ru</key>
+      <value>Выгружать исходящие трансферы</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="60c1e393-46ff-4871-953d-2a8ebd700329">
+    <name>ВыгружатьВходящиеТрансферы</name>
+    <synonym>
+      <key>ru</key>
+      <value>Выгружать входящие трансферы</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="2877ddcf-4d18-4b05-a6e5-e9e5562b5c11">
+    <name>ВыгружатьSSCC</name>
+    <synonym>
+      <key>ru</key>
+      <value>Выгружать SSCC</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <forms uuid="4da1980e-f2df-4a43-86aa-d5fa38d1dd28">
+    <name>Форма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:DataProcessor>

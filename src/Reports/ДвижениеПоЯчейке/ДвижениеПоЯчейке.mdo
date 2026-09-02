@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="318f0285-b3e5-4903-8b19-c15fd03cca06">
+  <producedTypes>
+    <objectType typeId="6e51b812-2aab-4d24-8ba0-eeae3c31e972" valueTypeId="1af29c84-ec4d-4d0e-8770-55ed9a072ea1"/>
+    <managerType typeId="15bfa91c-1248-43df-b71e-f7d40deae8e9" valueTypeId="a441c03b-0e88-4632-9695-01b289575dfe"/>
+  </producedTypes>
+  <name>ДвижениеПоЯчейке</name>
+  <synonym>
+    <key>ru</key>
+    <value>Движение по ячейке</value>
+  </synonym>
+  <comment>Движение по ячейке</comment>
+  <useStandardCommands>true</useStandardCommands>
+  <mainDataCompositionSchema>Report.ДвижениеПоЯчейке.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <templates uuid="bf74e2ae-d146-41e8-be89-036399b042f9">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

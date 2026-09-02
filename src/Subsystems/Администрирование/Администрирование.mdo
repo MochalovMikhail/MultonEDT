@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e14612fc-9210-4d71-ad82-ec535f63ae88">
+  <name>Администрирование</name>
+  <synonym>
+    <key>ru</key>
+    <value>Администрирование</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <explanation>
+    <key>ru</key>
+    <value>Администрирование, настройка, сервисные функции</value>
+  </explanation>
+  <picture xsi:type="core:PictureRef">
+    <picture>CommonPicture.РазделАдминистрирование48</picture>
+  </picture>
+  <content>DataProcessor.АктивныеПользователи</content>
+  <content>DataProcessor.БлокировкаРаботыПользователей</content>
+  <content>DataProcessor.ЖурналРегистрации</content>
+  <content>DataProcessor.РегламентныеИФоновыеЗадания</content>
+  <content>DataProcessor.НастройкиПользователей</content>
+  <content>Catalog.Пользователи</content>
+  <content>Catalog.ГруппыДоступа</content>
+  <content>Catalog.ГруппыПользователей</content>
+  <content>Catalog.ВнешниеПользователи</content>
+  <content>Catalog.ГруппыВнешнихПользователей</content>
+  <content>Catalog.ТомаХраненияФайлов</content>
+  <content>Catalog.ВидыКонтактнойИнформации</content>
+  <content>Catalog.НаборыДополнительныхРеквизитовИСведений</content>
+  <content>Catalog.УчетныеЗаписиЭлектроннойПочты</content>
+  <content>Catalog.ПрофилиГруппДоступа</content>
+  <content>Catalog.ДополнительныеОтчетыИОбработки</content>
+  <content>CommonForm.ОписаниеИзмененийПрограммы</content>
+  <content>DataProcessor.УстановкаОбновлений</content>
+  <content>DataProcessor.АвтоматическоеИзвлечениеТекстов</content>
+  <content>Catalog.ВариантыОтчетов</content>
+  <content>CommonPicture.РазделАдминистрирование48</content>
+  <content>Report.АнализЖурналаРегистрации</content>
+  <content>DataProcessor.ПанельАдминистрированияБСП</content>
+  <content>InformationRegister.НомераОтсканированныхФайлов</content>
+  <content>CommonCommand.ДобавитьПользователейСервиса</content>
+  <content>InformationRegister.ВерсииПодсистемОбластейДанных</content>
+  <content>DataProcessor.ГрупповоеИзменениеРеквизитов</content>
+  <content>DataProcessor.РезультатыОбновленияПрограммы</content>
+  <content>Report.СведенияОПользователях</content>
+  <content>CommonCommand.ПанельОтчетовАдминистрирование</content>
+  <content>CommonCommand.ДополнительныеОбработкиАдминистрирование</content>
+  <content>CommonCommand.ДополнительныеОтчетыАдминистрирование</content>
+  <content>DataProcessor.ПереносФайлов</content>
+  <content>Report.ОбъемНенужныхФайлов</content>
+  <content>Report.ПрогрессОтложенногоОбновления</content>
+  <content>Report.УниверсальныйОтчет</content>
+  <content>CommonForm.Расширения</content>
+  <content>InformationRegister.НастройкиОчисткиФайлов</content>
+  <content>CommonCommand.ВремяТекущегоСеанса</content>
+  <content>CommonForm.НастройкиВходаПользователей</content>
+  <content>Report.АнализПравДоступа</content>
+  <content>CommonForm.ВосстановлениеПаролей</content>
+  <content>Report.ПраваРолей</content>
+  <subsystems>Обработки</subsystems>
+  <subsystems>Константы</subsystems>
+  <subsystems>РегистрыСведений</subsystems>
+  <subsystems>Отчеты</subsystems>
+  <subsystems>УправлениеДоступом</subsystems>
+  <subsystems>НастройкиБСП</subsystems>
+  <subsystems>СкрытыеОбъекты</subsystems>
+</mdclass:Subsystem>

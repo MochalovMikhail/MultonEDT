@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="3abff6a2-db92-42a3-b915-ded7b4bd963d">
+  <producedTypes>
+    <objectType typeId="67840f87-5912-46e4-aed2-a497b4c27844" valueTypeId="f3425de0-b0cb-41af-877e-8be574743e04"/>
+    <managerType typeId="02ff5ca4-b36f-462c-a41c-928bed7746e6" valueTypeId="47daa41b-dff3-477d-b589-331eb5c702e6"/>
+  </producedTypes>
+  <name>АнализОтборочнойЗоны</name>
+  <synonym>
+    <key>ru</key>
+    <value>Анализ отборочной зоны</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>DataProcessor.АнализОтборочнойЗоны.Form.ОсновнаяФорма</defaultForm>
+  <forms uuid="7d93fae0-6c76-42c1-aba5-ba93da3064d5">
+    <name>ОсновнаяФорма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная форма</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:DataProcessor>

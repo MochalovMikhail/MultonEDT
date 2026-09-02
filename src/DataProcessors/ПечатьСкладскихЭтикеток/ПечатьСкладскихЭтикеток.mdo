@@ -1,0 +1,395 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a3f5f63c-1a75-461b-b451-8b3e52845c8e">
+  <producedTypes>
+    <objectType typeId="e44502ff-3668-4394-b049-71d650d7ed8e" valueTypeId="6831fd43-4f22-4bb0-838f-98232b34ce13"/>
+    <managerType typeId="ae6ce931-fc56-4364-bb0e-78873abdf474" valueTypeId="e704e415-1779-497b-9c83-ef134dac98a3"/>
+  </producedTypes>
+  <name>ПечатьСкладскихЭтикеток</name>
+  <synonym>
+    <key>ru</key>
+    <value>Печать складских этикеток</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>DataProcessor.ПечатьСкладскихЭтикеток.Form.ФормаТовары</defaultForm>
+  <help>
+    <pages>
+      <lang>ru</lang>
+    </pages>
+  </help>
+  <attributes uuid="05132cf7-2c1b-4a45-9827-8bf8b5c7143a">
+    <name>ДокументИсточникЭтикеток</name>
+    <synonym>
+      <key>ru</key>
+      <value>Документ источник этикеток</value>
+    </synonym>
+    <type>
+      <types>DocumentRef</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <tabularSections uuid="6c04674a-dc0c-4f41-bf5a-6f9419eb35b1">
+    <producedTypes>
+      <objectType typeId="c978a38f-3614-4a98-838d-67e5c48a7187" valueTypeId="6d2fac81-134f-4cae-975a-94ed99577d5d"/>
+      <rowType typeId="e54f21b1-d5da-4269-9e84-270be2a55572" valueTypeId="a61fef8f-f4c7-4908-9ec9-abb46e8b866a"/>
+    </producedTypes>
+    <name>Товары</name>
+    <synonym>
+      <key>ru</key>
+      <value>Товары</value>
+    </synonym>
+    <standardAttributes>
+      <dataHistory>Use</dataHistory>
+      <name>LineNumber</name>
+      <fillValue xsi:type="core:UndefinedValue"/>
+      <fullTextSearch>Use</fullTextSearch>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+    </standardAttributes>
+    <attributes uuid="90b24a15-0f7b-4ce5-8f41-51b4df5c511e">
+      <name>Номенклатура</name>
+      <synonym>
+        <key>ru</key>
+        <value>Номенклатура</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.Номенклатура</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillChecking>ShowError</fillChecking>
+      <fillValue xsi:type="core:UndefinedValue"/>
+    </attributes>
+    <attributes uuid="4457b59a-eec0-40d8-b1b3-b4eae992d9e2">
+      <name>ЕдиницаИзмерения</name>
+      <synonym>
+        <key>ru</key>
+        <value>Единица</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.ЕдиницыИзмерения</types>
+      </type>
+      <toolTip>
+        <key>ru</key>
+        <value>Упаковка номенклатуры.</value>
+      </toolTip>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillChecking>ShowError</fillChecking>
+      <choiceParameterLinks>
+        <name>Отбор.Владелец</name>
+        <field>DataProcessor.ПечатьСкладскихЭтикеток.TabularSection.Товары.Attribute.Номенклатура</field>
+      </choiceParameterLinks>
+      <fillValue xsi:type="core:UndefinedValue"/>
+    </attributes>
+    <attributes uuid="04d6484c-10dd-4c77-8ee1-53cf733a58a1">
+      <name>КоличествоВПаллете</name>
+      <synonym>
+        <key>ru</key>
+        <value>Количество в паллете</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>10</precision>
+          <nonNegative>true</nonNegative>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillChecking>ShowError</fillChecking>
+      <fillValue xsi:type="core:UndefinedValue"/>
+    </attributes>
+    <attributes uuid="fa5436ec-7d4b-4868-89e0-e86f698d49c0">
+      <name>КоличествоЭкземпляров</name>
+      <synonym>
+        <key>ru</key>
+        <value>Создать</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>10</precision>
+          <nonNegative>true</nonNegative>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:UndefinedValue"/>
+    </attributes>
+    <attributes uuid="5d1981bb-7299-4ca5-a14f-dec65ea17286">
+      <name>СрокГодности</name>
+      <synonym>
+        <key>ru</key>
+        <value>Срок годности</value>
+      </synonym>
+      <type>
+        <types>Date</types>
+        <dateQualifiers>
+          <dateFractions>Date</dateFractions>
+        </dateQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillChecking>ShowError</fillChecking>
+      <fillValue xsi:type="core:UndefinedValue"/>
+    </attributes>
+    <attributes uuid="2cc13772-b9aa-457f-85de-e83fdce3b925">
+      <name>ДатаПроизводства</name>
+      <synonym>
+        <key>ru</key>
+        <value>Дата производства</value>
+      </synonym>
+      <type>
+        <types>Date</types>
+        <dateQualifiers>
+          <dateFractions>Date</dateFractions>
+        </dateQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillChecking>ShowError</fillChecking>
+      <fillValue xsi:type="core:UndefinedValue"/>
+    </attributes>
+    <attributes uuid="79a4cf78-e2d6-4473-b710-9787285644e0">
+      <name>СтатусКарантина</name>
+      <synonym>
+        <key>ru</key>
+        <value>Статус карантина</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.СтатусыКарантина</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillChecking>ShowError</fillChecking>
+      <fillValue xsi:type="core:UndefinedValue"/>
+    </attributes>
+    <attributes uuid="5ca754ce-8ffa-4e86-a87d-a0452f40d089">
+      <name>EANКод</name>
+      <synonym>
+        <key>ru</key>
+        <value>EANКод</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>14</length>
+        </stringQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillChecking>ShowError</fillChecking>
+      <fillValue xsi:type="core:UndefinedValue"/>
+    </attributes>
+    <attributes uuid="4ec162aa-91b6-4270-8a9c-f9b675ecbb4f">
+      <name>НомерЛинии</name>
+      <synonym>
+        <key>ru</key>
+        <value>№ линии</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.НомераЛиний</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillChecking>ShowError</fillChecking>
+      <fillValue xsi:type="core:ReferenceValue">
+        <value>b7751644-30bc-4abe-90c3-39a3981500e5.24ee254a-a3ba-47ff-8336-1c741f7c844e</value>
+      </fillValue>
+    </attributes>
+    <attributes uuid="d9fdb5e4-b720-42ae-ad85-9dfdc2f2e125">
+      <name>Изготовитель</name>
+      <synonym>
+        <key>ru</key>
+        <value>Изготовитель</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.Изготовители</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillChecking>ShowError</fillChecking>
+      <fillValue xsi:type="core:UndefinedValue"/>
+    </attributes>
+    <attributes uuid="4bb87847-7fb5-4d78-a5e7-18034c4c253e">
+      <name>КоличествоРанееСоздано</name>
+      <synonym>
+        <key>ru</key>
+        <value>Ранее создано</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>10</precision>
+          <nonNegative>true</nonNegative>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:UndefinedValue"/>
+    </attributes>
+    <attributes uuid="5d9e4cf6-95b5-49d2-8a0c-b1a1f909f9a0">
+      <name>СменаСквозная</name>
+      <synonym>
+        <key>ru</key>
+        <value>Смена сквозная</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.СменыПоПериодам</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillChecking>ShowError</fillChecking>
+      <fillValue xsi:type="core:ReferenceValue">
+        <value>b7751644-30bc-4abe-90c3-39a3981500e5.24ee254a-a3ba-47ff-8336-1c741f7c844e</value>
+      </fillValue>
+    </attributes>
+  </tabularSections>
+  <tabularSections uuid="b936f434-04a3-4339-a3a6-e9d47a1ade76">
+    <producedTypes>
+      <objectType typeId="987866a2-f97c-4c25-94a4-c4481a9eb338" valueTypeId="bc942dca-86c5-4b86-a096-6dfc0368e07f"/>
+      <rowType typeId="f64318bd-0cc0-4e81-80ff-2c8904aee676" valueTypeId="b47ddfcf-50cc-47e9-87aa-4fb56e7ec1e1"/>
+    </producedTypes>
+    <name>СкладскиеЯчейки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Складские ячейки</value>
+    </synonym>
+    <fillChecking>ShowError</fillChecking>
+    <standardAttributes>
+      <dataHistory>Use</dataHistory>
+      <name>LineNumber</name>
+      <fillValue xsi:type="core:UndefinedValue"/>
+      <fullTextSearch>Use</fullTextSearch>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+    </standardAttributes>
+    <attributes uuid="a91855f2-1a65-414b-b527-a849de8ab4c1">
+      <name>Ячейка</name>
+      <synonym>
+        <key>ru</key>
+        <value>Ячейка</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>10</length>
+        </stringQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillChecking>ShowError</fillChecking>
+      <fillValue xsi:type="core:UndefinedValue"/>
+    </attributes>
+    <attributes uuid="9d9bc907-733a-4f06-b83d-a40ddfb00680">
+      <name>Штрихкод</name>
+      <synonym>
+        <key>ru</key>
+        <value>Штрихкод</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>200</length>
+        </stringQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:StringValue"/>
+    </attributes>
+  </tabularSections>
+  <forms uuid="341401fa-6ec3-4943-a5e5-f98a0be986ef">
+    <name>ФормаТовары</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма товары</value>
+    </synonym>
+    <help>
+      <pages>
+        <lang>ru</lang>
+      </pages>
+    </help>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="c2c93950-80a2-406c-a5b7-5d52a6717ee1">
+    <name>ФормаЭтикеткиТовара</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма этикетки товара</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <templates uuid="d9a8784b-1c7d-421a-aaa3-e3881e31c9c0">
+    <name>Эталон</name>
+    <synonym>
+      <key>ru</key>
+      <value>Эталон</value>
+    </synonym>
+  </templates>
+  <templates uuid="46675569-43f3-4ac7-a2b0-6fdeb1ec4c69">
+    <name>ЭталонРазмерыЯчеек</name>
+    <synonym>
+      <key>ru</key>
+      <value>Эталон размеры ячеек</value>
+    </synonym>
+  </templates>
+  <templates uuid="f5f36aea-1d72-4b1f-b83c-a0c0d2150c57">
+    <name>МакетЭтикетки4_5</name>
+    <synonym>
+      <key>ru</key>
+      <value>Макет этикетки4 5</value>
+    </synonym>
+  </templates>
+  <templates uuid="3e7ab660-b650-4b1e-b785-79637b8c9e9c">
+    <name>МакетЭтикетки10_15</name>
+    <synonym>
+      <key>ru</key>
+      <value>Макет этикетки10 15</value>
+    </synonym>
+  </templates>
+  <templates uuid="f0795d4d-a334-49e7-84fd-73730d3b0aff">
+    <name>МакетЭтикеткиМултонЩелково1015</name>
+    <synonym>
+      <key>ru</key>
+      <value>Макет этикетки мултон щелково10*15</value>
+    </synonym>
+  </templates>
+  <templates uuid="ef7b4357-23c0-4b27-8fcb-059e70f72a23">
+    <name>МакетСтикерКороба</name>
+    <synonym>
+      <key>ru</key>
+      <value>Макет стикер короба</value>
+    </synonym>
+  </templates>
+  <commands uuid="f7694b48-c801-4208-98f6-7d149c23c226">
+    <name>КомандаПечатьСтикеровТовара</name>
+    <synonym>
+      <key>ru</key>
+      <value>Печать стикеров</value>
+    </synonym>
+    <group>CommandGroup.Печать</group>
+    <commandParameterType>
+      <types>CatalogRef.Номенклатура</types>
+    </commandParameterType>
+    <parameterUseMode>Multiple</parameterUseMode>
+    <representation>PictureAndText</representation>
+    <picture xsi:type="core:PictureRef">
+      <picture>CommonPicture.Штрихкод</picture>
+    </picture>
+  </commands>
+  <commands uuid="bdfba607-78de-4a4a-a309-867521a7bcb6">
+    <name>КомандаСоздатьПаллетныеЭтикетки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Паллетные этикетки (создание/печать)</value>
+    </synonym>
+    <group>CommandGroup.Печать</group>
+    <commandParameterType>
+      <types>DocumentRef.СпецификацияПрихода</types>
+    </commandParameterType>
+    <representation>Auto</representation>
+  </commands>
+</mdclass:DataProcessor>

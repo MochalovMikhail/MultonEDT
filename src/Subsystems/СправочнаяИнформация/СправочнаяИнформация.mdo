@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b0a87b4c-4322-4580-b1a3-994d4216a891">
+  <name>СправочнаяИнформация</name>
+  <synonym>
+    <key>ru</key>
+    <value>Справочная информация</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <picture xsi:type="core:PictureRef">
+    <picture>CommonPicture.ПодсистемаНормативноСправочнаяИнформация</picture>
+  </picture>
+  <content>Enum.ТипКладовой</content>
+  <content>Enum.СостоянияЯчейки</content>
+  <content>CommonForm.СписокКонстант</content>
+  <content>CommandGroup.СправочникКодыРазмещения</content>
+  <content>CommonPicture.ПиктограммыЖурналаДокументов_1</content>
+  <content>FilterCriterion.СтруктураПодчиненности</content>
+  <content>CommonCommand.СтруктураПодчиненности</content>
+  <content>CommonForm.ФормаСтруктурыПодчиненности</content>
+  <content>Enum.ТипТовараКладовой</content>
+  <content>Enum.ТипыСкладскихОпераций</content>
+  <content>Enum.ТипЯчеекКладовой</content>
+  <content>Enum.ВидыТСДоставки</content>
+  <content>Enum.ВариантыОтбораТовара</content>
+  <content>Enum.СтатусОперацииМобСУТЗ</content>
+  <content>Enum.СтатусЧастичногоПроведения</content>
+  <content>Enum.ВидНедостачи</content>
+  <content>Enum.ВидРаботыМобСУТЗ</content>
+  <content>Enum.НаправленияНоменклатуры</content>
+  <content>Enum.ВидТранспортногоЛиста</content>
+  <content>Enum.НаправленияПриходаТовара</content>
+  <content>Role.МенеджерСУТЗ</content>
+  <content>Role.АдминистраторСУТЗ</content>
+  <content>CommonCommand.ПанельОтчетовСправочнаяИнформация</content>
+  <subsystems>Организация</subsystems>
+  <subsystems>Номенклатура</subsystems>
+  <subsystems>Склад</subsystems>
+  <subsystems>ОбщиеСправочники</subsystems>
+  <subsystems>Транспорт</subsystems>
+  <subsystems>Отчеты</subsystems>
+  <subsystems>Обработки</subsystems>
+  <subsystems>МДЛП</subsystems>
+  <subsystems>Логистика</subsystems>
+  <subsystems>СправочникиSAP</subsystems>
+  <subsystems>UTrace</subsystems>
+</mdclass:Subsystem>

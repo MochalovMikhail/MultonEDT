@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="beceec05-d197-4a8f-863c-6d3a051598d3">
+  <producedTypes>
+    <refType typeId="a190501c-4b0c-4035-91ee-c492e6d8c862" valueTypeId="3c61ce22-b9ec-41ce-9ad2-6f4462cb3508"/>
+    <listType typeId="f43f5c70-4b47-4f7e-b8b2-e63072c25c17" valueTypeId="3b1bf0ab-310b-42bf-921e-cd3b22b6508d"/>
+    <managerType typeId="d650da26-5fb6-4a66-b85b-135d1334349c" valueTypeId="b086a53e-9e95-42ec-a8aa-fa94a99ce49f"/>
+  </producedTypes>
+  <name>СтатусыУпаковокUtrace</name>
+  <synonym>
+    <key>ru</key>
+    <value>Статусы упаковок utrace</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="9c67f947-f66d-4fad-bfc7-8a22e2467023">
+    <name>EMITTED</name>
+    <synonym>
+      <key>ru</key>
+      <value>Эмитирован</value>
+    </synonym>
+    <comment>Не пригоден к отгрузке</comment>
+  </enumValues>
+  <enumValues uuid="c4f2dfad-2ff9-4ae6-99ef-670f7d82adc1">
+    <name>APPLIED</name>
+    <synonym>
+      <key>ru</key>
+      <value>APPLIED</value>
+    </synonym>
+    <comment>Нанесен, к отгрузке не пригоден, кроме отгрузки на утилизацию и списание</comment>
+  </enumValues>
+  <enumValues uuid="61032344-e7dd-4692-920b-4205c00e6a6b">
+    <name>INTRODUCED</name>
+    <synonym>
+      <key>ru</key>
+      <value>INTRODUCED</value>
+    </synonym>
+    <comment>Введен в оборот, допустимы любые отгрузки</comment>
+  </enumValues>
+  <enumValues uuid="ec2eaad5-5880-4a87-956a-8f7526fcea46">
+    <name>WRITTEN_OFF</name>
+    <synonym>
+      <key>ru</key>
+      <value>WRITTEN OFF</value>
+    </synonym>
+    <comment>Выбыл, не пригоден, кроме отгрузки на утилизацию и списание</comment>
+  </enumValues>
+  <enumValues uuid="31b0c849-e57b-446e-a9c6-d420c2252e3d">
+    <name>DISAGGREGATION</name>
+    <synonym>
+      <key>ru</key>
+      <value>DISAGGREGATION</value>
+    </synonym>
+    <comment>Расформирован, Не пригоден, в составе КИ по данным регулятора нет вложений</comment>
+  </enumValues>
+  <enumValues uuid="239d63cf-6602-4557-9155-41e13544fc37">
+    <name>RETIRED</name>
+    <synonym>
+      <key>ru</key>
+      <value>RETIRED</value>
+    </synonym>
+    <comment>Выбыл Не пригоден, кроме отгрузки на утилизацию и списание. КИ продан конечному потребителю.</comment>
+  </enumValues>
+</mdclass:Enum>

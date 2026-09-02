@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:HTTPService xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="fdb807f9-038b-40db-8cda-22bc991c1318">
+  <name>HTTPСервисUtraceEmul</name>
+  <synonym>
+    <key>ru</key>
+    <value>HTTPСервис utrace emul</value>
+  </synonym>
+  <rootURL>InboundDM</rootURL>
+  <reuseSessions>AutoUse</reuseSessions>
+  <sessionMaxAge>20</sessionMaxAge>
+  <urlTemplates uuid="4783e62c-4d69-4e4c-ace8-8805de4a32a0">
+    <name>ШаблонТестовый</name>
+    <synonym>
+      <key>ru</key>
+      <value>Шаблон тестовый</value>
+    </synonym>
+    <template>/get_barcodes/</template>
+    <methods uuid="c142cc28-3f5a-45dc-ac3a-87be2b7fc9a9">
+      <name>ПолучитьТестовыеДанные</name>
+      <synonym>
+        <key>ru</key>
+        <value>Получить тестовые данные</value>
+      </synonym>
+      <handler>ШаблонТестовыйПолучитьТестовыеДанные</handler>
+    </methods>
+  </urlTemplates>
+</mdclass:HTTPService>

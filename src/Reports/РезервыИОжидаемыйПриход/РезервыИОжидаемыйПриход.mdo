@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4a754d8c-8a68-4f98-a0e8-7da4344ce0fb">
+  <producedTypes>
+    <objectType typeId="b110e444-7caa-4362-995c-8227d383036d" valueTypeId="4e447fc1-9143-4f15-915e-475169251652"/>
+    <managerType typeId="78f91eb8-d4a5-41b5-94c1-9ab99f8dd57f" valueTypeId="6dc7fde1-ae72-40c2-9370-6ee33ec78329"/>
+  </producedTypes>
+  <name>РезервыИОжидаемыйПриход</name>
+  <synonym>
+    <key>ru</key>
+    <value>Резервы и ожидаемый приход</value>
+  </synonym>
+  <comment>Резервы и ожидаемый приход</comment>
+  <useStandardCommands>true</useStandardCommands>
+  <mainDataCompositionSchema>Report.РезервыИОжидаемыйПриход.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <templates uuid="db497227-d18a-44d5-9fe8-cec01f30c0f0">
+    <name>Макет</name>
+    <synonym>
+      <key>ru</key>
+      <value>Макет</value>
+    </synonym>
+    <templateType>DataCompositionAppearanceTemplate</templateType>
+  </templates>
+  <templates uuid="03e7cbff-3f41-49c6-b42c-2f2d3e32558e">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

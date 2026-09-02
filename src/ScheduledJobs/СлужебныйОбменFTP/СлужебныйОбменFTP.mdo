@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:ScheduledJob xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f4fcc474-c99b-4a93-8cbb-cc2bb680beeb">
+  <name>СлужебныйОбменFTP</name>
+  <synonym>
+    <key>ru</key>
+    <value>Служебный обмен FTP</value>
+  </synonym>
+  <methodName>CommonModule.омРегламентныйОбменFTP.ВыполнитьФайловыйОбменFTP</methodName>
+  <description>Выгрузка журнала тразакций на ФТП</description>
+  <use>true</use>
+  <restartCountOnFailure>3</restartCountOnFailure>
+  <restartIntervalOnFailure>10</restartIntervalOnFailure>
+</mdclass:ScheduledJob>

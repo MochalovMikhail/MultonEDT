@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="6203fdb0-b5b9-4c69-b58a-52745a3b5abe">
+  <producedTypes>
+    <managerType typeId="97fc4b0c-fd9d-4627-82c2-232a95ad46d9" valueTypeId="12e595d3-aa0a-4fc5-a395-2f7eeb625040"/>
+    <valueManagerType typeId="96c12cc8-3027-46ad-aa6e-3cf5d351701b" valueTypeId="d9f84ce6-3a31-4cb3-b889-cf01018931a8"/>
+    <valueKeyType typeId="bd10f7a8-c342-58e2-9559-cee6e0a35a10" valueTypeId="e05ba9ba-5902-5cbe-9bf8-a5a941c3835f"/>
+  </producedTypes>
+  <name>УчетХарактеристик</name>
+  <synonym>
+    <key>ru</key>
+    <value>Учет характеристик</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

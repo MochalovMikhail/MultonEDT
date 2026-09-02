@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="beb96263-d291-4a67-ab64-e42ee54600a0">
+  <producedTypes>
+    <managerType typeId="cdb1f9e2-a0fb-4974-a251-940790be664b" valueTypeId="90c1ecb2-04b2-4166-ae6f-aad47f3f5a39"/>
+    <valueManagerType typeId="89332e45-238f-48cb-8b2a-5ee603819959" valueTypeId="b47e16af-ecf9-4810-b2dc-2ef24703854b"/>
+    <valueKeyType typeId="d51ef172-4393-5b40-8398-1390dc41354e" valueTypeId="1a70adbf-7c21-5987-936d-5da11146b866"/>
+  </producedTypes>
+  <name>КаталогНекорректныхФайловАСУ</name>
+  <synonym>
+    <key>ru</key>
+    <value>Каталог некорректных файлов АСУ</value>
+  </synonym>
+  <type>
+    <types>String</types>
+    <stringQualifiers>
+      <length>100</length>
+    </stringQualifiers>
+  </type>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+</mdclass:Constant>

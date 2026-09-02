@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="bd77faa1-8a52-4852-b4ed-879d27283b5c">
+  <producedTypes>
+    <refType typeId="6087d952-366a-455e-be63-23ef35f88ae3" valueTypeId="d111b332-fffd-4af3-8a7e-9edaa43bcc8f"/>
+    <listType typeId="1b942a1e-1a37-4631-85e2-a5a81b9fd2c5" valueTypeId="fab4a2d8-c264-48ab-9c62-8c786890ae00"/>
+    <managerType typeId="d50b7821-dc4b-4be3-8897-4e72b1f1496f" valueTypeId="f7ea4647-f993-425f-9520-c04842c0e575"/>
+  </producedTypes>
+  <name>ТипКладовой</name>
+  <synonym>
+    <key>ru</key>
+    <value>Тип кладовой</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <defaultListForm>Enum.ТипКладовой.Form.ФормаСписка</defaultListForm>
+  <defaultChoiceForm>Enum.ТипКладовой.Form.ФормаВыбора</defaultChoiceForm>
+  <listPresentation>
+    <key>ru</key>
+    <value>Типы кладовых</value>
+  </listPresentation>
+  <enumValues uuid="f61417a9-2dd1-4520-aae2-9a8fbaf22fac">
+    <name>Запас</name>
+    <synonym>
+      <key>ru</key>
+      <value>Запас</value>
+    </synonym>
+    <comment>Кладовая обычного запаса</comment>
+  </enumValues>
+  <enumValues uuid="5975ef6a-d1ba-4cd3-a8b3-b4d0e64d8f80">
+    <name>Отбор</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отбор</value>
+    </synonym>
+    <comment>Кладовая обычного отбора</comment>
+  </enumValues>
+  <enumValues uuid="4036e663-5822-459a-9c4f-f62a891aa695">
+    <name>МножественныйОтбор</name>
+    <synonym>
+      <key>ru</key>
+      <value>Множественный отбор</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="2b6eabbf-c617-42b3-842a-166983b41459">
+    <name>МножественныйЗапас</name>
+    <synonym>
+      <key>ru</key>
+      <value>Множественный запас</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="7254d46c-557e-4ea0-b2dc-61569b1ae17a">
+    <name>Проходной</name>
+    <synonym>
+      <key>ru</key>
+      <value>Проходной</value>
+    </synonym>
+    <comment>Кладовая проходных стеллажей</comment>
+  </enumValues>
+  <enumValues uuid="625ea738-018c-490f-a25b-24800a6d9b74">
+    <name>Сырье</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сырье</value>
+    </synonym>
+    <comment>Кладовая сырьевого склада</comment>
+  </enumValues>
+  <enumValues uuid="0b7f0b8a-f8f3-4039-9745-d31a0bd626f8">
+    <name>Отгрузка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отгрузка</value>
+    </synonym>
+    <comment>Кладовая отгрузки</comment>
+  </enumValues>
+  <enumValues uuid="9531cc6b-c548-40c4-adb2-12ceee927e82">
+    <name>ЗапасГравитация</name>
+    <synonym>
+      <key>ru</key>
+      <value>Запас гравитация</value>
+    </synonym>
+    <comment>Запас гравитация</comment>
+  </enumValues>
+  <enumValues uuid="0f09bd29-a77e-4cb4-b925-31d3538585c3">
+    <name>ОтборГравитация</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отбор гравитация</value>
+    </synonym>
+    <comment>Отбор гравитация</comment>
+  </enumValues>
+  <enumValues uuid="4f5aa615-9f26-4279-9310-4440977ec4d3">
+    <name>Буферная</name>
+    <synonym>
+      <key>ru</key>
+      <value>Буферная</value>
+    </synonym>
+    <comment>Буферная кладовая</comment>
+  </enumValues>
+  <enumValues uuid="59bbb401-51ad-44e2-839e-67f8c72cf8b3">
+    <name>МезонинОтбор</name>
+    <synonym>
+      <key>ru</key>
+      <value>Мезонин отбор</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="d814d08f-75d3-45db-8b39-3bcc8deef499">
+    <name>МезонинЗапас</name>
+    <synonym>
+      <key>ru</key>
+      <value>Мезонин запас</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="297ccea7-f14c-43f2-a775-aa31ebb19560">
+    <name>МезонинСтоки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Мезонин стоки</value>
+    </synonym>
+    <comment>Сток мезонин</comment>
+  </enumValues>
+  <enumValues uuid="28305801-165c-4e28-b9a3-9190450a8c44">
+    <name>ОкноОбщее</name>
+    <synonym>
+      <key>ru</key>
+      <value>Окно приема/отгрузки</value>
+    </synonym>
+    <comment>Окно общего назначения</comment>
+  </enumValues>
+  <enumValues uuid="e2c629e0-72dc-4665-acf2-6fe3ff704ace">
+    <name>ОкноОтгрузочное</name>
+    <synonym>
+      <key>ru</key>
+      <value>Окно отгрузочное</value>
+    </synonym>
+    <comment>Окно для отгрузки товара</comment>
+  </enumValues>
+  <enumValues uuid="877af4c9-00a8-4d43-b2de-8347315a3f68">
+    <name>ОкноПриема</name>
+    <synonym>
+      <key>ru</key>
+      <value>Окно приема</value>
+    </synonym>
+    <comment>Приемное окно</comment>
+  </enumValues>
+  <forms uuid="c45cccae-040e-47fe-8937-68e3cb000f3d">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="a36e4f51-b451-4bf1-8e31-a337700cbac4">
+    <name>ФормаВыбора</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма выбора</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:Enum>

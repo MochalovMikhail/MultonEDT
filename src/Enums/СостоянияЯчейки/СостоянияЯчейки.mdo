@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="2efd6976-b2ad-4629-a2dd-05912d6f696b">
+  <producedTypes>
+    <refType typeId="4cb8cdd0-2170-4e1f-bf4c-8ac4ad0beb1f" valueTypeId="c78a7b1f-ea57-4208-afd5-ce31d4ca1897"/>
+    <listType typeId="878a9081-0cda-4b26-91b6-a6cc3a33efe1" valueTypeId="0cdc6e76-073a-4002-8ace-2e08d1b0e950"/>
+    <managerType typeId="3f9e19df-a65d-48e0-835f-e1cc17c0d1b6" valueTypeId="9518c363-57ca-429b-9dac-1afc8d73fdc1"/>
+  </producedTypes>
+  <name>СостоянияЯчейки</name>
+  <synonym>
+    <key>ru</key>
+    <value>Состояния ячейки</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <defaultListForm>Enum.СостоянияЯчейки.Form.ФормаСписка</defaultListForm>
+  <defaultChoiceForm>Enum.СостоянияЯчейки.Form.ФормаВыбора</defaultChoiceForm>
+  <listPresentation>
+    <key>ru</key>
+    <value>Состояния ячейки</value>
+  </listPresentation>
+  <enumValues uuid="77aa7811-f2eb-48c9-b040-82de175c26b1">
+    <name>Используется</name>
+    <synonym>
+      <key>ru</key>
+      <value>Используется</value>
+    </synonym>
+    <comment>Ячейка используется</comment>
+  </enumValues>
+  <enumValues uuid="b834ea3c-9118-4116-bcfa-e5caf2d92f6a">
+    <name>НеИспользуется</name>
+    <synonym>
+      <key>ru</key>
+      <value>Не используется</value>
+    </synonym>
+    <comment>Ячейка не используется</comment>
+  </enumValues>
+  <enumValues uuid="fc139b4e-03d1-491c-ac08-adba48e64a99">
+    <name>Инвентаризация</name>
+    <synonym>
+      <key>ru</key>
+      <value>Инвентаризация</value>
+    </synonym>
+    <comment>По ячейке проходит инвентаризация</comment>
+  </enumValues>
+  <forms uuid="87a236d1-de86-4797-bb5d-d396985cac95">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="d21747b7-f435-4aa6-a241-88598b8a9821">
+    <name>ФормаВыбора</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма выбора</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:Enum>

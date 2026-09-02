@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="1d2a67b7-fc0f-48a4-87b3-7ef0a73e9b07">
+  <producedTypes>
+    <managerType typeId="8c299e22-2f2f-48d8-a72e-d1ade4b7298b" valueTypeId="94acee14-b672-457b-8ed7-011139a525fe"/>
+    <valueManagerType typeId="8c3a998f-369e-4207-8dcc-54650c9fa3d3" valueTypeId="25928431-07ba-44e2-8d96-56dcca8dc95d"/>
+    <valueKeyType typeId="8c2dadf8-00c7-4f1c-92ba-4f97a3eb3896" valueTypeId="156e788d-f594-408d-b61c-4469efc77010"/>
+  </producedTypes>
+  <name>SAPWarehouseNumber</name>
+  <synonym>
+    <key>ru</key>
+    <value>SAPWarehouse number</value>
+  </synonym>
+  <type>
+    <types>String</types>
+    <stringQualifiers>
+      <length>3</length>
+    </stringQualifiers>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

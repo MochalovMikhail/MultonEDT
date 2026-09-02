@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="20c3910c-0736-43ec-92f1-01ab7c7a5729">
+  <producedTypes>
+    <managerType typeId="2bd2671f-714b-45a6-8197-bd7479c38635" valueTypeId="ce9fce80-6bf6-4a7c-b5e4-e27e343bb47b"/>
+    <valueManagerType typeId="d8627008-5af0-42a0-b9c3-4192224dda47" valueTypeId="76176818-f9e9-412b-bd50-939b7a96614b"/>
+    <valueKeyType typeId="f9143e28-23b5-4f16-bc54-83f5936a1467" valueTypeId="f3260af5-8bf3-413a-ba05-fc87b1f7bf0d"/>
+  </producedTypes>
+  <name>ВключитьРаботуСКомплектацией</name>
+  <synonym>
+    <key>ru</key>
+    <value>Включить работу с комплектацией</value>
+  </synonym>
+  <comment>Включает в системе работу с комплектами</comment>
+  <dataHistory>Use</dataHistory>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

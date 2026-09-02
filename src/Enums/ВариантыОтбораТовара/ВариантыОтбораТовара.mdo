@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="3a7e2b0d-31c1-44bc-ae75-c9207a942b98">
+  <producedTypes>
+    <refType typeId="b1a91595-3ed8-472e-ab21-7234ac12b835" valueTypeId="5353d7f8-1048-4b70-b87f-3d5693583050"/>
+    <listType typeId="c8537c70-db37-491b-a70f-f0f1019ff1be" valueTypeId="cf520839-c6a6-46d5-8f4b-da568ec1e3c6"/>
+    <managerType typeId="92f6cb9a-381e-420d-83d2-dc265fdf6a0a" valueTypeId="02934b1a-db40-456c-ba38-aafe005eba6a"/>
+  </producedTypes>
+  <name>ВариантыОтбораТовара</name>
+  <synonym>
+    <key>ru</key>
+    <value>Варианты отбора товара</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="b7f5ee51-23da-497c-bc33-5c2d3543743b">
+    <name>ЦелаяПаллета</name>
+    <synonym>
+      <key>ru</key>
+      <value>Целая паллета</value>
+    </synonym>
+    <comment>Целая паллета</comment>
+  </enumValues>
+  <enumValues uuid="2444a929-5c91-4b88-ae88-64cadba668d9">
+    <name>ПаллетоМесто</name>
+    <synonym>
+      <key>ru</key>
+      <value>Паллето место</value>
+    </synonym>
+    <comment>Паллето-место</comment>
+  </enumValues>
+  <enumValues uuid="de10116c-f290-4d19-b295-c01470b8e1d9">
+    <name>Коробки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Коробки</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="7e19f65c-945d-43e3-804d-f712c890c79e">
+    <name>Штуки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Штуки</value>
+    </synonym>
+    <comment>Штуки</comment>
+  </enumValues>
+  <enumValues uuid="743610c4-23dd-448e-9f69-accd00de0bad">
+    <name>ПоВсемуДокументу</name>
+    <synonym>
+      <key>ru</key>
+      <value>По всему документу</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

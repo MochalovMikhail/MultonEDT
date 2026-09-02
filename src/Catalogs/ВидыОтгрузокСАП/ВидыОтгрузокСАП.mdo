@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="2ca13af7-788e-4acf-99a3-c97a0c12c072">
+  <producedTypes>
+    <objectType typeId="d909fa09-3c57-4420-97f2-9abd6bc4b484" valueTypeId="fce25212-8228-44b8-99a1-e9a6af2b589b"/>
+    <refType typeId="c915a386-724b-4642-acaf-532b30a1c024" valueTypeId="020aa5f2-5518-434f-83c9-51c1407ab6fd"/>
+    <selectionType typeId="13c3fa60-932b-462a-b81f-84ec8c3653b6" valueTypeId="4e6b8016-4b26-433b-b73e-d5ab4e5003fe"/>
+    <listType typeId="a6c30216-89ee-41e9-b187-dad496ad6622" valueTypeId="3ebe0f93-0d32-4587-8fa1-34469182e962"/>
+    <managerType typeId="f5c688e1-efa9-4eaf-a33e-aa7ce576d153" valueTypeId="971c115d-64cd-409b-9382-93d7cd855a4d"/>
+  </producedTypes>
+  <name>ВидыОтгрузокСАП</name>
+  <synonym>
+    <key>ru</key>
+    <value>Виды отгрузок САП(Delivery Types)</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.ВидыОтгрузокСАП.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.ВидыОтгрузокСАП.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>PredefinedDataName</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Predefined</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>DeletionMark</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>IsFolder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Owner</name>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Parent</name>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Description</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Code</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Вид отгрузки САП(Delivery Types)</value>
+  </objectPresentation>
+  <extendedObjectPresentation>
+    <key>ru</key>
+    <value>Вид отгрузки САП(Delivery Types)</value>
+  </extendedObjectPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>Виды отгрузок САП(Delivery Types)</value>
+  </listPresentation>
+  <extendedListPresentation>
+    <key>ru</key>
+    <value>Виды отгрузок САП(Delivery Types)</value>
+  </extendedListPresentation>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>4</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <predefined>
+    <items id="260bef12-b0ee-4087-bf94-4fa33130f844">
+      <name>LF</name>
+      <description>LF</description>
+      <code xsi:type="core:StringValue">
+        <value>LF</value>
+      </code>
+    </items>
+    <items id="1aa70c93-6b26-4c54-8d3f-c177dab3e7d7">
+      <name>LR</name>
+      <description>LR</description>
+      <code xsi:type="core:StringValue">
+        <value>LR</value>
+      </code>
+    </items>
+    <items id="9becced2-0633-423a-9136-79274ac32fb1">
+      <name>NL</name>
+      <description>NL</description>
+      <code xsi:type="core:StringValue">
+        <value>NL</value>
+      </code>
+    </items>
+    <items id="a392e6cb-219b-4cb1-980a-4871c04d289e">
+      <name>ZEMP</name>
+      <description>ZEMP</description>
+      <code xsi:type="core:StringValue">
+        <value>ZEMP</value>
+      </code>
+    </items>
+    <items id="5e391d96-0cf1-4b97-ad9d-e3c7c494f1d8">
+      <name>ZOF</name>
+      <description>ZOF</description>
+      <code xsi:type="core:StringValue">
+        <value>ZOF</value>
+      </code>
+    </items>
+    <items id="0b4ed8f2-dd52-4d8f-9aaf-44fff0b933d1">
+      <name>ZPU</name>
+      <description>ZPU</description>
+      <code xsi:type="core:StringValue">
+        <value>ZPU</value>
+      </code>
+    </items>
+    <items id="9c1719ec-5b89-46a4-86aa-dc34ae227e3a">
+      <name>ZREE</name>
+      <description>ZREE</description>
+      <code xsi:type="core:StringValue">
+        <value>ZREE</value>
+      </code>
+    </items>
+  </predefined>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <defaultObjectForm>Catalog.ВидыОтгрузокСАП.Form.ФормаЭлемента</defaultObjectForm>
+  <defaultListForm>Catalog.ВидыОтгрузокСАП.Form.ФормаСписка</defaultListForm>
+  <defaultChoiceForm>Catalog.ВидыОтгрузокСАП.Form.ФормаВыбора</defaultChoiceForm>
+  <forms uuid="2122b45c-b2b6-4944-b7c8-de6ef02d1419">
+    <name>ФормаЭлемента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма элемента</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="45380b3b-cd17-45d8-8309-c67568070afb">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="efab34e2-7766-4add-b69d-e87357fba007">
+    <name>ФормаВыбора</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма выбора</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:Catalog>

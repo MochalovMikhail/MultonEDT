@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="8ad4cb28-f710-4e03-b171-4118d6ac329c">
+  <producedTypes>
+    <refType typeId="9d32909e-85d4-451c-8d94-8a030d4cefb9" valueTypeId="27f0a508-1ec7-4ed8-b0b5-37ac98b9d257"/>
+    <listType typeId="f22ac01a-56c5-4f16-94ce-5f5f6365b32c" valueTypeId="c0f194b4-c077-48a2-820d-4e3f2c14aa76"/>
+    <managerType typeId="553d4bb7-3302-4607-839c-8dded2d14b9a" valueTypeId="cabb6ecf-e2ba-42f7-bd55-67a0a1bc31e1"/>
+  </producedTypes>
+  <name>ВидыСкладов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Виды складов</value>
+  </synonym>
+  <comment>(Общ)</comment>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="b87877a8-1500-4c49-adc9-2f412abe7a59">
+    <name>Оптовый</name>
+    <synonym>
+      <key>ru</key>
+      <value>Оптовый</value>
+    </synonym>
+    <comment>(Общ) Оптовый склад</comment>
+  </enumValues>
+  <enumValues uuid="d0c7b9d2-d814-43b3-a06c-b70848d3eb54">
+    <name>Розничный</name>
+    <synonym>
+      <key>ru</key>
+      <value>Розничный</value>
+    </synonym>
+    <comment>(Общ) Розничный</comment>
+  </enumValues>
+  <enumValues uuid="9d3b6e86-064d-4df8-8490-134c106c05ea">
+    <name>НТТ</name>
+    <synonym>
+      <key>ru</key>
+      <value>НТТ</value>
+    </synonym>
+    <comment>(Общ) Неавтоматизированная торговая точка</comment>
+  </enumValues>
+</mdclass:Enum>

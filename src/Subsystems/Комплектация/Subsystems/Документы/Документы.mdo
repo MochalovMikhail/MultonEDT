@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="9f4ca9cd-5292-4c4a-911c-b6253f9e4b58">
+  <name>Документы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Документы</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>Document.СозданиеКомплекта</content>
+  <content>Document.КомплектацияНоменклатуры</content>
+  <parentSubsystem>Subsystem.Комплектация</parentSubsystem>
+</mdclass:Subsystem>

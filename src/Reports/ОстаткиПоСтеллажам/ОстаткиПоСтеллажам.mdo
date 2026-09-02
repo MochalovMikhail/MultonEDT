@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="be8ac2e1-9073-441d-a556-9ea00dce50bc">
+  <producedTypes>
+    <objectType typeId="4f8f40f7-c313-4360-b722-cc0dd904f8f3" valueTypeId="c9c5717e-311e-4219-a277-837ab477c55b"/>
+    <managerType typeId="882773bc-83d1-4a03-8c1c-67a354ea234f" valueTypeId="0b250cc1-d9ba-4347-bd51-51a6afc049b4"/>
+  </producedTypes>
+  <name>ОстаткиПоСтеллажам</name>
+  <synonym>
+    <key>ru</key>
+    <value>Остатки по стеллажам</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <mainDataCompositionSchema>Report.ОстаткиПоСтеллажам.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <templates uuid="e54dd4f1-be74-452c-b883-5b8d028d74a2">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

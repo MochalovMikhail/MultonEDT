@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4da84114-b5a7-43f9-8ac2-e91081686ed0">
+  <producedTypes>
+    <managerType typeId="d98207b3-677d-4c41-a0b7-3f755ed3f9d1" valueTypeId="046b729a-8d56-4f94-9e01-65a574c249c8"/>
+    <valueManagerType typeId="ff982641-e4a3-4405-864f-4a808f137507" valueTypeId="c9c130a9-5ff4-468b-a88f-ef39c4b59208"/>
+    <valueKeyType typeId="6a089137-6d2a-5886-8fa2-240e70520157" valueTypeId="a15c6ce6-4ed6-563f-a78c-b1a75b975146"/>
+  </producedTypes>
+  <name>КаталогОбработанныхАСУ</name>
+  <synonym>
+    <key>ru</key>
+    <value>Каталог обработанных АСУ</value>
+  </synonym>
+  <type>
+    <types>String</types>
+    <stringQualifiers>
+      <length>100</length>
+    </stringQualifiers>
+  </type>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+</mdclass:Constant>

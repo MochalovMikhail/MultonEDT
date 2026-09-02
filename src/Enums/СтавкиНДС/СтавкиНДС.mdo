@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="2d8763dd-3ada-4578-91e5-9b0f9d751955">
+  <producedTypes>
+    <refType typeId="33d02031-05c1-452d-8060-d973236b7f21" valueTypeId="635cebb9-2dd5-4817-b848-9ba445b8cbe7"/>
+    <listType typeId="6a7ffdfb-de6d-4350-ac7c-4536193c0abe" valueTypeId="528b224f-8bf4-44ee-b0d4-f3f068ee1de9"/>
+    <managerType typeId="61f09928-4cb3-4379-bd57-d3bf6c10d2f9" valueTypeId="fc480088-2f35-4558-adae-a1d487e07001"/>
+  </producedTypes>
+  <name>СтавкиНДС</name>
+  <synonym>
+    <key>ru</key>
+    <value>Ставки НДС</value>
+  </synonym>
+  <comment>(Общ)</comment>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="82093f2b-fff9-4fb0-961c-156b94d957d9">
+    <name>НДС18</name>
+    <synonym>
+      <key>ru</key>
+      <value>18%</value>
+    </synonym>
+    <comment>(Общ) Ставка НДС 18%</comment>
+  </enumValues>
+  <enumValues uuid="5fda2365-795a-4b00-b4a3-dea99f9b69d3">
+    <name>НДС18_118</name>
+    <synonym>
+      <key>ru</key>
+      <value>18% / 118%</value>
+    </synonym>
+    <comment>(Общ) Расчетная ставка НДС 18% / 118%</comment>
+  </enumValues>
+  <enumValues uuid="1546ec63-897b-4a52-bffd-c66ec7ffc587">
+    <name>НДС10</name>
+    <synonym>
+      <key>ru</key>
+      <value>10%</value>
+    </synonym>
+    <comment>(Общ) Ставка НДС 10%</comment>
+  </enumValues>
+  <enumValues uuid="a8cd0473-7e4c-4c77-b84c-bef5550b4d08">
+    <name>НДС10_110</name>
+    <synonym>
+      <key>ru</key>
+      <value>10% / 110%</value>
+    </synonym>
+    <comment>(Общ) Расчетная ставка НДС 10% / 110%</comment>
+  </enumValues>
+  <enumValues uuid="95d91c5c-b27a-41aa-ae55-74e4b96a3681">
+    <name>НДС0</name>
+    <synonym>
+      <key>ru</key>
+      <value>0%</value>
+    </synonym>
+    <comment>(Общ) Ставка НДС 0%</comment>
+  </enumValues>
+  <enumValues uuid="dca80c9c-9b3b-43ba-8333-720b18387cba">
+    <name>БезНДС</name>
+    <synonym>
+      <key>ru</key>
+      <value>Без НДС</value>
+    </synonym>
+    <comment>(Общ)</comment>
+  </enumValues>
+  <enumValues uuid="0f20b5e0-95da-4b7e-9687-47ef0c9dd89f">
+    <name>НДС20</name>
+    <synonym>
+      <key>ru</key>
+      <value>20%</value>
+    </synonym>
+    <comment>(Общ) Ставка НДС 20%</comment>
+  </enumValues>
+  <enumValues uuid="10c64239-eb1a-4407-8d8e-99a5cbf7cc16">
+    <name>НДС20_120</name>
+    <synonym>
+      <key>ru</key>
+      <value>20% / 120%</value>
+    </synonym>
+    <comment>(Общ) Расчетная ставка НДС 20% / 120%</comment>
+  </enumValues>
+</mdclass:Enum>

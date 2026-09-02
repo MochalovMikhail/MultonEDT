@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="659dae22-c8ab-4ca9-a637-f0dc9ee5cf8e">
+  <name>ПланыОбмена</name>
+  <synonym>
+    <key>ru</key>
+    <value>Планы обмена</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>InformationRegister.СоединенияСВнешнимиИсточниками</content>
+  <parentSubsystem>Subsystem.МобильнаяСУТЗ.Subsystem.ОбменДанными</parentSubsystem>
+</mdclass:Subsystem>

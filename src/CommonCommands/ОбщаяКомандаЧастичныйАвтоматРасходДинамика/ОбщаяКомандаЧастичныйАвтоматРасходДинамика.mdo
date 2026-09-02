@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonCommand xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="efebe61a-d628-4b3f-9a03-8824df90ff91">
+  <name>ОбщаяКомандаЧастичныйАвтоматРасходДинамика</name>
+  <synonym>
+    <key>ru</key>
+    <value>Автомат расход динамика (F11)</value>
+  </synonym>
+  <comment>Запуск модуля автомата расхода динамики по документу</comment>
+  <group>CommandGroup.КомандыДействийДокумента</group>
+  <commandParameterType>
+    <types>DocumentRef.ТранспортныйЛист</types>
+    <types>DocumentRef.ЗаявкаПокупателя</types>
+  </commandParameterType>
+  <modifiesData>true</modifiesData>
+  <toolTip>
+    <key>ru</key>
+    <value>Запуск модуля автомата расхода динамики по документу</value>
+  </toolTip>
+  <shortcut>F11</shortcut>
+</mdclass:CommonCommand>

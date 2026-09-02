@@ -1,0 +1,633 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="86c1691e-3ee5-4c76-8732-19aae17e81c8">
+  <producedTypes>
+    <objectType typeId="dbae77df-4538-41cb-b422-f1ade99768c9" valueTypeId="cbb03424-c41d-464d-a8f3-2d5676cdc535"/>
+    <refType typeId="ef58da49-4cdf-4216-be64-c623d3bb04fa" valueTypeId="7a575db0-1df8-4168-ae84-37dda0636b35"/>
+    <selectionType typeId="26553e7d-7caa-4519-8ffe-fb38306720c4" valueTypeId="5dcfb37d-0d52-42b6-a2fe-b20f86440984"/>
+    <listType typeId="c8c056ed-b3bf-4320-b6e4-2f9914b24174" valueTypeId="1b154117-837b-4ef1-96b7-0c08ab4275ab"/>
+    <managerType typeId="4caf421b-a4f3-4cf5-afc3-3f2aa6f997c9" valueTypeId="11e14b60-bb41-4b01-8c0c-2d705d6027ae"/>
+  </producedTypes>
+  <name>Кладовые</name>
+  <synonym>
+    <key>ru</key>
+    <value>Кладовые</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.Кладовые.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.Кладовые.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>PredefinedDataName</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Predefined</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>DeletionMark</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>IsFolder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Owner</name>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Parent</name>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Description</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Code</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Кладовая</value>
+  </objectPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>Кладовые</value>
+  </listPresentation>
+  <dataHistory>Use</dataHistory>
+  <hierarchical>true</hierarchical>
+  <limitLevelCount>true</limitLevelCount>
+  <levelCount>5</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>4</codeLength>
+  <descriptionLength>50</descriptionLength>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <defaultObjectForm>Catalog.Кладовые.Form.ФормаЭлемента</defaultObjectForm>
+  <defaultListForm>Catalog.Кладовые.Form.ФормаСписка</defaultListForm>
+  <defaultChoiceForm>Catalog.Кладовые.Form.ФормаВыбора</defaultChoiceForm>
+  <attributes uuid="7a05fa77-7dcf-4c81-91af-58212d26369c">
+    <name>ДинамическаяКладовая</name>
+    <synonym>
+      <key>ru</key>
+      <value>Динамическая кладовая</value>
+    </synonym>
+    <comment>Это кладовая с динамическим форминованием отборочной зоны</comment>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="1446540a-9959-439a-945b-14d0d9af63cf">
+    <name>ВидНоменклатуры</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вид номенклатуры</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ВидыНоменклатуры</types>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Допустимый вид номенклатуры, который может храниться в этой кладовой.</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="e9c63cfa-bd6c-4579-adc1-ce318c80491e">
+    <name>Составная</name>
+    <synonym>
+      <key>ru</key>
+      <value>Составная</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <format>
+      <key>ru</key>
+      <value>БЛ=Нет; БИ=Да</value>
+    </format>
+    <editFormat>
+      <key>ru</key>
+      <value>БЛ=Нет; БИ=Да</value>
+    </editFormat>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <quickChoice>Use</quickChoice>
+    <createOnInput>DontUse</createOnInput>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="1e1e9767-12d1-481e-a4ef-328cc344e6b6">
+    <name>СмешиватьСрокиГодности</name>
+    <synonym>
+      <key>ru</key>
+      <value>Смешивать сроки годности</value>
+    </synonym>
+    <comment>При приходе в эту кладовую сроки годности будут приводиться к 01.01.01</comment>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <format>
+      <key>ru</key>
+      <value>БЛ=Нет; БИ=Да</value>
+    </format>
+    <editFormat>
+      <key>ru</key>
+      <value>БЛ=Нет; БИ=Да</value>
+    </editFormat>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="17d36c11-2a09-4ea1-84e9-688b9c5a6944">
+    <name>Склад</name>
+    <synonym>
+      <key>ru</key>
+      <value>Склад</value>
+    </synonym>
+    <comment>Склад АСУ, к которому относится кладовая СУТЗ</comment>
+    <type>
+      <types>CatalogRef.Склады</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="2f2ce06a-8069-490a-8f14-b670b3c3f281">
+    <name>ТипКладовой</name>
+    <synonym>
+      <key>ru</key>
+      <value>Тип кладовой</value>
+    </synonym>
+    <type>
+      <types>EnumRef.ТипКладовой</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="619458b3-42ef-4d56-9f6f-3ecaf3c50352">
+    <name>ТипТовараКладовой</name>
+    <synonym>
+      <key>ru</key>
+      <value>Тип товара кладовой</value>
+    </synonym>
+    <type>
+      <types>EnumRef.ТипТовараКладовой</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="4392b5b0-adc0-44b1-80ab-087110ac8173">
+    <name>ТипКонтейнераКладовой</name>
+    <synonym>
+      <key>ru</key>
+      <value>Тип контейнера кладовой</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ТипыКонтейнеров</types>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Определяет основной тип контейнера для ячеек кладовой</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <choiceForm>Catalog.ТипыКонтейнеров.Form.ФормаВыбора</choiceForm>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="98a1c585-3838-4480-8c3b-208704793a1a">
+    <name>ТерриторияСклада</name>
+    <synonym>
+      <key>ru</key>
+      <value>Территория склада</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ТерриторииСклада</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="1fe98767-8cdf-4489-821f-9012a6f77480">
+    <name>УчетДвиженийПоРегистратору</name>
+    <synonym>
+      <key>ru</key>
+      <value>Учет движений по регистратору</value>
+    </synonym>
+    <comment>При проведении документа заполняет измерение регистров &quot;Документ&quot;</comment>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="3c23bcb5-f8a4-409d-9794-baa2f305731c">
+    <name>РазрешитьВводКоличества</name>
+    <synonym>
+      <key>ru</key>
+      <value>Разрешить ввод количества</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="574f1b73-f49f-44ca-a677-eb8e9c544fbc">
+    <name>Организация</name>
+    <synonym>
+      <key>ru</key>
+      <value>Организация</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Организации</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <indexing>Index</indexing>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="584163d1-d08b-4b50-b201-a9602454acf9">
+    <name>РазрешитьМиксПаллеты</name>
+    <synonym>
+      <key>ru</key>
+      <value>Разрешить микс паллеты</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="72b9224b-6a5b-4c4d-835e-ed70bd2542b3">
+    <name>ОтклКонтрольСрока</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отключить контроль срока годности при расходе</value>
+    </synonym>
+    <comment>Отключить контроль срока годности при расходе</comment>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="98f79863-cba6-48e4-9706-b161d2f2c33c">
+    <name>НеполныеПаллеты</name>
+    <synonym>
+      <key>ru</key>
+      <value>Кладовая под неполные паллеты</value>
+    </synonym>
+    <comment>Кладовая под неполные паллеты</comment>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="bca11e28-9233-47cb-99d0-df91d357169f">
+    <name>СтатусКарантина</name>
+    <synonym>
+      <key>ru</key>
+      <value>Статус карантина</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.СтатусыКарантина</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="d24113ff-df9a-49aa-a7df-cdfe90becac4">
+    <name>УчетSSCCКодовВTotalStock</name>
+    <synonym>
+      <key>ru</key>
+      <value>Учитывать SSCC коды при формировании total stock(SAP W2)</value>
+    </synonym>
+    <comment>Учитывать SSCC коды при формировании total stock(SAP W2)</comment>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="e48f2c7d-9c37-43c0-bcb8-d79f04c9d904">
+    <name>КладоваяУголки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Кладовая для паллет &quot;Уголки&quot;</value>
+    </synonym>
+    <comment>Кладовая для паллет &quot;Уголки&quot;</comment>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="e36b6280-30c8-4264-808f-b5f1e9e64a5d">
+    <name>КладоваяОтгрузкиПол</name>
+    <synonym>
+      <key>ru</key>
+      <value>Кладовая отгрузки &quot;На полу&quot;</value>
+    </synonym>
+    <comment>Кладовая отгрузки &quot;На полу&quot;</comment>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="2524c20d-9f0d-41da-969a-0cbe9b0e57ac">
+    <name>ПроцентОстаточногоСрокаГодностиДляПополнения</name>
+    <synonym>
+      <key>ru</key>
+      <value>Процент остаточного срока годности для пополнения</value>
+    </synonym>
+    <comment>Процент остаточного срока годности для пополнения кладовой отбора:</comment>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>2</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <tabularSections uuid="df10c7fa-a6b3-4ab2-bdba-53c175a62a52">
+    <producedTypes>
+      <objectType typeId="cbf1198c-8930-452a-a2b2-7e9ae875eb4a" valueTypeId="10b5737b-6e24-4c41-ab30-720ce36a7b53"/>
+      <rowType typeId="9489c23d-d5ed-49ac-a7d0-dbdda3f118ed" valueTypeId="09b3f1e7-e138-4585-8e63-47d068af0d2a"/>
+    </producedTypes>
+    <name>СоставнаяКладовая</name>
+    <synonym>
+      <key>ru</key>
+      <value>Составная кладовая</value>
+    </synonym>
+    <comment>Список кладовых составной кладовой</comment>
+    <attributes uuid="92082406-2e30-4489-a3a2-7480d9970d47">
+      <name>Кладовая</name>
+      <synonym>
+        <key>ru</key>
+        <value>Кладовая</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.Кладовые</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillChecking>ShowError</fillChecking>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+  </tabularSections>
+  <tabularSections uuid="b444eca4-05f2-4256-a437-a90352546521">
+    <producedTypes>
+      <objectType typeId="56b7b986-f659-4e57-a7b0-564a8a68e577" valueTypeId="4320a824-af62-402b-8d33-8b4fcaa2fadf"/>
+      <rowType typeId="78306c13-1608-4832-af18-9d2bb1e5c184" valueTypeId="77cfeeb3-604a-4221-b1de-4fa659a2c3a3"/>
+    </producedTypes>
+    <name>ВидыТоваров</name>
+    <synonym>
+      <key>ru</key>
+      <value>Виды товаров</value>
+    </synonym>
+    <attributes uuid="3d0c7bf0-2261-426c-bedc-b55737e987e6">
+      <name>ВидТовара</name>
+      <synonym>
+        <key>ru</key>
+        <value>Вид товара</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.ВидыНоменклатуры</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+  </tabularSections>
+  <tabularSections uuid="e185876c-ee8e-4bea-bd53-e3e21239a09a">
+    <producedTypes>
+      <objectType typeId="a3ac1bf3-0b55-46c1-a588-ddd5de00abf0" valueTypeId="eed67973-1f2c-4c60-853b-3fc8f571511d"/>
+      <rowType typeId="d875f5d6-42d9-4ca7-8279-3c6c5598a112" valueTypeId="af3b813c-8c22-4e0e-a2ce-0cfe88c1a446"/>
+    </producedTypes>
+    <name>ДополнительныеРеквизиты</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дополнительные реквизиты</value>
+    </synonym>
+    <toolTip>
+      <key>ru</key>
+      <value>Набор реквизитов, состав которого определяется компанией.</value>
+    </toolTip>
+    <standardAttributes>
+      <dataHistory>Use</dataHistory>
+      <name>LineNumber</name>
+      <fillValue xsi:type="core:UndefinedValue"/>
+      <fullTextSearch>Use</fullTextSearch>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+    </standardAttributes>
+    <attributes uuid="3e832c97-ad00-4d39-b345-72ec93de624a">
+      <name>Свойство</name>
+      <synonym>
+        <key>ru</key>
+        <value>Свойство</value>
+      </synonym>
+      <type>
+        <types>ChartOfCharacteristicTypesRef.ДополнительныеРеквизитыИСведения</types>
+      </type>
+      <toolTip>
+        <key>ru</key>
+        <value>Дополнительный реквизит</value>
+      </toolTip>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <createOnInput>Use</createOnInput>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="4de749c4-9e44-4775-950f-1541662a03ac">
+      <name>Значение</name>
+      <synonym>
+        <key>ru</key>
+        <value>Значение</value>
+      </synonym>
+      <type>
+        <types>Characteristic.ДополнительныеРеквизитыИСведения</types>
+      </type>
+      <toolTip>
+        <key>ru</key>
+        <value>Значение дополнительного реквизита</value>
+      </toolTip>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <choiceParameterLinks>
+        <name>Отбор.Владелец</name>
+        <field>Catalog.Кладовые.TabularSection.ДополнительныеРеквизиты.Attribute.Свойство</field>
+      </choiceParameterLinks>
+      <createOnInput>Use</createOnInput>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="eb7fc7ed-f31f-47c6-8ca6-702697ffe1c7">
+      <name>ТекстоваяСтрока</name>
+      <synonym>
+        <key>ru</key>
+        <value>Текстовая строка</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers/>
+      </type>
+      <toolTip>
+        <key>ru</key>
+        <value>Полный текст строкового дополнительного реквизита</value>
+      </toolTip>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+  </tabularSections>
+  <forms uuid="1b07103e-2cd3-487a-b163-dfed4149de7b">
+    <name>ФормаЭлемента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма элемента</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="2fa0736a-5635-46e4-b5ae-d41529be9043">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="e46dee8c-2e3a-401e-979d-a1d7070a88e4">
+    <name>ФормаВыбора</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма выбора</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:Catalog>

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="fba819f5-8425-4647-bbc8-2fef51f60ab2">
+  <producedTypes>
+    <refType typeId="56885daa-6275-44db-bd43-06592491c2f0" valueTypeId="447f3036-f01b-4050-bbbb-cb5ec4adc1af"/>
+    <listType typeId="34731e38-c648-46a9-90bf-2df0fafefd7f" valueTypeId="b4927812-4245-4515-869d-eb1d03f2a081"/>
+    <managerType typeId="477843ed-56ae-41a5-aa52-424d6cb44f9b" valueTypeId="6906cf4b-a1fb-47e6-bd32-dc036e0defce"/>
+  </producedTypes>
+  <name>ВариантыРазмещенияТовара</name>
+  <synonym>
+    <key>ru</key>
+    <value>Варианты размещения товара</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <defaultListForm>Enum.ВариантыРазмещенияТовара.Form.ФормаСписка</defaultListForm>
+  <defaultChoiceForm>Enum.ВариантыРазмещенияТовара.Form.ФормаВыбора</defaultChoiceForm>
+  <enumValues uuid="bec1dec7-723c-4925-a397-add7b02bb55b">
+    <name>СКоробки</name>
+    <synonym>
+      <key>ru</key>
+      <value>С коробки</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="695645fa-56fe-420c-b1ff-5aae8ea77faa">
+    <name>ПаллетоМестами</name>
+    <synonym>
+      <key>ru</key>
+      <value>Паллето-местами в пустое место</value>
+    </synonym>
+    <comment>Размещение паллета в пустое место</comment>
+  </enumValues>
+  <enumValues uuid="3f696024-d739-4c13-a7aa-3b8a5a874e8f">
+    <name>ПаллетоМестамиРаспылениеВНепустыеМеста</name>
+    <synonym>
+      <key>ru</key>
+      <value>Паллето-местами добавление в непустые</value>
+    </synonym>
+    <comment>Паллето-местами добавление в непустые</comment>
+  </enumValues>
+  <enumValues uuid="8fc20600-23cb-4bcc-acfc-67544af5c4a8">
+    <name>ЦелымиПаллетами</name>
+    <synonym>
+      <key>ru</key>
+      <value>Целыми паллетами</value>
+    </synonym>
+    <comment>Размещение целыми паллетами</comment>
+  </enumValues>
+  <enumValues uuid="01258b7d-0b3d-4c73-bb06-9c498b5608d7">
+    <name>МиксПаллет</name>
+    <synonym>
+      <key>ru</key>
+      <value>Микс паллет</value>
+    </synonym>
+    <comment>Размещение целыми паллетами</comment>
+  </enumValues>
+  <forms uuid="cf74d8e1-dd81-4c09-9a22-191bff49b1d3">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="e6ef4362-7d0f-4dee-8437-a90f2f4c51df">
+    <name>ФормаВыбора</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма выбора</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:Enum>

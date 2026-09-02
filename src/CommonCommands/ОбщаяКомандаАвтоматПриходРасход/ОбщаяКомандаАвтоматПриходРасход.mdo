@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonCommand xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="1b712d6d-f097-40a5-a006-eb3be35dc988">
+  <name>ОбщаяКомандаАвтоматПриходРасход</name>
+  <synonym>
+    <key>ru</key>
+    <value>Автомат приход/расход (F11)</value>
+  </synonym>
+  <comment>Запуск модуля автомата прихода/расхода по документу</comment>
+  <group>CommandGroup.КомандыДействийДокумента</group>
+  <commandParameterType>
+    <types>DocumentRef.ЗаказПоставщику</types>
+    <types>DocumentRef.ВозвратТоваровОтПокупателя</types>
+    <types>DocumentRef.ТребованиеНаРазгрузку</types>
+    <types>DocumentRef.ТранспортныйЛист</types>
+    <types>DocumentRef.ЗаявкаПокупателя</types>
+    <types>DocumentRef.ВнутреннийЗаказ</types>
+    <types>DocumentRef.СписаниеТМЦ</types>
+    <types>DocumentRef.АктПриема</types>
+    <types>DocumentRef.ВозвратТоваровПоставщику</types>
+  </commandParameterType>
+  <modifiesData>true</modifiesData>
+  <toolTip>
+    <key>ru</key>
+    <value>Запуск модуля автомата прихода/расхода по документу</value>
+  </toolTip>
+  <shortcut>F11</shortcut>
+</mdclass:CommonCommand>

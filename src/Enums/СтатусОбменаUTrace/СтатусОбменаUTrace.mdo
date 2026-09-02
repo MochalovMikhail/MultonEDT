@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e5b921a7-79f2-468b-b258-29585396bc36">
+  <producedTypes>
+    <refType typeId="72f39b93-3631-415e-b08c-78b81efb4d22" valueTypeId="0b81981b-e24b-4d8c-bfe0-c64053fe699a"/>
+    <listType typeId="89aa8bc9-0840-4cf5-9aad-1aba53835eef" valueTypeId="6d1d3e0d-fb67-47e0-8f2f-98c149a775cf"/>
+    <managerType typeId="d10a6210-5577-4288-8b16-95cc2a4b814b" valueTypeId="076cbddc-0cd0-4764-8897-dc95a745d63a"/>
+  </producedTypes>
+  <name>СтатусОбменаUTrace</name>
+  <synonym>
+    <key>ru</key>
+    <value>Статус обмена Utrace</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="4e6fbe62-d05d-4970-af0c-e4b8f9ffd21c">
+    <name>ВыгрузкаНеДоступна</name>
+    <synonym>
+      <key>ru</key>
+      <value>Выгрузка не доступна</value>
+    </synonym>
+    <comment>Выгрузка не доступна</comment>
+  </enumValues>
+  <enumValues uuid="69a5d9b8-897e-4ace-b4e0-5fb5780fffe5">
+    <name>ВОчередиВыгрузки</name>
+    <synonym>
+      <key>ru</key>
+      <value>В очереди выгрузки</value>
+    </synonym>
+    <comment>Ожидание выгрузки на сервер UTrace</comment>
+  </enumValues>
+  <enumValues uuid="adf6dd32-aa50-4d7a-9cf8-fbd72de616ef">
+    <name>ОжиданиеОтвета</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ожидание валидации</value>
+    </synonym>
+    <comment>Ожидание ответа (валидации) от сервера UTrace</comment>
+  </enumValues>
+  <enumValues uuid="12869317-ecd1-4103-beb1-3e1be5be7724">
+    <name>Выгружен</name>
+    <synonym>
+      <key>ru</key>
+      <value>Выгружен</value>
+    </synonym>
+    <comment>Получен положительный ответ от сервера UTrace</comment>
+  </enumValues>
+  <enumValues uuid="c4904338-1807-489c-81cb-141f90015acb">
+    <name>Ошибка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ошибка</value>
+    </synonym>
+    <comment>Получен отрицательный ответ от сервера UTrace</comment>
+  </enumValues>
+  <enumValues uuid="f18b8478-e906-46d7-b114-278d59ba23ec">
+    <name>ПовторнаяВыгрузка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Повторная выгрузка</value>
+    </synonym>
+    <comment>Требуется повторная выгрузка</comment>
+  </enumValues>
+  <enumValues uuid="75828ac0-bcd4-428b-b373-592317c8c32e">
+    <name>ВыгружатьсяНеБудет</name>
+    <synonym>
+      <key>ru</key>
+      <value>Выгружаться не будет</value>
+    </synonym>
+    <comment>Признак указывает, что паллет выгружаться в Ютрэйс не будет</comment>
+  </enumValues>
+</mdclass:Enum>

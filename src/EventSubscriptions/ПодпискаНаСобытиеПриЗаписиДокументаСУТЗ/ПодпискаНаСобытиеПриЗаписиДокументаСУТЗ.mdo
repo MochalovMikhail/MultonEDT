@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:EventSubscription xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e403ddf2-1429-4f55-b5a3-9791b1236242">
+  <name>ПодпискаНаСобытиеПриЗаписиДокументаСУТЗ</name>
+  <synonym>
+    <key>ru</key>
+    <value>Подписка на событие при записи документа СУТЗ</value>
+  </synonym>
+  <source>
+    <types>DocumentObject.СпецификацияРасхода</types>
+    <types>DocumentObject.УправленческийОстаток</types>
+    <types>DocumentObject.БлокировкаДвиженийСУТЗ</types>
+    <types>DocumentObject.СпецификацияПеремещения</types>
+    <types>DocumentObject.ПересчетСклада</types>
+    <types>DocumentObject.ДвижениеПоСкладу</types>
+    <types>DocumentObject.СпецификацияПрихода</types>
+    <types>DocumentObject.ОтгрузочныйЛистПоТоварам</types>
+  </source>
+  <event>OnWrite</event>
+  <handler>CommonModule.омПодпискаНаСобытияДокументов.ОбработчикСобытияПриЗаписиДокументаСУТЗ</handler>
+</mdclass:EventSubscription>

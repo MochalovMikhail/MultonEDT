@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:ScheduledJob xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="2d5d68d6-c612-451f-a022-e330cae1edb4">
+  <name>ПополнениеСтатическихКладовых</name>
+  <synonym>
+    <key>ru</key>
+    <value>Пополнение статических кладовых</value>
+  </synonym>
+  <methodName>CommonModule.омАвтоматЗапускаПополненияСтандарт.АвтоматЗапускаПополненияСтатическихКладовых_РЗ</methodName>
+  <use>true</use>
+  <restartCountOnFailure>3</restartCountOnFailure>
+  <restartIntervalOnFailure>10</restartIntervalOnFailure>
+</mdclass:ScheduledJob>

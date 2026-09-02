@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="017b6e83-8092-4445-80be-b24171528c1c">
+  <producedTypes>
+    <objectType typeId="2d5274f6-e7ba-46ec-8cd9-1df4c615a4af" valueTypeId="927eec71-088b-4585-b6d4-0376057adc73"/>
+    <managerType typeId="02b9d720-5800-4224-9f5f-6a61269318fa" valueTypeId="8e2905f9-435a-4587-92b2-56e043f98025"/>
+  </producedTypes>
+  <name>УдалениеНеиспользуемыхЭлементовСправочников</name>
+  <synonym>
+    <key>ru</key>
+    <value>Удаление неиспользуемых элементов справочников</value>
+  </synonym>
+  <comment>Поиск и удаление неиспользуемых элементов справочников</comment>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>DataProcessor.УдалениеНеиспользуемыхЭлементовСправочников.Form.Форма</defaultForm>
+  <attributes uuid="c8d8e026-967c-4e72-b518-6b396059b64a">
+    <name>СписокСправочников</name>
+    <synonym>
+      <key>ru</key>
+      <value>Список справочников</value>
+    </synonym>
+    <type>
+      <types>ValueTable</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <forms uuid="645236e8-db9c-4193-8f15-c609e54159d0">
+    <name>Форма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="935ed97c-2483-4a6f-941d-73b7e3b5e7f6">
+    <name>ФормаНастройкаОтбора</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма настройка отбора</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:DataProcessor>

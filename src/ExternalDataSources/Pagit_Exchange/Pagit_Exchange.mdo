@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:ExternalDataSource xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d0329f94-993c-4226-855b-0266294c619c">
+  <producedTypes>
+    <managerType typeId="4c4994df-16d3-45f1-8926-95da1830a234" valueTypeId="7bca8868-9f3b-4b0d-a2c6-9d5fe4803752"/>
+    <tablesManagerType typeId="f42628ad-0554-46f2-9823-8c735aa895c4" valueTypeId="2518aef9-a612-4aee-a9f3-85567373eb4f"/>
+    <cubesManagerType typeId="a8fbeecc-a1f0-416c-872c-db08c424acce" valueTypeId="8a88ef12-c412-4fef-8852-0a0fd241d2f2"/>
+  </producedTypes>
+  <name>Pagit_Exchange</name>
+  <synonym>
+    <key>ru</key>
+    <value>Pagit exchange</value>
+  </synonym>
+  <tables>ExternalDataSource.Pagit_Exchange.Table.dbo_WmsTables</tables>
+</mdclass:ExternalDataSource>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="dcdb0b0c-0648-402a-aa96-fb2cf5e35ed5">
+  <producedTypes>
+    <objectType typeId="adfaebe7-bfe6-41bb-abbc-e4d5389917a4" valueTypeId="53d136ba-a13c-4a0e-bd1b-ca2b55b70e82"/>
+    <managerType typeId="f109a796-e4e0-451e-8b57-7c60f8642dfd" valueTypeId="ca02e4f7-b4d4-4150-b5bf-b3848865679c"/>
+  </producedTypes>
+  <name>СверкаПриходаСПроизводства</name>
+  <synonym>
+    <key>ru</key>
+    <value>Сверка прихода с производства</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>Report.СверкаПриходаСПроизводства.Form.ФормаОтчета</defaultForm>
+  <mainDataCompositionSchema>Report.СверкаПриходаСПроизводства.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <forms uuid="4becac8f-47f9-4050-ac15-fc24e08eeabc">
+    <name>ФормаОтчета</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <templates uuid="d1784e9f-397e-4155-b92f-c0440bb90176">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+  <templates uuid="a4372912-13f6-4263-9d6c-fa6c00a3769d">
+    <name>ОсновнаяСхемаКомпоновкиДанных1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных1</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

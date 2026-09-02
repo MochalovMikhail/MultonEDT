@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="3f7b5f29-79a4-455c-9d2b-eb56cff3782a">
+  <producedTypes>
+    <objectType typeId="458a63a0-add2-4c5f-8d1c-9108a75e7659" valueTypeId="754eaf31-f82b-488d-8db4-13e04d7f1798"/>
+    <refType typeId="990ea2f1-3416-4862-a44a-c33b9adb1403" valueTypeId="921de058-7359-40b1-af27-7f954d2c81b7"/>
+    <selectionType typeId="bf59adfb-9a3d-40c6-8512-41836322e2e4" valueTypeId="7084685c-12c6-4203-aa24-13b6c8bb81f8"/>
+    <listType typeId="60fdb217-db84-4382-9527-7012f5865037" valueTypeId="df98724d-b637-47cb-b9c2-80a8865faa44"/>
+    <managerType typeId="d5c4ef9f-862f-426e-9825-b8c5ca2b235f" valueTypeId="a715d91d-760c-40b1-9699-ee892f49ca38"/>
+  </producedTypes>
+  <name>ВариантыПриходаНаСклад</name>
+  <synonym>
+    <key>ru</key>
+    <value>Варианты прихода на склад</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.ВариантыПриходаНаСклад.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.ВариантыПриходаНаСклад.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>2</codeLength>
+  <descriptionLength>30</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <predefined>
+    <items id="874ada1c-8d13-441b-9a27-415a218246d9">
+      <name>ВозвратОтКлиента</name>
+      <description>Возврат от клиента</description>
+      <code xsi:type="core:StringValue">
+        <value>02</value>
+      </code>
+    </items>
+    <items id="877622e6-a22d-4c5a-801d-3c778d228db4">
+      <name>ПриходВОтгрузку</name>
+      <description>Приход в кладовую отгрузки</description>
+      <code xsi:type="core:StringValue">
+        <value>06</value>
+      </code>
+    </items>
+    <items id="be519c0e-3a66-4563-a85e-e2271529a57b">
+      <name>ПриходГутта</name>
+      <description>Приход ГУТТА</description>
+      <code xsi:type="core:StringValue">
+        <value>05</value>
+      </code>
+    </items>
+    <items id="5bf31730-ac93-4b9f-943a-a4c30b20e918">
+      <name>ПриходИзОрла</name>
+      <description>Приход из Орла</description>
+      <code xsi:type="core:StringValue">
+        <value>04</value>
+      </code>
+    </items>
+    <items id="bf4dc5a2-e6db-42b4-9996-899ea1d372ce">
+      <name>ПриходСПроизводства</name>
+      <description>Приход с производства</description>
+      <code xsi:type="core:StringValue">
+        <value>01</value>
+      </code>
+    </items>
+    <items id="a293af29-9014-41d7-ba0e-8d50d897dead">
+      <name>ПриходСоСклада</name>
+      <description>Приход со склада</description>
+      <code xsi:type="core:StringValue">
+        <value>03</value>
+      </code>
+    </items>
+  </predefined>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <defaultObjectForm>Catalog.ВариантыПриходаНаСклад.Form.ФормаЭлемента</defaultObjectForm>
+  <defaultListForm>Catalog.ВариантыПриходаНаСклад.Form.ФормаСписка</defaultListForm>
+  <defaultChoiceForm>Catalog.ВариантыПриходаНаСклад.Form.ФормаВыбора</defaultChoiceForm>
+  <forms uuid="43e90c6d-5e5f-4794-8dbb-d73453cd273f">
+    <name>ФормаЭлемента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма элемента</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="80cd8556-c080-481a-b731-513ce02ad4bc">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="233e4dac-77db-489d-864a-3d8cd0af6f30">
+    <name>ФормаВыбора</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма выбора</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:Catalog>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="5171e1f9-79df-403c-b169-0470dc7e0bd7">
+  <name>ОбменДанными</name>
+  <synonym>
+    <key>ru</key>
+    <value>Обмен данными АСУ/СУТЗ</value>
+  </synonym>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>Enum.ТребованияПоСертификатам</content>
+  <content>CommonPicture.ПиктограммыЖурналаДокументов_1</content>
+  <content>Enum.ТипТовараКладовой</content>
+  <content>Enum.ТипыСкладскихОпераций</content>
+  <content>Enum.СтатусОперацииМобСУТЗ</content>
+  <content>Role.МенеджерСУТЗ</content>
+  <content>Role.АдминистраторСУТЗ</content>
+  <content>DataProcessor.ФайловыйОбменЗагрузка</content>
+  <content>DataProcessor.ФайловыйОбменXML</content>
+  <subsystems>ОчередьВыгрузки</subsystems>
+  <subsystems>ПланыОбмена</subsystems>
+  <parentSubsystem>Subsystem.МобильнаяСУТЗ</parentSubsystem>
+</mdclass:Subsystem>

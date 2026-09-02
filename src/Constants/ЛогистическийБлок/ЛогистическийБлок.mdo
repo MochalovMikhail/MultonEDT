@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="538f8a57-a675-4313-9bd6-b14cbec3cbc5">
+  <producedTypes>
+    <managerType typeId="44ba8992-2be4-4116-bb40-519af432dc4f" valueTypeId="5f2ef4c4-e073-4939-9f01-76263dc60af0"/>
+    <valueManagerType typeId="834a6dd4-b24f-4498-948d-3a5483f0f6be" valueTypeId="b688bd54-1e30-4f9c-b97f-c8f7ca59c0ca"/>
+    <valueKeyType typeId="33999010-8270-521e-a973-02e76c2a9941" valueTypeId="de7ae0f6-c0a3-5824-9302-3eb357590b6b"/>
+  </producedTypes>
+  <name>ЛогистическийБлок</name>
+  <synonym>
+    <key>ru</key>
+    <value>Логистический блок</value>
+  </synonym>
+  <type>
+    <types>CatalogRef.Логистика</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

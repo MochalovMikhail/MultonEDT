@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="10c78f98-882f-4da1-9721-93684f304ca1">
+  <producedTypes>
+    <objectType typeId="5eaaf505-b8e3-4c2b-8184-b91ebf7f2375" valueTypeId="28145346-084a-4e5e-8345-2900efd64a47"/>
+    <managerType typeId="bd11f2cf-9868-4b26-8282-0ff4ce1bb37b" valueTypeId="36457bf4-eea4-4359-b413-4ec8a177ac58"/>
+  </producedTypes>
+  <name>ЗагрузкаИзСУТЗ77</name>
+  <synonym>
+    <key>ru</key>
+    <value>Загрузка из СУТЗ77</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>DataProcessor.ЗагрузкаИзСУТЗ77.Form.ОсновнаяФорма</defaultForm>
+  <attributes uuid="f2378d97-5360-4ca3-8ac8-fe962ba2e832">
+    <name>ЗагрузкаГруппНоменклатуры</name>
+    <synonym>
+      <key>ru</key>
+      <value>Загрузка групп номенклатуры</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="74f7f5cd-4264-462b-bac1-ec4dc1db8760">
+    <name>СинхронизацияНоменклатуры</name>
+    <synonym>
+      <key>ru</key>
+      <value>Синхронизация номенклатуры</value>
+    </synonym>
+    <comment>Синхронизация элементов номенклатуры</comment>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="505d5d4a-a99c-4ffa-be1b-4a71e492abfc">
+    <name>ЗагрузитьВкус</name>
+    <synonym>
+      <key>ru</key>
+      <value>Загрузить вкус</value>
+    </synonym>
+    <comment>Справочник Вкус</comment>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="84bfdd1b-6c9b-4a33-a670-7fbc0767c2c1">
+    <name>ЗагрузитьБренды</name>
+    <synonym>
+      <key>ru</key>
+      <value>Загрузить бренды</value>
+    </synonym>
+    <comment>Справочник Бренды</comment>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="8f44a5b0-020c-41e9-8cbd-346987287d73">
+    <name>ЗагрузитьЕдиницыИзмерения</name>
+    <synonym>
+      <key>ru</key>
+      <value>Загрузить единицы измерения</value>
+    </synonym>
+    <comment>Справочник Единиц измерения</comment>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="0729ef8d-45e1-477a-923f-b159389e7106">
+    <name>ЗагрузитьСтепениЖесткости</name>
+    <synonym>
+      <key>ru</key>
+      <value>Загрузить степени жесткости</value>
+    </synonym>
+    <comment>Справочник Степени жесткости</comment>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="3c136283-17f7-4cda-9c99-1ce1bf2e56bd">
+    <name>ЗагрузитьВидыОтгрузки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Загрузить виды отгрузки</value>
+    </synonym>
+    <comment>Справочник Вкус</comment>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="49e6ad09-e1ab-4151-91f3-72836a29dad4">
+    <name>ЗагрузитьТипПаллета</name>
+    <synonym>
+      <key>ru</key>
+      <value>Загрузить тип паллета</value>
+    </synonym>
+    <comment>Справочник Типы паллет</comment>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="03310bda-c4ad-470b-9a68-f009cb47340d">
+    <name>ЗагрузитьНастройкиМодуляОтбора</name>
+    <synonym>
+      <key>ru</key>
+      <value>Загрузить настройки модуля отбора</value>
+    </synonym>
+    <comment>Справочник Вкус</comment>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="7bbd0755-f904-4adb-ab31-b022ef9c9fb1">
+    <name>ЗагрузитьИнвентаризацию</name>
+    <synonym>
+      <key>ru</key>
+      <value>Загрузить инвентаризацию</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="8157fe64-d4da-4f22-8181-b1544df2eb0c">
+    <name>ЗагрузитьСтеллажи</name>
+    <synonym>
+      <key>ru</key>
+      <value>Загрузить стеллажи</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="f2399f00-c5a3-4df9-861e-4a383c9cdab4">
+    <name>ЗагрузитьКладовые</name>
+    <synonym>
+      <key>ru</key>
+      <value>Загрузить кладовые</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="ee638ca1-b175-46ea-b918-7a3e22ee6e4a">
+    <name>ЗагрузитьКодыРазмещения</name>
+    <synonym>
+      <key>ru</key>
+      <value>Загрузить коды размещения</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="d8a0316d-acb4-4f4f-bd1f-9596a7c4da0c">
+    <name>ЗагрузитьТерриторииСклада</name>
+    <synonym>
+      <key>ru</key>
+      <value>Загрузить территории склада</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="0940dd14-ef84-4260-9285-d30a875aa133">
+    <name>ЗагрузитьSSCC</name>
+    <synonym>
+      <key>ru</key>
+      <value>Загрузить SSCC</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="26bca109-70e2-4bd3-b76a-8f7f25f5a76f">
+    <name>ЗагрузитьИсториюSSCC</name>
+    <synonym>
+      <key>ru</key>
+      <value>Загрузить историю SSCC</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="9af2d8d9-0ae4-4828-8018-58ba7bcfc15e">
+    <name>ЗагрузитьДанныеПоСтеллажам</name>
+    <synonym>
+      <key>ru</key>
+      <value>Загрузить данные по стеллажным конструкциям</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="c4246dff-e1f3-4c04-962f-ca6159bea11e">
+    <name>ЗагрузитьСклады</name>
+    <synonym>
+      <key>ru</key>
+      <value>Загрузить склады</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="14dd8175-64d6-4999-b01e-a0ecb8561344">
+    <name>ЗагрузитьКонтрагентов</name>
+    <synonym>
+      <key>ru</key>
+      <value>Загрузить контрагентов</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <forms uuid="53b45d55-3d9a-4376-8761-7b864d44e7ba">
+    <name>ОсновнаяФорма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная форма</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <templates uuid="41e790ce-daf7-47f7-b01a-d617bb04ac02">
+    <name>СхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:DataProcessor>

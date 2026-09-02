@@ -1,0 +1,290 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="830fc260-4993-4f0e-84b5-480313285449">
+  <producedTypes>
+    <selectionType typeId="128875b8-242c-4de0-b354-effe0bf5d5ad" valueTypeId="ee8bed3f-1d66-4263-984c-9fadbd4ea800"/>
+    <listType typeId="081e21f6-8c6f-4a41-8752-22c08d92ecb2" valueTypeId="c27cf402-5628-4947-a5b4-5c9f88ecf52f"/>
+    <managerType typeId="d26cdb78-eb23-4b7c-8125-be161fed8fce" valueTypeId="c796e7f3-4bb2-40f5-9ba5-03e81bab8917"/>
+    <recordSetType typeId="a91a47bb-e531-4f16-8929-e02c0c3ce3d9" valueTypeId="c3a68fa7-48ac-4f71-813d-e9b03c706185"/>
+    <recordKeyType typeId="c17df226-3fa5-4cd8-91bd-b97450cc82f9" valueTypeId="ba6a2ec7-315c-47ac-8911-a64ee421da1a"/>
+    <recordType typeId="59689553-7c02-4d3d-9895-5b554d728e89" valueTypeId="c81a61bc-177a-4704-a6fb-a0123b9bc690"/>
+    <recordManagerType typeId="8a1c5b57-9c8d-4914-b614-cdca6f97ccfe" valueTypeId="64f077d4-d141-4132-a260-7d43dde91b54"/>
+  </producedTypes>
+  <name>ОчередьЗагрузкиСообщенийUTrace</name>
+  <synonym>
+    <key>ru</key>
+    <value>Очередь загрузки сообщений Utrace</value>
+  </synonym>
+  <dataHistory>Use</dataHistory>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <defaultRecordForm>InformationRegister.ОчередьЗагрузкиСообщенийUTrace.Form.ФормаЗаписи</defaultRecordForm>
+  <defaultListForm>InformationRegister.ОчередьЗагрузкиСообщенийUTrace.Form.ФормаСписка</defaultListForm>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <enableTotalsSliceLast>true</enableTotalsSliceLast>
+  <recordPresentation>
+    <key>ru</key>
+    <value>Очередь загрузки сообщений Utrace</value>
+  </recordPresentation>
+  <extendedRecordPresentation>
+    <key>ru</key>
+    <value>Очередь загрузки сообщений Utrace</value>
+  </extendedRecordPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>Очередь загрузки сообщений Utrace</value>
+  </listPresentation>
+  <extendedListPresentation>
+    <key>ru</key>
+    <value>Очередь загрузки сообщений Utrace</value>
+  </extendedListPresentation>
+  <resources uuid="e38d37a2-78a0-4c0a-b55c-20fef4cc0606">
+    <name>OperationType</name>
+    <synonym>
+      <key>ru</key>
+      <value>Тип операции</value>
+    </synonym>
+    <comment>Список допустимых значений</comment>
+    <type>
+      <types>EnumRef.ТипыОперацийUTrace</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="1b3cd0eb-62f8-4720-b9cb-adc97cd0730d">
+    <name>createdAt</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата создания сообщения </value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <indexing>Index</indexing>
+  </resources>
+  <resources uuid="f90a0dfe-3be0-47a0-95b8-c4e4c1bd618b">
+    <name>ВремяЗагрузки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Время загрузки в СУТЗ</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="f006ce49-51ab-48a9-b267-898f6ee71ea4">
+    <name>СтатусЗагрузки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Статус загрузки</value>
+    </synonym>
+    <comment>0 - не прочитано, 1 - прочитано и загружено, 2 - ошибка загрузки</comment>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>1</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <indexing>Index</indexing>
+  </resources>
+  <attributes uuid="71066762-0279-4e1b-8e2c-91d6449183e6">
+    <name>operationBody</name>
+    <synonym>
+      <key>ru</key>
+      <value>Operation body</value>
+    </synonym>
+    <comment>Структурированное тело сообщения </comment>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue"/>
+  </attributes>
+  <attributes uuid="dcae17e9-b236-4118-935a-5eeb97a294ad">
+    <name>ResponseStatus</name>
+    <synonym>
+      <key>ru</key>
+      <value>Response status</value>
+    </synonym>
+    <comment>Статус ответа сервера UTrace</comment>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>5</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="03333802-5578-4814-aa5a-f0e747fbd400">
+    <name>Error</name>
+    <synonym>
+      <key>ru</key>
+      <value>Error</value>
+    </synonym>
+    <comment>Наименование ошибки</comment>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>50</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="5767a4d7-8670-47e4-ba38-e737801593d7">
+    <name>Message</name>
+    <synonym>
+      <key>ru</key>
+      <value>Message</value>
+    </synonym>
+    <comment>Описание ошибки</comment>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="e38f4d20-2c01-4a06-9752-d8c10498c847">
+    <name>ExternalMessageID</name>
+    <synonym>
+      <key>ru</key>
+      <value>ExternalMessageID</value>
+    </synonym>
+    <comment>Идентификатор сообщения в системе СУТЗ</comment>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>36</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <indexing>Index</indexing>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="67530afd-2c93-4b94-a665-c3ac6104e883">
+    <name>operationBodyValueStorage</name>
+    <synonym>
+      <key>ru</key>
+      <value>Operation body value storage</value>
+    </synonym>
+    <comment>Operation body value storage</comment>
+    <type>
+      <types>ValueStorage</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <dimensions uuid="925200dd-d549-45a0-849d-e056872a0aa4">
+    <name>MessageID</name>
+    <synonym>
+      <key>ru</key>
+      <value>Идентификатор сообщения</value>
+    </synonym>
+    <comment>Идентификатор сообщения в системе Utrace HUB</comment>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>36</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <denyIncompleteValues>true</denyIncompleteValues>
+    <indexing>Index</indexing>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <forms uuid="e6d74611-97cf-49d4-8896-772c12921335">
+    <name>ФормаЗаписи</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма записи</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="a5128be4-8a3c-4c0f-b9b0-97722fee6907">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:InformationRegister>

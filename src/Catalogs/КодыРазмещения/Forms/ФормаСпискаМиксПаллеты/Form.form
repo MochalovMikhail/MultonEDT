@@ -1,0 +1,4304 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<form:Form xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:form="http://g5.1c.ru/v8/dt/form" xmlns:schema="http://g5.1c.ru/v8/dt/data-composition-system/schema">
+  <title>
+    <key>ru</key>
+    <value>Коды размещения</value>
+  </title>
+  <items xsi:type="form:FormGroup">
+    <name>СписокКомпоновщикНастроекПользовательскиеНастройки</name>
+    <id>1</id>
+    <visible>true</visible>
+    <enabled>true</enabled>
+    <userVisible>
+      <common>true</common>
+    </userVisible>
+    <title>
+      <key>ru</key>
+      <value>Фильтры списка</value>
+    </title>
+    <verticalStretch>false</verticalStretch>
+    <extendedTooltip>
+      <name>СписокКомпоновщикНастроекПользовательскиеНастройкиРасширеннаяПодсказка</name>
+      <id>2</id>
+      <type>Label</type>
+      <autoMaxWidth>true</autoMaxWidth>
+      <autoMaxHeight>true</autoMaxHeight>
+      <extInfo xsi:type="form:LabelDecorationExtInfo">
+        <horizontalAlign>Left</horizontalAlign>
+      </extInfo>
+    </extendedTooltip>
+    <type>UsualGroup</type>
+    <extInfo xsi:type="form:UsualGroupExtInfo">
+      <group>Vertical</group>
+      <behavior>Collapsible</behavior>
+      <collapsedRepresentationTitle>
+        <key>ru</key>
+        <value>Настройка фильтров</value>
+      </collapsedRepresentationTitle>
+      <representation>StrongSeparation</representation>
+      <showLeftMargin>true</showLeftMargin>
+      <united>true</united>
+      <showTitle>true</showTitle>
+      <throughAlign>Auto</throughAlign>
+      <currentRowUse>Auto</currentRowUse>
+    </extInfo>
+  </items>
+  <items xsi:type="form:FormGroup">
+    <name>ГруппаСтраницы</name>
+    <id>46</id>
+    <items xsi:type="form:FormGroup">
+      <name>СтраницаВыбор</name>
+      <id>48</id>
+      <items xsi:type="form:Table">
+        <name>ОстаткиТаблица</name>
+        <id>52</id>
+        <visible>true</visible>
+        <enabled>true</enabled>
+        <userVisible>
+          <common>true</common>
+        </userVisible>
+        <dataPath xsi:type="form:DataPath">
+          <segments>ОстаткиТаблица</segments>
+        </dataPath>
+        <titleLocation>None</titleLocation>
+        <excludedCommands>Copy</excludedCommands>
+        <excludedCommands>Create</excludedCommands>
+        <excludedCommands>CreateFolder</excludedCommands>
+        <items xsi:type="form:FormField">
+          <name>ОстаткиТаблицаКод</name>
+          <id>83</id>
+          <title>
+            <key>ru</key>
+            <value>Код размещения</value>
+          </title>
+          <visible>true</visible>
+          <enabled>true</enabled>
+          <userVisible>
+            <common>true</common>
+          </userVisible>
+          <dataPath xsi:type="form:DataPath">
+            <segments>ОстаткиТаблица.Ссылка</segments>
+          </dataPath>
+          <extendedTooltip>
+            <name>ОстаткиТаблицаКодРасширеннаяПодсказка</name>
+            <id>85</id>
+            <type>Label</type>
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <extInfo xsi:type="form:LabelDecorationExtInfo">
+              <horizontalAlign>Left</horizontalAlign>
+            </extInfo>
+          </extendedTooltip>
+          <contextMenu>
+            <name>ОстаткиТаблицаКодКонтекстноеМеню</name>
+            <id>84</id>
+            <autoFill>true</autoFill>
+          </contextMenu>
+          <type>LabelField</type>
+          <editMode>Enter</editMode>
+          <showInHeader>true</showInHeader>
+          <headerHorizontalAlign>Left</headerHorizontalAlign>
+          <showInFooter>true</showInFooter>
+          <extInfo xsi:type="form:LabelFieldExtInfo">
+            <width>12</width>
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+          </extInfo>
+        </items>
+        <items xsi:type="form:FormField">
+          <name>ОстаткиТаблицаКладовая</name>
+          <id>80</id>
+          <visible>true</visible>
+          <enabled>true</enabled>
+          <userVisible>
+            <common>true</common>
+          </userVisible>
+          <dataPath xsi:type="form:DataPath">
+            <segments>ОстаткиТаблица.КладоваяЯчейки</segments>
+          </dataPath>
+          <extendedTooltip>
+            <name>ОстаткиТаблицаКладоваяРасширеннаяПодсказка</name>
+            <id>82</id>
+            <type>Label</type>
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <extInfo xsi:type="form:LabelDecorationExtInfo">
+              <horizontalAlign>Left</horizontalAlign>
+            </extInfo>
+          </extendedTooltip>
+          <contextMenu>
+            <name>ОстаткиТаблицаКладоваяКонтекстноеМеню</name>
+            <id>81</id>
+            <autoFill>true</autoFill>
+          </contextMenu>
+          <type>LabelField</type>
+          <editMode>Enter</editMode>
+          <showInHeader>true</showInHeader>
+          <headerHorizontalAlign>Left</headerHorizontalAlign>
+          <showInFooter>true</showInFooter>
+          <extInfo xsi:type="form:LabelFieldExtInfo">
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+          </extInfo>
+        </items>
+        <items xsi:type="form:FormField">
+          <name>ОстаткиТаблицаАртикул</name>
+          <id>65</id>
+          <visible>true</visible>
+          <enabled>true</enabled>
+          <userVisible>
+            <common>true</common>
+          </userVisible>
+          <dataPath xsi:type="form:DataPath">
+            <segments>ОстаткиТаблица.КодSAP</segments>
+          </dataPath>
+          <extendedTooltip>
+            <name>ОстаткиТаблицаАртикулРасширеннаяПодсказка</name>
+            <id>67</id>
+            <type>Label</type>
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <extInfo xsi:type="form:LabelDecorationExtInfo">
+              <horizontalAlign>Left</horizontalAlign>
+            </extInfo>
+          </extendedTooltip>
+          <contextMenu>
+            <name>ОстаткиТаблицаАртикулКонтекстноеМеню</name>
+            <id>66</id>
+            <autoFill>true</autoFill>
+          </contextMenu>
+          <type>LabelField</type>
+          <editMode>Enter</editMode>
+          <showInHeader>true</showInHeader>
+          <headerHorizontalAlign>Left</headerHorizontalAlign>
+          <showInFooter>true</showInFooter>
+          <extInfo xsi:type="form:LabelFieldExtInfo">
+            <width>12</width>
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+          </extInfo>
+        </items>
+        <items xsi:type="form:FormField">
+          <name>ОстаткиТаблицаТоварРегистра</name>
+          <id>128</id>
+          <title>
+            <key>ru</key>
+            <value>Номенклатура</value>
+          </title>
+          <visible>true</visible>
+          <enabled>true</enabled>
+          <userVisible>
+            <common>true</common>
+          </userVisible>
+          <dataPath xsi:type="form:DataPath">
+            <segments>ОстаткиТаблица.ТоварРегистра</segments>
+          </dataPath>
+          <extendedTooltip>
+            <name>ОстаткиТаблицаТоварРегистраРасширеннаяПодсказка</name>
+            <id>130</id>
+            <type>Label</type>
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <extInfo xsi:type="form:LabelDecorationExtInfo">
+              <horizontalAlign>Left</horizontalAlign>
+            </extInfo>
+          </extendedTooltip>
+          <contextMenu>
+            <name>ОстаткиТаблицаТоварРегистраКонтекстноеМеню</name>
+            <id>129</id>
+            <autoFill>true</autoFill>
+          </contextMenu>
+          <type>LabelField</type>
+          <editMode>Enter</editMode>
+          <showInHeader>true</showInHeader>
+          <headerHorizontalAlign>Left</headerHorizontalAlign>
+          <showInFooter>true</showInFooter>
+          <extInfo xsi:type="form:LabelFieldExtInfo">
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+          </extInfo>
+        </items>
+        <items xsi:type="form:FormField">
+          <name>ОстаткиТаблицаЕдиницаИзмерения</name>
+          <id>68</id>
+          <title>
+            <key>ru</key>
+            <value>Ед.изм</value>
+          </title>
+          <visible>true</visible>
+          <enabled>true</enabled>
+          <userVisible>
+            <common>true</common>
+          </userVisible>
+          <dataPath xsi:type="form:DataPath">
+            <segments>ОстаткиТаблица.ЕдиницаИзмеренияРегистра</segments>
+          </dataPath>
+          <extendedTooltip>
+            <name>ОстаткиТаблицаЕдиницаИзмеренияРасширеннаяПодсказка</name>
+            <id>70</id>
+            <type>Label</type>
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <extInfo xsi:type="form:LabelDecorationExtInfo">
+              <horizontalAlign>Left</horizontalAlign>
+            </extInfo>
+          </extendedTooltip>
+          <contextMenu>
+            <name>ОстаткиТаблицаЕдиницаИзмеренияКонтекстноеМеню</name>
+            <id>69</id>
+            <autoFill>true</autoFill>
+          </contextMenu>
+          <type>LabelField</type>
+          <editMode>Enter</editMode>
+          <showInHeader>true</showInHeader>
+          <headerHorizontalAlign>Left</headerHorizontalAlign>
+          <showInFooter>true</showInFooter>
+          <extInfo xsi:type="form:LabelFieldExtInfo">
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+          </extInfo>
+        </items>
+        <items xsi:type="form:FormField">
+          <name>ОстаткиТаблицаИтогоОстаток</name>
+          <id>74</id>
+          <title>
+            <key>ru</key>
+            <value>Остаток</value>
+          </title>
+          <visible>true</visible>
+          <enabled>true</enabled>
+          <userVisible>
+            <common>true</common>
+          </userVisible>
+          <dataPath xsi:type="form:DataPath">
+            <segments>ОстаткиТаблица.ИтогоОстаток</segments>
+          </dataPath>
+          <extendedTooltip>
+            <name>ОстаткиТаблицаИтогоОстатокРасширеннаяПодсказка</name>
+            <id>76</id>
+            <type>Label</type>
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <extInfo xsi:type="form:LabelDecorationExtInfo">
+              <horizontalAlign>Left</horizontalAlign>
+            </extInfo>
+          </extendedTooltip>
+          <contextMenu>
+            <name>ОстаткиТаблицаИтогоОстатокКонтекстноеМеню</name>
+            <id>75</id>
+            <autoFill>true</autoFill>
+          </contextMenu>
+          <type>LabelField</type>
+          <editMode>Enter</editMode>
+          <showInHeader>true</showInHeader>
+          <headerHorizontalAlign>Left</headerHorizontalAlign>
+          <showInFooter>true</showInFooter>
+          <extInfo xsi:type="form:LabelFieldExtInfo">
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+          </extInfo>
+        </items>
+        <items xsi:type="form:FormField">
+          <name>ОстаткиТаблицаИтогоОжидаемый</name>
+          <id>71</id>
+          <title>
+            <key>ru</key>
+            <value>Ожидаемый</value>
+          </title>
+          <visible>true</visible>
+          <enabled>true</enabled>
+          <userVisible>
+            <common>true</common>
+          </userVisible>
+          <dataPath xsi:type="form:DataPath">
+            <segments>ОстаткиТаблица.ИтогоОжидаемый</segments>
+          </dataPath>
+          <extendedTooltip>
+            <name>ОстаткиТаблицаИтогоОжидаемыйРасширеннаяПодсказка</name>
+            <id>73</id>
+            <type>Label</type>
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <extInfo xsi:type="form:LabelDecorationExtInfo">
+              <horizontalAlign>Left</horizontalAlign>
+            </extInfo>
+          </extendedTooltip>
+          <contextMenu>
+            <name>ОстаткиТаблицаИтогоОжидаемыйКонтекстноеМеню</name>
+            <id>72</id>
+            <autoFill>true</autoFill>
+          </contextMenu>
+          <type>LabelField</type>
+          <editMode>Enter</editMode>
+          <showInHeader>true</showInHeader>
+          <headerHorizontalAlign>Left</headerHorizontalAlign>
+          <showInFooter>true</showInFooter>
+          <extInfo xsi:type="form:LabelFieldExtInfo">
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+          </extInfo>
+        </items>
+        <items xsi:type="form:FormField">
+          <name>ОстаткиТаблицаИтогоРезерв</name>
+          <id>77</id>
+          <title>
+            <key>ru</key>
+            <value>Резерв</value>
+          </title>
+          <visible>true</visible>
+          <enabled>true</enabled>
+          <userVisible>
+            <common>true</common>
+          </userVisible>
+          <dataPath xsi:type="form:DataPath">
+            <segments>ОстаткиТаблица.ИтогоРезерв</segments>
+          </dataPath>
+          <extendedTooltip>
+            <name>ОстаткиТаблицаИтогоРезервРасширеннаяПодсказка</name>
+            <id>79</id>
+            <type>Label</type>
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <extInfo xsi:type="form:LabelDecorationExtInfo">
+              <horizontalAlign>Left</horizontalAlign>
+            </extInfo>
+          </extendedTooltip>
+          <contextMenu>
+            <name>ОстаткиТаблицаИтогоРезервКонтекстноеМеню</name>
+            <id>78</id>
+            <autoFill>true</autoFill>
+          </contextMenu>
+          <type>LabelField</type>
+          <editMode>Enter</editMode>
+          <showInHeader>true</showInHeader>
+          <headerHorizontalAlign>Left</headerHorizontalAlign>
+          <showInFooter>true</showInFooter>
+          <extInfo xsi:type="form:LabelFieldExtInfo">
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+          </extInfo>
+        </items>
+        <items xsi:type="form:FormField">
+          <name>ОстаткиТаблицаКоличествоПаллет</name>
+          <id>89</id>
+          <visible>true</visible>
+          <enabled>true</enabled>
+          <userVisible>
+            <common>true</common>
+          </userVisible>
+          <dataPath xsi:type="form:DataPath">
+            <segments>ОстаткиТаблица.КоличествоПаллет</segments>
+          </dataPath>
+          <extendedTooltip>
+            <name>ОстаткиТаблицаКоличествоПаллетРасширеннаяПодсказка</name>
+            <id>91</id>
+            <type>Label</type>
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <extInfo xsi:type="form:LabelDecorationExtInfo">
+              <horizontalAlign>Left</horizontalAlign>
+            </extInfo>
+          </extendedTooltip>
+          <contextMenu>
+            <name>ОстаткиТаблицаКоличествоПаллетКонтекстноеМеню</name>
+            <id>90</id>
+            <autoFill>true</autoFill>
+          </contextMenu>
+          <type>LabelField</type>
+          <editMode>Enter</editMode>
+          <showInHeader>true</showInHeader>
+          <headerHorizontalAlign>Left</headerHorizontalAlign>
+          <showInFooter>true</showInFooter>
+          <extInfo xsi:type="form:LabelFieldExtInfo">
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+          </extInfo>
+        </items>
+        <items xsi:type="form:FormField">
+          <name>ОстаткиТаблицаКоличествоКор</name>
+          <id>86</id>
+          <visible>true</visible>
+          <enabled>true</enabled>
+          <userVisible>
+            <common>true</common>
+          </userVisible>
+          <dataPath xsi:type="form:DataPath">
+            <segments>ОстаткиТаблица.КоличествоКоробок</segments>
+          </dataPath>
+          <extendedTooltip>
+            <name>ОстаткиТаблицаКоличествоКорРасширеннаяПодсказка</name>
+            <id>88</id>
+            <type>Label</type>
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <extInfo xsi:type="form:LabelDecorationExtInfo">
+              <horizontalAlign>Left</horizontalAlign>
+            </extInfo>
+          </extendedTooltip>
+          <contextMenu>
+            <name>ОстаткиТаблицаКоличествоКорКонтекстноеМеню</name>
+            <id>87</id>
+            <autoFill>true</autoFill>
+          </contextMenu>
+          <type>LabelField</type>
+          <editMode>Enter</editMode>
+          <showInHeader>true</showInHeader>
+          <headerHorizontalAlign>Left</headerHorizontalAlign>
+          <showInFooter>true</showInFooter>
+          <extInfo xsi:type="form:LabelFieldExtInfo">
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+          </extInfo>
+        </items>
+        <items xsi:type="form:FormField">
+          <name>ОстаткиТаблицаКоличествоШт</name>
+          <id>92</id>
+          <visible>true</visible>
+          <enabled>true</enabled>
+          <userVisible>
+            <common>true</common>
+          </userVisible>
+          <dataPath xsi:type="form:DataPath">
+            <segments>ОстаткиТаблица.КоличествоШтук</segments>
+          </dataPath>
+          <extendedTooltip>
+            <name>ОстаткиТаблицаКоличествоШтРасширеннаяПодсказка</name>
+            <id>94</id>
+            <type>Label</type>
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <extInfo xsi:type="form:LabelDecorationExtInfo">
+              <horizontalAlign>Left</horizontalAlign>
+            </extInfo>
+          </extendedTooltip>
+          <contextMenu>
+            <name>ОстаткиТаблицаКоличествоШтКонтекстноеМеню</name>
+            <id>93</id>
+            <autoFill>true</autoFill>
+          </contextMenu>
+          <type>LabelField</type>
+          <editMode>Enter</editMode>
+          <showInHeader>true</showInHeader>
+          <headerHorizontalAlign>Left</headerHorizontalAlign>
+          <showInFooter>true</showInFooter>
+          <extInfo xsi:type="form:LabelFieldExtInfo">
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+          </extInfo>
+        </items>
+        <items xsi:type="form:FormField">
+          <name>ОстаткиТаблицаСрокГодности</name>
+          <id>116</id>
+          <visible>true</visible>
+          <enabled>true</enabled>
+          <userVisible>
+            <common>true</common>
+          </userVisible>
+          <dataPath xsi:type="form:DataPath">
+            <segments>ОстаткиТаблица.СрокГодности</segments>
+          </dataPath>
+          <extendedTooltip>
+            <name>ОстаткиТаблицаСрокГодностиРасширеннаяПодсказка</name>
+            <id>118</id>
+            <type>Label</type>
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <extInfo xsi:type="form:LabelDecorationExtInfo">
+              <horizontalAlign>Left</horizontalAlign>
+            </extInfo>
+          </extendedTooltip>
+          <contextMenu>
+            <name>ОстаткиТаблицаСрокГодностиКонтекстноеМеню</name>
+            <id>117</id>
+            <autoFill>true</autoFill>
+          </contextMenu>
+          <type>LabelField</type>
+          <editMode>Enter</editMode>
+          <showInHeader>true</showInHeader>
+          <headerHorizontalAlign>Left</headerHorizontalAlign>
+          <showInFooter>true</showInFooter>
+          <extInfo xsi:type="form:LabelFieldExtInfo">
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <format>
+              <key>ru</key>
+              <value>ДФ=dd.MM.yyyy</value>
+            </format>
+          </extInfo>
+        </items>
+        <items xsi:type="form:FormField">
+          <name>ОстаткиТаблицаТипКонтейнера</name>
+          <id>125</id>
+          <visible>true</visible>
+          <enabled>true</enabled>
+          <userVisible>
+            <common>true</common>
+          </userVisible>
+          <dataPath xsi:type="form:DataPath">
+            <segments>ОстаткиТаблица.ТипКонтейнера</segments>
+          </dataPath>
+          <extendedTooltip>
+            <name>ОстаткиТаблицаТипКонтейнераРасширеннаяПодсказка</name>
+            <id>127</id>
+            <type>Label</type>
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <extInfo xsi:type="form:LabelDecorationExtInfo">
+              <horizontalAlign>Left</horizontalAlign>
+            </extInfo>
+          </extendedTooltip>
+          <contextMenu>
+            <name>ОстаткиТаблицаТипКонтейнераКонтекстноеМеню</name>
+            <id>126</id>
+            <autoFill>true</autoFill>
+          </contextMenu>
+          <type>LabelField</type>
+          <editMode>Enter</editMode>
+          <showInHeader>true</showInHeader>
+          <headerHorizontalAlign>Left</headerHorizontalAlign>
+          <showInFooter>true</showInFooter>
+          <extInfo xsi:type="form:LabelFieldExtInfo">
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+          </extInfo>
+        </items>
+        <items xsi:type="form:FormField">
+          <name>ОстаткиТаблицаТоварЯчейки</name>
+          <id>131</id>
+          <title>
+            <key>ru</key>
+            <value>Товар прописан</value>
+          </title>
+          <visible>true</visible>
+          <enabled>true</enabled>
+          <userVisible>
+            <common>true</common>
+          </userVisible>
+          <dataPath xsi:type="form:DataPath">
+            <segments>ОстаткиТаблица.ТоварЯчейки</segments>
+          </dataPath>
+          <extendedTooltip>
+            <name>ОстаткиТаблицаТоварЯчейкиРасширеннаяПодсказка</name>
+            <id>133</id>
+            <type>Label</type>
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <extInfo xsi:type="form:LabelDecorationExtInfo">
+              <horizontalAlign>Left</horizontalAlign>
+            </extInfo>
+          </extendedTooltip>
+          <contextMenu>
+            <name>ОстаткиТаблицаТоварЯчейкиКонтекстноеМеню</name>
+            <id>132</id>
+            <autoFill>true</autoFill>
+          </contextMenu>
+          <type>LabelField</type>
+          <editMode>Enter</editMode>
+          <showInHeader>true</showInHeader>
+          <headerHorizontalAlign>Left</headerHorizontalAlign>
+          <showInFooter>true</showInFooter>
+          <extInfo xsi:type="form:LabelFieldExtInfo">
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+          </extInfo>
+        </items>
+        <items xsi:type="form:FormField">
+          <name>ОстаткиТаблицаСостояниеЯчейки</name>
+          <id>113</id>
+          <visible>true</visible>
+          <enabled>true</enabled>
+          <userVisible>
+            <common>true</common>
+          </userVisible>
+          <dataPath xsi:type="form:DataPath">
+            <segments>ОстаткиТаблица.СостояниеЯчейки</segments>
+          </dataPath>
+          <extendedTooltip>
+            <name>ОстаткиТаблицаСостояниеЯчейкиРасширеннаяПодсказка</name>
+            <id>115</id>
+            <type>Label</type>
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <extInfo xsi:type="form:LabelDecorationExtInfo">
+              <horizontalAlign>Left</horizontalAlign>
+            </extInfo>
+          </extendedTooltip>
+          <contextMenu>
+            <name>ОстаткиТаблицаСостояниеЯчейкиКонтекстноеМеню</name>
+            <id>114</id>
+            <autoFill>true</autoFill>
+          </contextMenu>
+          <type>LabelField</type>
+          <editMode>Enter</editMode>
+          <showInHeader>true</showInHeader>
+          <headerHorizontalAlign>Left</headerHorizontalAlign>
+          <showInFooter>true</showInFooter>
+          <extInfo xsi:type="form:LabelFieldExtInfo">
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+          </extInfo>
+        </items>
+        <items xsi:type="form:FormField">
+          <name>КоличествоПаллетВСтеллаже</name>
+          <id>259</id>
+          <title>
+            <key>ru</key>
+            <value>Паллет в стеллаже</value>
+          </title>
+          <visible>true</visible>
+          <enabled>true</enabled>
+          <userVisible>
+            <common>true</common>
+          </userVisible>
+          <dataPath xsi:type="form:DataPath">
+            <segments>ОстаткиТаблица.КоличествоПаллетВСтеллаже</segments>
+          </dataPath>
+          <extendedTooltip>
+            <name>КоличествоПаллетВСтеллажеРасширеннаяПодсказка</name>
+            <id>261</id>
+            <type>Label</type>
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <extInfo xsi:type="form:LabelDecorationExtInfo">
+              <horizontalAlign>Left</horizontalAlign>
+            </extInfo>
+          </extendedTooltip>
+          <contextMenu>
+            <name>КоличествоПаллетВСтеллажеКонтекстноеМеню</name>
+            <id>260</id>
+            <autoFill>true</autoFill>
+          </contextMenu>
+          <type>LabelField</type>
+          <editMode>Enter</editMode>
+          <showInHeader>true</showInHeader>
+          <headerHorizontalAlign>Left</headerHorizontalAlign>
+          <showInFooter>true</showInFooter>
+          <extInfo xsi:type="form:LabelFieldExtInfo">
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+          </extInfo>
+        </items>
+        <items xsi:type="form:FormField">
+          <name>ОстаточныйСрокГодности</name>
+          <id>262</id>
+          <title>
+            <key>ru</key>
+            <value>ОСГ, %</value>
+          </title>
+          <visible>true</visible>
+          <enabled>true</enabled>
+          <userVisible>
+            <common>true</common>
+          </userVisible>
+          <dataPath xsi:type="form:DataPath">
+            <segments>ОстаткиТаблица.ОстаточныйСрокГодности</segments>
+          </dataPath>
+          <extendedTooltip>
+            <name>ОстаточныйСрокГодностиРасширеннаяПодсказка</name>
+            <id>264</id>
+            <type>Label</type>
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <extInfo xsi:type="form:LabelDecorationExtInfo">
+              <horizontalAlign>Left</horizontalAlign>
+            </extInfo>
+          </extendedTooltip>
+          <contextMenu>
+            <name>ОстаточныйСрокГодностиКонтекстноеМеню</name>
+            <id>263</id>
+            <autoFill>true</autoFill>
+          </contextMenu>
+          <type>LabelField</type>
+          <editMode>Enter</editMode>
+          <showInHeader>true</showInHeader>
+          <headerHorizontalAlign>Left</headerHorizontalAlign>
+          <showInFooter>true</showInFooter>
+          <extInfo xsi:type="form:LabelFieldExtInfo">
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+          </extInfo>
+        </items>
+        <items xsi:type="form:FormField">
+          <name>ОстаточныйСрокГодностиДней</name>
+          <id>268</id>
+          <title>
+            <key>ru</key>
+            <value>ОСГ, дней</value>
+          </title>
+          <visible>true</visible>
+          <enabled>true</enabled>
+          <userVisible>
+            <common>true</common>
+          </userVisible>
+          <dataPath xsi:type="form:DataPath">
+            <segments>ОстаткиТаблица.ОстаточныйСрокГодностиДней</segments>
+          </dataPath>
+          <extendedTooltip>
+            <name>ОстаточныйСрокГодностиДнейРасширеннаяПодсказка</name>
+            <id>270</id>
+            <type>Label</type>
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <extInfo xsi:type="form:LabelDecorationExtInfo">
+              <horizontalAlign>Left</horizontalAlign>
+            </extInfo>
+          </extendedTooltip>
+          <contextMenu>
+            <name>ОстаточныйСрокГодностиДнейКонтекстноеМеню</name>
+            <id>269</id>
+            <autoFill>true</autoFill>
+          </contextMenu>
+          <type>LabelField</type>
+          <editMode>Enter</editMode>
+          <showInHeader>true</showInHeader>
+          <headerHorizontalAlign>Left</headerHorizontalAlign>
+          <showInFooter>true</showInFooter>
+          <extInfo xsi:type="form:LabelFieldExtInfo">
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+          </extInfo>
+        </items>
+        <autoCommandBar>
+          <name>ОстаткиТаблицаКоманднаяПанель</name>
+          <id>54</id>
+          <horizontalAlign>Left</horizontalAlign>
+          <autoFill>true</autoFill>
+        </autoCommandBar>
+        <handlers>
+          <event>OnActivateRow</event>
+          <name>ОстаткиТаблицаПриАктивизацииСтроки</name>
+        </handlers>
+        <searchStringAddition>
+          <name>ОстаткиТаблицаСтрокаПоиска</name>
+          <id>56</id>
+          <extendedTooltip>
+            <name>ОстаткиТаблицаСтрокаПоискаРасширеннаяПодсказка</name>
+            <id>58</id>
+            <type>Label</type>
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <extInfo xsi:type="form:LabelDecorationExtInfo">
+              <horizontalAlign>Left</horizontalAlign>
+            </extInfo>
+          </extendedTooltip>
+          <contextMenu>
+            <name>ОстаткиТаблицаСтрокаПоискаКонтекстноеМеню</name>
+            <id>57</id>
+            <autoFill>true</autoFill>
+          </contextMenu>
+          <source>ОстаткиТаблица</source>
+          <extInfo xsi:type="form:SearchStringAdditionExtInfo">
+            <autoMaxWidth>true</autoMaxWidth>
+          </extInfo>
+        </searchStringAddition>
+        <viewStatusAddition>
+          <name>ОстаткиТаблицаСостояниеПросмотра</name>
+          <id>59</id>
+          <extendedTooltip>
+            <name>ОстаткиТаблицаСостояниеПросмотраРасширеннаяПодсказка</name>
+            <id>61</id>
+            <type>Label</type>
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <extInfo xsi:type="form:LabelDecorationExtInfo">
+              <horizontalAlign>Left</horizontalAlign>
+            </extInfo>
+          </extendedTooltip>
+          <contextMenu>
+            <name>ОстаткиТаблицаСостояниеПросмотраКонтекстноеМеню</name>
+            <id>60</id>
+            <autoFill>true</autoFill>
+          </contextMenu>
+          <type>ViewStatusAddition</type>
+          <source>ОстаткиТаблица</source>
+          <extInfo xsi:type="form:ViewStatusAdditionExtInfo">
+            <autoMaxWidth>true</autoMaxWidth>
+          </extInfo>
+        </viewStatusAddition>
+        <searchControlAddition>
+          <name>ОстаткиТаблицаУправлениеПоиском</name>
+          <id>62</id>
+          <extendedTooltip>
+            <name>ОстаткиТаблицаУправлениеПоискомРасширеннаяПодсказка</name>
+            <id>64</id>
+            <type>Label</type>
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <extInfo xsi:type="form:LabelDecorationExtInfo">
+              <horizontalAlign>Left</horizontalAlign>
+            </extInfo>
+          </extendedTooltip>
+          <contextMenu>
+            <name>ОстаткиТаблицаУправлениеПоискомКонтекстноеМеню</name>
+            <id>63</id>
+            <autoFill>true</autoFill>
+          </contextMenu>
+          <type>SearchControlAddition</type>
+          <source>ОстаткиТаблица</source>
+          <extInfo xsi:type="form:SearchControlAdditionExtInfo">
+            <autoMaxWidth>true</autoMaxWidth>
+          </extInfo>
+        </searchControlAddition>
+        <extendedTooltip>
+          <name>ОстаткиТаблицаРасширеннаяПодсказка</name>
+          <id>55</id>
+          <type>Label</type>
+          <autoMaxWidth>true</autoMaxWidth>
+          <autoMaxHeight>true</autoMaxHeight>
+          <extInfo xsi:type="form:LabelDecorationExtInfo">
+            <horizontalAlign>Left</horizontalAlign>
+          </extInfo>
+        </extendedTooltip>
+        <contextMenu>
+          <name>ОстаткиТаблицаКонтекстноеМеню</name>
+          <id>53</id>
+          <autoFill>true</autoFill>
+        </contextMenu>
+        <representation>HierarchicalList</representation>
+        <changeRowSet>true</changeRowSet>
+        <changeRowOrder>true</changeRowOrder>
+        <autoMaxWidth>true</autoMaxWidth>
+        <autoMaxHeight>true</autoMaxHeight>
+        <autoMaxRowsCount>true</autoMaxRowsCount>
+        <choiceMode>true</choiceMode>
+        <selectionMode>MultiRow</selectionMode>
+        <header>true</header>
+        <headerHeight>1</headerHeight>
+        <footerHeight>1</footerHeight>
+        <horizontalScrollBar>AutoUse</horizontalScrollBar>
+        <verticalScrollBar>AutoUse</verticalScrollBar>
+        <horizontalLines>true</horizontalLines>
+        <verticalLines>true</verticalLines>
+        <useAlternationRowColor>true</useAlternationRowColor>
+        <searchOnInput>Auto</searchOnInput>
+        <initialListView>Auto</initialListView>
+        <horizontalStretch>true</horizontalStretch>
+        <verticalStretch>true</verticalStretch>
+        <enableStartDrag>true</enableStartDrag>
+        <enableDrag>true</enableDrag>
+        <fileDragMode>AsFileRef</fileDragMode>
+        <rowPictureDataPath xsi:type="form:DataPath">
+          <segments>ОстаткиТаблица.DefaultPicture</segments>
+        </rowPictureDataPath>
+        <extInfo xsi:type="form:DynamicListTableExtInfo">
+          <autoRefresh>true</autoRefresh>
+          <autoRefreshPeriod>60</autoRefreshPeriod>
+          <period>
+            <startDate>0001-01-01T00:00:00</startDate>
+            <endDate>0001-01-01T00:00:00</endDate>
+          </period>
+          <restoreCurrentRow>true</restoreCurrentRow>
+          <topLevelParent xsi:type="core:UndefinedValue"/>
+          <allowGettingCurrentRowURL>true</allowGettingCurrentRowURL>
+          <userSettingsGroup>СписокКомпоновщикНастроекПользовательскиеНастройки</userSettingsGroup>
+        </extInfo>
+      </items>
+      <items xsi:type="form:FormGroup">
+        <name>ГруппаОстаткиПоЯчейке</name>
+        <id>186</id>
+        <items xsi:type="form:FormGroup">
+          <name>СтраницыОстаткиПоЯчейке</name>
+          <id>206</id>
+          <items xsi:type="form:FormGroup">
+            <name>СтраницаОстаткиПоТоварам</name>
+            <id>208</id>
+            <items xsi:type="form:Table">
+              <name>ОстаткиПоЯчейке</name>
+              <id>149</id>
+              <visible>true</visible>
+              <enabled>true</enabled>
+              <userVisible>
+                <common>true</common>
+              </userVisible>
+              <dataPath xsi:type="form:DataPath">
+                <segments>ОстаткиПоЯчейке</segments>
+              </dataPath>
+              <items xsi:type="form:FormField">
+                <name>ОстаткиПоЯчейкеАртикул</name>
+                <id>197</id>
+                <title>
+                  <key>ru</key>
+                  <value>Артикул товара</value>
+                </title>
+                <visible>true</visible>
+                <enabled>true</enabled>
+                <userVisible>
+                  <common>true</common>
+                </userVisible>
+                <dataPath xsi:type="form:DataPath">
+                  <segments>ОстаткиПоЯчейке.Артикул</segments>
+                </dataPath>
+                <extendedTooltip>
+                  <name>ОстаткиПоЯчейкеАртикулРасширеннаяПодсказка</name>
+                  <id>199</id>
+                  <type>Label</type>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </extendedTooltip>
+                <contextMenu>
+                  <name>ОстаткиПоЯчейкеАртикулКонтекстноеМеню</name>
+                  <id>198</id>
+                  <autoFill>true</autoFill>
+                </contextMenu>
+                <type>LabelField</type>
+                <editMode>Enter</editMode>
+                <showInHeader>true</showInHeader>
+                <headerHorizontalAlign>Left</headerHorizontalAlign>
+                <showInFooter>true</showInFooter>
+                <extInfo xsi:type="form:LabelFieldExtInfo">
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                </extInfo>
+              </items>
+              <items xsi:type="form:FormField">
+                <name>ОстаткиПоЯчейкеНоменклатура</name>
+                <id>171</id>
+                <visible>true</visible>
+                <enabled>true</enabled>
+                <userVisible>
+                  <common>true</common>
+                </userVisible>
+                <dataPath xsi:type="form:DataPath">
+                  <segments>ОстаткиПоЯчейке.Номенклатура</segments>
+                </dataPath>
+                <extendedTooltip>
+                  <name>ОстаткиПоЯчейкеНоменклатураРасширеннаяПодсказка</name>
+                  <id>173</id>
+                  <type>Label</type>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </extendedTooltip>
+                <contextMenu>
+                  <name>ОстаткиПоЯчейкеНоменклатураКонтекстноеМеню</name>
+                  <id>172</id>
+                  <autoFill>true</autoFill>
+                </contextMenu>
+                <type>LabelField</type>
+                <editMode>Enter</editMode>
+                <showInHeader>true</showInHeader>
+                <headerHorizontalAlign>Left</headerHorizontalAlign>
+                <showInFooter>true</showInFooter>
+                <extInfo xsi:type="form:LabelFieldExtInfo">
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                </extInfo>
+              </items>
+              <items xsi:type="form:FormField">
+                <name>ОстаткиПоЯчейкеЕдиницаИзмерения</name>
+                <id>162</id>
+                <title>
+                  <key>ru</key>
+                  <value>Ед.изм</value>
+                </title>
+                <visible>true</visible>
+                <enabled>true</enabled>
+                <userVisible>
+                  <common>true</common>
+                </userVisible>
+                <dataPath xsi:type="form:DataPath">
+                  <segments>ОстаткиПоЯчейке.ЕдиницаИзмерения</segments>
+                </dataPath>
+                <extendedTooltip>
+                  <name>ОстаткиПоЯчейкеЕдиницаИзмеренияРасширеннаяПодсказка</name>
+                  <id>164</id>
+                  <type>Label</type>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </extendedTooltip>
+                <contextMenu>
+                  <name>ОстаткиПоЯчейкеЕдиницаИзмеренияКонтекстноеМеню</name>
+                  <id>163</id>
+                  <autoFill>true</autoFill>
+                </contextMenu>
+                <type>LabelField</type>
+                <editMode>Enter</editMode>
+                <showInHeader>true</showInHeader>
+                <headerHorizontalAlign>Left</headerHorizontalAlign>
+                <showInFooter>true</showInFooter>
+                <extInfo xsi:type="form:LabelFieldExtInfo">
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                </extInfo>
+              </items>
+              <items xsi:type="form:FormField">
+                <name>ОстаткиПоЯчейкеИтогоОстаток</name>
+                <id>165</id>
+                <title>
+                  <key>ru</key>
+                  <value>Остаток</value>
+                </title>
+                <visible>true</visible>
+                <enabled>true</enabled>
+                <userVisible>
+                  <common>true</common>
+                </userVisible>
+                <dataPath xsi:type="form:DataPath">
+                  <segments>ОстаткиПоЯчейке.ИтогоОстаток</segments>
+                </dataPath>
+                <extendedTooltip>
+                  <name>ОстаткиПоЯчейкеИтогоОстатокРасширеннаяПодсказка</name>
+                  <id>167</id>
+                  <type>Label</type>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </extendedTooltip>
+                <contextMenu>
+                  <name>ОстаткиПоЯчейкеИтогоОстатокКонтекстноеМеню</name>
+                  <id>166</id>
+                  <autoFill>true</autoFill>
+                </contextMenu>
+                <type>LabelField</type>
+                <horizontalAlign>Center</horizontalAlign>
+                <editMode>Enter</editMode>
+                <showInHeader>true</showInHeader>
+                <headerHorizontalAlign>Left</headerHorizontalAlign>
+                <showInFooter>true</showInFooter>
+                <extInfo xsi:type="form:LabelFieldExtInfo">
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                </extInfo>
+              </items>
+              <items xsi:type="form:FormField">
+                <name>ОстаткиПоЯчейкеИтогоРезерв</name>
+                <id>191</id>
+                <title>
+                  <key>ru</key>
+                  <value>Резерв</value>
+                </title>
+                <visible>true</visible>
+                <enabled>true</enabled>
+                <userVisible>
+                  <common>true</common>
+                </userVisible>
+                <dataPath xsi:type="form:DataPath">
+                  <segments>ОстаткиПоЯчейке.ИтогоРезерв</segments>
+                </dataPath>
+                <extendedTooltip>
+                  <name>ОстаткиПоЯчейкеИтогоРезервРасширеннаяПодсказка</name>
+                  <id>193</id>
+                  <type>Label</type>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </extendedTooltip>
+                <contextMenu>
+                  <name>ОстаткиПоЯчейкеИтогоРезервКонтекстноеМеню</name>
+                  <id>192</id>
+                  <autoFill>true</autoFill>
+                </contextMenu>
+                <type>LabelField</type>
+                <horizontalAlign>Center</horizontalAlign>
+                <editMode>Enter</editMode>
+                <showInHeader>true</showInHeader>
+                <headerHorizontalAlign>Left</headerHorizontalAlign>
+                <showInFooter>true</showInFooter>
+                <extInfo xsi:type="form:LabelFieldExtInfo">
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                </extInfo>
+              </items>
+              <items xsi:type="form:FormField">
+                <name>ОстаткиПоЯчейкеИтогоОжидаемый</name>
+                <id>194</id>
+                <title>
+                  <key>ru</key>
+                  <value>Ожидаемый</value>
+                </title>
+                <visible>true</visible>
+                <enabled>true</enabled>
+                <userVisible>
+                  <common>true</common>
+                </userVisible>
+                <dataPath xsi:type="form:DataPath">
+                  <segments>ОстаткиПоЯчейке.ИтогоОжидаемый</segments>
+                </dataPath>
+                <extendedTooltip>
+                  <name>ОстаткиПоЯчейкеИтогоОжидаемыйРасширеннаяПодсказка</name>
+                  <id>196</id>
+                  <type>Label</type>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </extendedTooltip>
+                <contextMenu>
+                  <name>ОстаткиПоЯчейкеИтогоОжидаемыйКонтекстноеМеню</name>
+                  <id>195</id>
+                  <autoFill>true</autoFill>
+                </contextMenu>
+                <type>LabelField</type>
+                <horizontalAlign>Center</horizontalAlign>
+                <editMode>Enter</editMode>
+                <showInHeader>true</showInHeader>
+                <headerHorizontalAlign>Left</headerHorizontalAlign>
+                <showInFooter>true</showInFooter>
+                <extInfo xsi:type="form:LabelFieldExtInfo">
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                </extInfo>
+              </items>
+              <items xsi:type="form:FormField">
+                <name>ОстаткиПоЯчейкеСерийныйНомер</name>
+                <id>174</id>
+                <visible>true</visible>
+                <enabled>true</enabled>
+                <userVisible>
+                  <common>true</common>
+                </userVisible>
+                <dataPath xsi:type="form:DataPath">
+                  <segments>ОстаткиПоЯчейке.СерийныйНомер</segments>
+                </dataPath>
+                <extendedTooltip>
+                  <name>ОстаткиПоЯчейкеСерийныйНомерРасширеннаяПодсказка</name>
+                  <id>176</id>
+                  <type>Label</type>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </extendedTooltip>
+                <contextMenu>
+                  <name>ОстаткиПоЯчейкеСерийныйНомерКонтекстноеМеню</name>
+                  <id>175</id>
+                  <autoFill>true</autoFill>
+                </contextMenu>
+                <type>LabelField</type>
+                <editMode>Enter</editMode>
+                <showInHeader>true</showInHeader>
+                <headerHorizontalAlign>Left</headerHorizontalAlign>
+                <showInFooter>true</showInFooter>
+                <extInfo xsi:type="form:LabelFieldExtInfo">
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                </extInfo>
+              </items>
+              <items xsi:type="form:FormField">
+                <name>ОстаткиПоЯчейкеСрокГодности</name>
+                <id>177</id>
+                <visible>true</visible>
+                <enabled>true</enabled>
+                <userVisible>
+                  <common>true</common>
+                </userVisible>
+                <dataPath xsi:type="form:DataPath">
+                  <segments>ОстаткиПоЯчейке.СрокГодности</segments>
+                </dataPath>
+                <extendedTooltip>
+                  <name>ОстаткиПоЯчейкеСрокГодностиРасширеннаяПодсказка</name>
+                  <id>179</id>
+                  <type>Label</type>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </extendedTooltip>
+                <contextMenu>
+                  <name>ОстаткиПоЯчейкеСрокГодностиКонтекстноеМеню</name>
+                  <id>178</id>
+                  <autoFill>true</autoFill>
+                </contextMenu>
+                <type>LabelField</type>
+                <editMode>Enter</editMode>
+                <showInHeader>true</showInHeader>
+                <headerHorizontalAlign>Left</headerHorizontalAlign>
+                <showInFooter>true</showInFooter>
+                <extInfo xsi:type="form:LabelFieldExtInfo">
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <format>
+                    <key>ru</key>
+                    <value>ДФ=dd.MM.yyyy</value>
+                  </format>
+                </extInfo>
+              </items>
+              <items xsi:type="form:FormField">
+                <name>ОстаткиПоЯчейкеХарактеристикаТовара</name>
+                <id>180</id>
+                <visible>true</visible>
+                <enabled>true</enabled>
+                <userVisible>
+                  <common>true</common>
+                </userVisible>
+                <dataPath xsi:type="form:DataPath">
+                  <segments>ОстаткиПоЯчейке.ХарактеристикаТовара</segments>
+                </dataPath>
+                <extendedTooltip>
+                  <name>ОстаткиПоЯчейкеХарактеристикаТовараРасширеннаяПодсказка</name>
+                  <id>182</id>
+                  <type>Label</type>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </extendedTooltip>
+                <contextMenu>
+                  <name>ОстаткиПоЯчейкеХарактеристикаТовараКонтекстноеМеню</name>
+                  <id>181</id>
+                  <autoFill>true</autoFill>
+                </contextMenu>
+                <type>LabelField</type>
+                <editMode>Enter</editMode>
+                <showInHeader>true</showInHeader>
+                <headerHorizontalAlign>Left</headerHorizontalAlign>
+                <showInFooter>true</showInFooter>
+                <extInfo xsi:type="form:LabelFieldExtInfo">
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                </extInfo>
+              </items>
+              <items xsi:type="form:FormField">
+                <name>ОстаткиПоЯчейкеДокумент</name>
+                <id>242</id>
+                <visible>true</visible>
+                <enabled>true</enabled>
+                <userVisible>
+                  <common>true</common>
+                </userVisible>
+                <dataPath xsi:type="form:DataPath">
+                  <segments>ОстаткиПоЯчейке.Документ</segments>
+                </dataPath>
+                <extendedTooltip>
+                  <name>ОстаткиПоЯчейкеДокументРасширеннаяПодсказка</name>
+                  <id>244</id>
+                  <type>Label</type>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </extendedTooltip>
+                <contextMenu>
+                  <name>ОстаткиПоЯчейкеДокументКонтекстноеМеню</name>
+                  <id>243</id>
+                  <autoFill>true</autoFill>
+                </contextMenu>
+                <type>LabelField</type>
+                <editMode>Enter</editMode>
+                <showInHeader>true</showInHeader>
+                <headerHorizontalAlign>Left</headerHorizontalAlign>
+                <showInFooter>true</showInFooter>
+                <extInfo xsi:type="form:LabelFieldExtInfo">
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                </extInfo>
+              </items>
+              <autoCommandBar>
+                <name>ОстаткиПоЯчейкеКоманднаяПанель</name>
+                <id>151</id>
+                <horizontalAlign>Left</horizontalAlign>
+                <autoFill>true</autoFill>
+              </autoCommandBar>
+              <searchStringAddition>
+                <name>ОстаткиПоЯчейкеСтрокаПоиска</name>
+                <id>153</id>
+                <extendedTooltip>
+                  <name>ОстаткиПоЯчейкеСтрокаПоискаРасширеннаяПодсказка</name>
+                  <id>155</id>
+                  <type>Label</type>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </extendedTooltip>
+                <contextMenu>
+                  <name>ОстаткиПоЯчейкеСтрокаПоискаКонтекстноеМеню</name>
+                  <id>154</id>
+                  <autoFill>true</autoFill>
+                </contextMenu>
+                <source>ОстаткиПоЯчейке</source>
+                <extInfo xsi:type="form:SearchStringAdditionExtInfo">
+                  <autoMaxWidth>true</autoMaxWidth>
+                </extInfo>
+              </searchStringAddition>
+              <viewStatusAddition>
+                <name>ОстаткиПоЯчейкеСостояниеПросмотра</name>
+                <id>156</id>
+                <extendedTooltip>
+                  <name>ОстаткиПоЯчейкеСостояниеПросмотраРасширеннаяПодсказка</name>
+                  <id>158</id>
+                  <type>Label</type>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </extendedTooltip>
+                <contextMenu>
+                  <name>ОстаткиПоЯчейкеСостояниеПросмотраКонтекстноеМеню</name>
+                  <id>157</id>
+                  <autoFill>true</autoFill>
+                </contextMenu>
+                <type>ViewStatusAddition</type>
+                <source>ОстаткиПоЯчейке</source>
+                <extInfo xsi:type="form:ViewStatusAdditionExtInfo">
+                  <autoMaxWidth>true</autoMaxWidth>
+                </extInfo>
+              </viewStatusAddition>
+              <searchControlAddition>
+                <name>ОстаткиПоЯчейкеУправлениеПоиском</name>
+                <id>159</id>
+                <extendedTooltip>
+                  <name>ОстаткиПоЯчейкеУправлениеПоискомРасширеннаяПодсказка</name>
+                  <id>161</id>
+                  <type>Label</type>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </extendedTooltip>
+                <contextMenu>
+                  <name>ОстаткиПоЯчейкеУправлениеПоискомКонтекстноеМеню</name>
+                  <id>160</id>
+                  <autoFill>true</autoFill>
+                </contextMenu>
+                <type>SearchControlAddition</type>
+                <source>ОстаткиПоЯчейке</source>
+                <extInfo xsi:type="form:SearchControlAdditionExtInfo">
+                  <autoMaxWidth>true</autoMaxWidth>
+                </extInfo>
+              </searchControlAddition>
+              <extendedTooltip>
+                <name>ОстаткиПоЯчейкеРасширеннаяПодсказка</name>
+                <id>152</id>
+                <type>Label</type>
+                <autoMaxWidth>true</autoMaxWidth>
+                <autoMaxHeight>true</autoMaxHeight>
+                <extInfo xsi:type="form:LabelDecorationExtInfo">
+                  <horizontalAlign>Left</horizontalAlign>
+                </extInfo>
+              </extendedTooltip>
+              <contextMenu>
+                <name>ОстаткиПоЯчейкеКонтекстноеМеню</name>
+                <id>150</id>
+                <autoFill>true</autoFill>
+              </contextMenu>
+              <representation>HierarchicalList</representation>
+              <changeRowOrder>true</changeRowOrder>
+              <autoMaxWidth>true</autoMaxWidth>
+              <autoMaxHeight>true</autoMaxHeight>
+              <autoMaxRowsCount>true</autoMaxRowsCount>
+              <selectionMode>MultiRow</selectionMode>
+              <header>true</header>
+              <headerHeight>1</headerHeight>
+              <footerHeight>1</footerHeight>
+              <horizontalScrollBar>AutoUse</horizontalScrollBar>
+              <verticalScrollBar>AutoUse</verticalScrollBar>
+              <horizontalLines>true</horizontalLines>
+              <verticalLines>true</verticalLines>
+              <useAlternationRowColor>true</useAlternationRowColor>
+              <searchOnInput>Auto</searchOnInput>
+              <initialListView>Auto</initialListView>
+              <horizontalStretch>true</horizontalStretch>
+              <verticalStretch>true</verticalStretch>
+              <fileDragMode>AsFileRef</fileDragMode>
+              <rowPictureDataPath xsi:type="form:DataPath">
+                <segments>ОстаткиПоЯчейке.DefaultPicture</segments>
+              </rowPictureDataPath>
+              <refreshRequest>PullFromTop</refreshRequest>
+              <extInfo xsi:type="form:DynamicListTableExtInfo">
+                <autoRefresh>true</autoRefresh>
+                <autoRefreshPeriod>60</autoRefreshPeriod>
+                <period>
+                  <startDate>0001-01-01T00:00:00</startDate>
+                  <endDate>0001-01-01T00:00:00</endDate>
+                </period>
+                <topLevelParent xsi:type="core:UndefinedValue"/>
+                <showRoot>true</showRoot>
+                <allowGettingCurrentRowURL>true</allowGettingCurrentRowURL>
+              </extInfo>
+            </items>
+            <visible>true</visible>
+            <enabled>true</enabled>
+            <userVisible>
+              <common>true</common>
+            </userVisible>
+            <title>
+              <key>ru</key>
+              <value>Остатки по товарам</value>
+            </title>
+            <toolTip>
+              <key>ru</key>
+              <value>Страница остатки по товарам</value>
+            </toolTip>
+            <extendedTooltip>
+              <name>СтраницаОстаткиПоТоварамРасширеннаяПодсказка</name>
+              <id>209</id>
+              <type>Label</type>
+              <autoMaxWidth>true</autoMaxWidth>
+              <autoMaxHeight>true</autoMaxHeight>
+              <extInfo xsi:type="form:LabelDecorationExtInfo">
+                <horizontalAlign>Left</horizontalAlign>
+              </extInfo>
+            </extendedTooltip>
+            <type>Page</type>
+            <extInfo xsi:type="form:PageGroupExtInfo">
+              <group>Vertical</group>
+              <showTitle>true</showTitle>
+            </extInfo>
+          </items>
+          <items xsi:type="form:FormGroup">
+            <name>СтраницаОстаткиПоПЭ</name>
+            <id>210</id>
+            <items xsi:type="form:Table">
+              <name>ОстаткиПоПаллетнымЭтикеткам</name>
+              <id>212</id>
+              <visible>true</visible>
+              <enabled>true</enabled>
+              <userVisible>
+                <common>true</common>
+              </userVisible>
+              <dataPath xsi:type="form:DataPath">
+                <segments>ОстаткиПоПаллетнымЭтикеткам</segments>
+              </dataPath>
+              <titleLocation>None</titleLocation>
+              <items xsi:type="form:FormField">
+                <name>ОстаткиПоПаллетнымЭтикеткамПаллетнаяЭтикетка</name>
+                <id>225</id>
+                <visible>true</visible>
+                <enabled>true</enabled>
+                <userVisible>
+                  <common>true</common>
+                </userVisible>
+                <dataPath xsi:type="form:DataPath">
+                  <segments>ОстаткиПоПаллетнымЭтикеткам.ПаллетнаяЭтикетка</segments>
+                </dataPath>
+                <extendedTooltip>
+                  <name>ОстаткиПоПаллетнымЭтикеткамПаллетнаяЭтикеткаРасширеннаяПодсказка</name>
+                  <id>227</id>
+                  <type>Label</type>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </extendedTooltip>
+                <contextMenu>
+                  <name>ОстаткиПоПаллетнымЭтикеткамПаллетнаяЭтикеткаКонтекстноеМеню</name>
+                  <id>226</id>
+                  <autoFill>true</autoFill>
+                </contextMenu>
+                <type>LabelField</type>
+                <editMode>Enter</editMode>
+                <showInHeader>true</showInHeader>
+                <headerHorizontalAlign>Left</headerHorizontalAlign>
+                <showInFooter>true</showInFooter>
+                <extInfo xsi:type="form:LabelFieldExtInfo">
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                </extInfo>
+              </items>
+              <items xsi:type="form:FormField">
+                <name>ОстаткиПоПаллетнымЭтикеткамСтатусЭтикетки</name>
+                <id>231</id>
+                <visible>true</visible>
+                <enabled>true</enabled>
+                <userVisible>
+                  <common>true</common>
+                </userVisible>
+                <dataPath xsi:type="form:DataPath">
+                  <segments>ОстаткиПоПаллетнымЭтикеткам.СтатусЭтикетки</segments>
+                </dataPath>
+                <extendedTooltip>
+                  <name>ОстаткиПоПаллетнымЭтикеткамСтатусЭтикеткиРасширеннаяПодсказка</name>
+                  <id>233</id>
+                  <type>Label</type>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </extendedTooltip>
+                <contextMenu>
+                  <name>ОстаткиПоПаллетнымЭтикеткамСтатусЭтикеткиКонтекстноеМеню</name>
+                  <id>232</id>
+                  <autoFill>true</autoFill>
+                </contextMenu>
+                <type>LabelField</type>
+                <editMode>Enter</editMode>
+                <showInHeader>true</showInHeader>
+                <headerHorizontalAlign>Left</headerHorizontalAlign>
+                <showInFooter>true</showInFooter>
+                <extInfo xsi:type="form:LabelFieldExtInfo">
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                </extInfo>
+              </items>
+              <items xsi:type="form:FormField">
+                <name>ОстаткиПоПаллетнымЭтикеткамДокументРазмещения</name>
+                <id>234</id>
+                <visible>true</visible>
+                <enabled>true</enabled>
+                <userVisible>
+                  <common>true</common>
+                </userVisible>
+                <dataPath xsi:type="form:DataPath">
+                  <segments>ОстаткиПоПаллетнымЭтикеткам.ДокументРазмещения</segments>
+                </dataPath>
+                <extendedTooltip>
+                  <name>ОстаткиПоПаллетнымЭтикеткамДокументРазмещенияРасширеннаяПодсказка</name>
+                  <id>236</id>
+                  <type>Label</type>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </extendedTooltip>
+                <contextMenu>
+                  <name>ОстаткиПоПаллетнымЭтикеткамДокументРазмещенияКонтекстноеМеню</name>
+                  <id>235</id>
+                  <autoFill>true</autoFill>
+                </contextMenu>
+                <type>LabelField</type>
+                <editMode>Enter</editMode>
+                <showInHeader>true</showInHeader>
+                <headerHorizontalAlign>Left</headerHorizontalAlign>
+                <showInFooter>true</showInFooter>
+                <extInfo xsi:type="form:LabelFieldExtInfo">
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                </extInfo>
+              </items>
+              <items xsi:type="form:FormField">
+                <name>ОстаткиПоПаллетнымЭтикеткамВремяРазмещения</name>
+                <id>237</id>
+                <visible>true</visible>
+                <enabled>true</enabled>
+                <userVisible>
+                  <common>true</common>
+                </userVisible>
+                <dataPath xsi:type="form:DataPath">
+                  <segments>ОстаткиПоПаллетнымЭтикеткам.ВремяРазмещения</segments>
+                </dataPath>
+                <extendedTooltip>
+                  <name>ОстаткиПоПаллетнымЭтикеткамВремяРазмещенияРасширеннаяПодсказка</name>
+                  <id>239</id>
+                  <type>Label</type>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </extendedTooltip>
+                <contextMenu>
+                  <name>ОстаткиПоПаллетнымЭтикеткамВремяРазмещенияКонтекстноеМеню</name>
+                  <id>238</id>
+                  <autoFill>true</autoFill>
+                </contextMenu>
+                <type>LabelField</type>
+                <editMode>Enter</editMode>
+                <showInHeader>true</showInHeader>
+                <headerHorizontalAlign>Left</headerHorizontalAlign>
+                <showInFooter>true</showInFooter>
+                <extInfo xsi:type="form:LabelFieldExtInfo">
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                </extInfo>
+              </items>
+              <autoCommandBar>
+                <name>ОстаткиПоПаллетнымЭтикеткамКоманднаяПанель</name>
+                <id>214</id>
+                <horizontalAlign>Left</horizontalAlign>
+              </autoCommandBar>
+              <searchStringAddition>
+                <name>ОстаткиПоПаллетнымЭтикеткамСтрокаПоиска</name>
+                <id>216</id>
+                <extendedTooltip>
+                  <name>ОстаткиПоПаллетнымЭтикеткамСтрокаПоискаРасширеннаяПодсказка</name>
+                  <id>218</id>
+                  <type>Label</type>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </extendedTooltip>
+                <contextMenu>
+                  <name>ОстаткиПоПаллетнымЭтикеткамСтрокаПоискаКонтекстноеМеню</name>
+                  <id>217</id>
+                  <autoFill>true</autoFill>
+                </contextMenu>
+                <source>ОстаткиПоПаллетнымЭтикеткам</source>
+                <extInfo xsi:type="form:SearchStringAdditionExtInfo">
+                  <autoMaxWidth>true</autoMaxWidth>
+                </extInfo>
+              </searchStringAddition>
+              <viewStatusAddition>
+                <name>ОстаткиПоПаллетнымЭтикеткамСостояниеПросмотра</name>
+                <id>219</id>
+                <extendedTooltip>
+                  <name>ОстаткиПоПаллетнымЭтикеткамСостояниеПросмотраРасширеннаяПодсказка</name>
+                  <id>221</id>
+                  <type>Label</type>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </extendedTooltip>
+                <contextMenu>
+                  <name>ОстаткиПоПаллетнымЭтикеткамСостояниеПросмотраКонтекстноеМеню</name>
+                  <id>220</id>
+                  <autoFill>true</autoFill>
+                </contextMenu>
+                <type>ViewStatusAddition</type>
+                <source>ОстаткиПоПаллетнымЭтикеткам</source>
+                <extInfo xsi:type="form:ViewStatusAdditionExtInfo">
+                  <autoMaxWidth>true</autoMaxWidth>
+                </extInfo>
+              </viewStatusAddition>
+              <searchControlAddition>
+                <name>ОстаткиПоПаллетнымЭтикеткамУправлениеПоиском</name>
+                <id>222</id>
+                <extendedTooltip>
+                  <name>ОстаткиПоПаллетнымЭтикеткамУправлениеПоискомРасширеннаяПодсказка</name>
+                  <id>224</id>
+                  <type>Label</type>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </extendedTooltip>
+                <contextMenu>
+                  <name>ОстаткиПоПаллетнымЭтикеткамУправлениеПоискомКонтекстноеМеню</name>
+                  <id>223</id>
+                  <autoFill>true</autoFill>
+                </contextMenu>
+                <type>SearchControlAddition</type>
+                <source>ОстаткиПоПаллетнымЭтикеткам</source>
+                <extInfo xsi:type="form:SearchControlAdditionExtInfo">
+                  <autoMaxWidth>true</autoMaxWidth>
+                </extInfo>
+              </searchControlAddition>
+              <extendedTooltip>
+                <name>ОстаткиПоПаллетнымЭтикеткамРасширеннаяПодсказка</name>
+                <id>215</id>
+                <type>Label</type>
+                <autoMaxWidth>true</autoMaxWidth>
+                <autoMaxHeight>true</autoMaxHeight>
+                <extInfo xsi:type="form:LabelDecorationExtInfo">
+                  <horizontalAlign>Left</horizontalAlign>
+                </extInfo>
+              </extendedTooltip>
+              <contextMenu>
+                <name>ОстаткиПоПаллетнымЭтикеткамКонтекстноеМеню</name>
+                <id>213</id>
+                <autoFill>true</autoFill>
+              </contextMenu>
+              <representation>HierarchicalList</representation>
+              <changeRowSet>true</changeRowSet>
+              <changeRowOrder>true</changeRowOrder>
+              <autoMaxWidth>true</autoMaxWidth>
+              <autoMaxHeight>true</autoMaxHeight>
+              <autoMaxRowsCount>true</autoMaxRowsCount>
+              <selectionMode>MultiRow</selectionMode>
+              <header>true</header>
+              <headerHeight>1</headerHeight>
+              <footerHeight>1</footerHeight>
+              <horizontalScrollBar>AutoUse</horizontalScrollBar>
+              <verticalScrollBar>AutoUse</verticalScrollBar>
+              <horizontalLines>true</horizontalLines>
+              <verticalLines>true</verticalLines>
+              <useAlternationRowColor>true</useAlternationRowColor>
+              <searchOnInput>Auto</searchOnInput>
+              <initialListView>Auto</initialListView>
+              <horizontalStretch>true</horizontalStretch>
+              <verticalStretch>true</verticalStretch>
+              <enableStartDrag>true</enableStartDrag>
+              <fileDragMode>AsFileRef</fileDragMode>
+              <rowPictureDataPath xsi:type="form:DataPath">
+                <segments>ОстаткиПоПаллетнымЭтикеткам.DefaultPicture</segments>
+              </rowPictureDataPath>
+              <extInfo xsi:type="form:DynamicListTableExtInfo">
+                <autoRefreshPeriod>60</autoRefreshPeriod>
+                <period>
+                  <startDate>0001-01-01T00:00:00</startDate>
+                  <endDate>0001-01-01T00:00:00</endDate>
+                </period>
+                <topLevelParent xsi:type="core:UndefinedValue"/>
+                <showRoot>true</showRoot>
+                <allowGettingCurrentRowURL>true</allowGettingCurrentRowURL>
+              </extInfo>
+            </items>
+            <visible>true</visible>
+            <enabled>true</enabled>
+            <userVisible>
+              <common>true</common>
+            </userVisible>
+            <title>
+              <key>ru</key>
+              <value>Остатки по паллетным этикеткам</value>
+            </title>
+            <toolTip>
+              <key>ru</key>
+              <value>Страница остатки по ПЭ</value>
+            </toolTip>
+            <extendedTooltip>
+              <name>СтраницаОстаткиПоПЭРасширеннаяПодсказка</name>
+              <id>211</id>
+              <type>Label</type>
+              <autoMaxWidth>true</autoMaxWidth>
+              <autoMaxHeight>true</autoMaxHeight>
+              <extInfo xsi:type="form:LabelDecorationExtInfo">
+                <horizontalAlign>Left</horizontalAlign>
+              </extInfo>
+            </extendedTooltip>
+            <type>Page</type>
+            <extInfo xsi:type="form:PageGroupExtInfo">
+              <group>Vertical</group>
+              <showTitle>true</showTitle>
+            </extInfo>
+          </items>
+          <items xsi:type="form:FormGroup">
+            <name>СтраницаБронированиеДинамики</name>
+            <id>274</id>
+            <items xsi:type="form:Table">
+              <name>БронированиеДинамики</name>
+              <id>276</id>
+              <visible>true</visible>
+              <enabled>true</enabled>
+              <userVisible>
+                <common>true</common>
+              </userVisible>
+              <dataPath xsi:type="form:DataPath">
+                <segments>БронированиеДинамики</segments>
+              </dataPath>
+              <titleLocation>None</titleLocation>
+              <items xsi:type="form:FormField">
+                <name>БронированиеДинамикиДокументБронирования</name>
+                <id>289</id>
+                <visible>true</visible>
+                <enabled>true</enabled>
+                <userVisible>
+                  <common>true</common>
+                </userVisible>
+                <dataPath xsi:type="form:DataPath">
+                  <segments>БронированиеДинамики.ДокументБронирования</segments>
+                </dataPath>
+                <extendedTooltip>
+                  <name>БронированиеДинамикиДокументБронированияРасширеннаяПодсказка</name>
+                  <id>291</id>
+                  <type>Label</type>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </extendedTooltip>
+                <contextMenu>
+                  <name>БронированиеДинамикиДокументБронированияКонтекстноеМеню</name>
+                  <id>290</id>
+                  <autoFill>true</autoFill>
+                </contextMenu>
+                <type>LabelField</type>
+                <editMode>Enter</editMode>
+                <showInHeader>true</showInHeader>
+                <headerHorizontalAlign>Left</headerHorizontalAlign>
+                <showInFooter>true</showInFooter>
+                <extInfo xsi:type="form:LabelFieldExtInfo">
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                </extInfo>
+              </items>
+              <items xsi:type="form:FormField">
+                <name>БронированиеДинамикиНомерПаллетаСАП</name>
+                <id>304</id>
+                <visible>true</visible>
+                <enabled>true</enabled>
+                <userVisible>
+                  <common>true</common>
+                </userVisible>
+                <dataPath xsi:type="form:DataPath">
+                  <segments>БронированиеДинамики.НомерПаллетаСАП</segments>
+                </dataPath>
+                <extendedTooltip>
+                  <name>БронированиеДинамикиНомерПаллетаСАПРасширеннаяПодсказка</name>
+                  <id>306</id>
+                  <type>Label</type>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </extendedTooltip>
+                <contextMenu>
+                  <name>БронированиеДинамикиНомерПаллетаСАПКонтекстноеМеню</name>
+                  <id>305</id>
+                  <autoFill>true</autoFill>
+                </contextMenu>
+                <type>LabelField</type>
+                <editMode>Enter</editMode>
+                <showInHeader>true</showInHeader>
+                <headerHorizontalAlign>Left</headerHorizontalAlign>
+                <showInFooter>true</showInFooter>
+                <extInfo xsi:type="form:LabelFieldExtInfo">
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                </extInfo>
+              </items>
+              <items xsi:type="form:FormField">
+                <name>БронированиеДинамикиНоменклатура</name>
+                <id>301</id>
+                <visible>true</visible>
+                <enabled>true</enabled>
+                <userVisible>
+                  <common>true</common>
+                </userVisible>
+                <dataPath xsi:type="form:DataPath">
+                  <segments>БронированиеДинамики.Номенклатура</segments>
+                </dataPath>
+                <extendedTooltip>
+                  <name>БронированиеДинамикиНоменклатураРасширеннаяПодсказка</name>
+                  <id>303</id>
+                  <type>Label</type>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </extendedTooltip>
+                <contextMenu>
+                  <name>БронированиеДинамикиНоменклатураКонтекстноеМеню</name>
+                  <id>302</id>
+                  <autoFill>true</autoFill>
+                </contextMenu>
+                <type>LabelField</type>
+                <editMode>Enter</editMode>
+                <showInHeader>true</showInHeader>
+                <headerHorizontalAlign>Left</headerHorizontalAlign>
+                <showInFooter>true</showInFooter>
+                <extInfo xsi:type="form:LabelFieldExtInfo">
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                </extInfo>
+              </items>
+              <items xsi:type="form:FormField">
+                <name>БронированиеДинамикиЕдиницаИзмерения</name>
+                <id>292</id>
+                <title>
+                  <key>ru</key>
+                  <value>Единица</value>
+                </title>
+                <visible>true</visible>
+                <enabled>true</enabled>
+                <userVisible>
+                  <common>true</common>
+                </userVisible>
+                <dataPath xsi:type="form:DataPath">
+                  <segments>БронированиеДинамики.ЕдиницаИзмерения</segments>
+                </dataPath>
+                <extendedTooltip>
+                  <name>БронированиеДинамикиЕдиницаИзмеренияРасширеннаяПодсказка</name>
+                  <id>294</id>
+                  <type>Label</type>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </extendedTooltip>
+                <contextMenu>
+                  <name>БронированиеДинамикиЕдиницаИзмеренияКонтекстноеМеню</name>
+                  <id>293</id>
+                  <autoFill>true</autoFill>
+                </contextMenu>
+                <type>LabelField</type>
+                <editMode>Enter</editMode>
+                <showInHeader>true</showInHeader>
+                <headerHorizontalAlign>Left</headerHorizontalAlign>
+                <showInFooter>true</showInFooter>
+                <extInfo xsi:type="form:LabelFieldExtInfo">
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                </extInfo>
+              </items>
+              <items xsi:type="form:FormField">
+                <name>БронированиеДинамикиСрокГодности</name>
+                <id>322</id>
+                <visible>true</visible>
+                <enabled>true</enabled>
+                <userVisible>
+                  <common>true</common>
+                </userVisible>
+                <dataPath xsi:type="form:DataPath">
+                  <segments>БронированиеДинамики.СрокГодности</segments>
+                </dataPath>
+                <extendedTooltip>
+                  <name>БронированиеДинамикиСрокГодностиРасширеннаяПодсказка</name>
+                  <id>324</id>
+                  <type>Label</type>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </extendedTooltip>
+                <contextMenu>
+                  <name>БронированиеДинамикиСрокГодностиКонтекстноеМеню</name>
+                  <id>323</id>
+                  <autoFill>true</autoFill>
+                </contextMenu>
+                <type>LabelField</type>
+                <editMode>Enter</editMode>
+                <showInHeader>true</showInHeader>
+                <headerHorizontalAlign>Left</headerHorizontalAlign>
+                <showInFooter>true</showInFooter>
+                <extInfo xsi:type="form:LabelFieldExtInfo">
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                </extInfo>
+              </items>
+              <items xsi:type="form:FormField">
+                <name>БронированиеДинамикиЖелаемыйСрокГодности</name>
+                <id>295</id>
+                <title>
+                  <key>ru</key>
+                  <value>Жел.срок годности</value>
+                </title>
+                <visible>true</visible>
+                <enabled>true</enabled>
+                <userVisible>
+                  <common>true</common>
+                </userVisible>
+                <dataPath xsi:type="form:DataPath">
+                  <segments>БронированиеДинамики.ЖелаемыйСрокГодности</segments>
+                </dataPath>
+                <extendedTooltip>
+                  <name>БронированиеДинамикиЖелаемыйСрокГодностиРасширеннаяПодсказка</name>
+                  <id>297</id>
+                  <type>Label</type>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </extendedTooltip>
+                <contextMenu>
+                  <name>БронированиеДинамикиЖелаемыйСрокГодностиКонтекстноеМеню</name>
+                  <id>296</id>
+                  <autoFill>true</autoFill>
+                </contextMenu>
+                <type>LabelField</type>
+                <editMode>Enter</editMode>
+                <showInHeader>true</showInHeader>
+                <headerHorizontalAlign>Left</headerHorizontalAlign>
+                <showInFooter>true</showInFooter>
+                <extInfo xsi:type="form:LabelFieldExtInfo">
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                </extInfo>
+              </items>
+              <items xsi:type="form:FormField">
+                <name>БронированиеДинамикиПравилоСрокаГодности</name>
+                <id>313</id>
+                <visible>true</visible>
+                <enabled>true</enabled>
+                <userVisible>
+                  <common>true</common>
+                </userVisible>
+                <dataPath xsi:type="form:DataPath">
+                  <segments>БронированиеДинамики.ПравилоСрокаГодности</segments>
+                </dataPath>
+                <extendedTooltip>
+                  <name>БронированиеДинамикиПравилоСрокаГодностиРасширеннаяПодсказка</name>
+                  <id>315</id>
+                  <type>Label</type>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </extendedTooltip>
+                <contextMenu>
+                  <name>БронированиеДинамикиПравилоСрокаГодностиКонтекстноеМеню</name>
+                  <id>314</id>
+                  <autoFill>true</autoFill>
+                </contextMenu>
+                <type>LabelField</type>
+                <editMode>Enter</editMode>
+                <showInHeader>true</showInHeader>
+                <headerHorizontalAlign>Left</headerHorizontalAlign>
+                <showInFooter>true</showInFooter>
+                <extInfo xsi:type="form:LabelFieldExtInfo">
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                </extInfo>
+              </items>
+              <items xsi:type="form:FormField">
+                <name>БронированиеДинамикиОжидаемый</name>
+                <id>307</id>
+                <visible>true</visible>
+                <enabled>true</enabled>
+                <userVisible>
+                  <common>true</common>
+                </userVisible>
+                <dataPath xsi:type="form:DataPath">
+                  <segments>БронированиеДинамики.Ожидаемый</segments>
+                </dataPath>
+                <extendedTooltip>
+                  <name>БронированиеДинамикиОжидаемыйРасширеннаяПодсказка</name>
+                  <id>309</id>
+                  <type>Label</type>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </extendedTooltip>
+                <contextMenu>
+                  <name>БронированиеДинамикиОжидаемыйКонтекстноеМеню</name>
+                  <id>308</id>
+                  <autoFill>true</autoFill>
+                </contextMenu>
+                <type>LabelField</type>
+                <editMode>Enter</editMode>
+                <showInHeader>true</showInHeader>
+                <headerHorizontalAlign>Left</headerHorizontalAlign>
+                <showInFooter>true</showInFooter>
+                <extInfo xsi:type="form:LabelFieldExtInfo">
+                  <maxWidth>6</maxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <format>
+                    <key>ru</key>
+                    <value>ЧФ=Ч</value>
+                  </format>
+                </extInfo>
+              </items>
+              <items xsi:type="form:FormField">
+                <name>БронированиеДинамикиРезерв</name>
+                <id>316</id>
+                <visible>true</visible>
+                <enabled>true</enabled>
+                <userVisible>
+                  <common>true</common>
+                </userVisible>
+                <dataPath xsi:type="form:DataPath">
+                  <segments>БронированиеДинамики.Резерв</segments>
+                </dataPath>
+                <extendedTooltip>
+                  <name>БронированиеДинамикиРезервРасширеннаяПодсказка</name>
+                  <id>318</id>
+                  <type>Label</type>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </extendedTooltip>
+                <contextMenu>
+                  <name>БронированиеДинамикиРезервКонтекстноеМеню</name>
+                  <id>317</id>
+                  <autoFill>true</autoFill>
+                </contextMenu>
+                <type>LabelField</type>
+                <editMode>Enter</editMode>
+                <showInHeader>true</showInHeader>
+                <headerHorizontalAlign>Left</headerHorizontalAlign>
+                <showInFooter>true</showInFooter>
+                <extInfo xsi:type="form:LabelFieldExtInfo">
+                  <maxWidth>6</maxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <format>
+                    <key>ru</key>
+                    <value>ЧФ=Ч</value>
+                  </format>
+                </extInfo>
+              </items>
+              <items xsi:type="form:FormField">
+                <name>БронированиеДинамикиОстаток</name>
+                <id>310</id>
+                <visible>true</visible>
+                <enabled>true</enabled>
+                <userVisible>
+                  <common>true</common>
+                </userVisible>
+                <dataPath xsi:type="form:DataPath">
+                  <segments>БронированиеДинамики.Остаток</segments>
+                </dataPath>
+                <extendedTooltip>
+                  <name>БронированиеДинамикиОстатокРасширеннаяПодсказка</name>
+                  <id>312</id>
+                  <type>Label</type>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </extendedTooltip>
+                <contextMenu>
+                  <name>БронированиеДинамикиОстатокКонтекстноеМеню</name>
+                  <id>311</id>
+                  <autoFill>true</autoFill>
+                </contextMenu>
+                <type>LabelField</type>
+                <editMode>Enter</editMode>
+                <showInHeader>true</showInHeader>
+                <headerHorizontalAlign>Left</headerHorizontalAlign>
+                <showInFooter>true</showInFooter>
+                <extInfo xsi:type="form:LabelFieldExtInfo">
+                  <maxWidth>6</maxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <format>
+                    <key>ru</key>
+                    <value>ЧФ=Ч</value>
+                  </format>
+                </extInfo>
+              </items>
+              <autoCommandBar>
+                <name>БронированиеДинамикиКоманднаяПанель</name>
+                <id>278</id>
+                <items xsi:type="form:Button">
+                  <name>БронированиеДинамикиОбщаяКомандаСтруктураПодчиненности</name>
+                  <id>325</id>
+                  <visible>true</visible>
+                  <enabled>true</enabled>
+                  <userVisible>
+                    <common>true</common>
+                  </userVisible>
+                  <dataPath xsi:type="form:DataPath">
+                    <segments>Items.БронированиеДинамики.CurrentData.ДокументБронирования</segments>
+                  </dataPath>
+                  <extendedTooltip>
+                    <name>БронированиеДинамикиОбщаяКомандаСтруктураПодчиненностиРасширеннаяПодсказка</name>
+                    <id>326</id>
+                    <type>Label</type>
+                    <autoMaxWidth>true</autoMaxWidth>
+                    <autoMaxHeight>true</autoMaxHeight>
+                    <extInfo xsi:type="form:LabelDecorationExtInfo">
+                      <horizontalAlign>Left</horizontalAlign>
+                    </extInfo>
+                  </extendedTooltip>
+                  <commandName>CommonCommand.СтруктураПодчиненности</commandName>
+                  <representation>Auto</representation>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <placementArea>UserCmds</placementArea>
+                  <representationInContextMenu>Auto</representationInContextMenu>
+                </items>
+                <horizontalAlign>Left</horizontalAlign>
+                <autoFill>true</autoFill>
+              </autoCommandBar>
+              <searchStringAddition>
+                <name>БронированиеДинамикиСтрокаПоиска</name>
+                <id>280</id>
+                <extendedTooltip>
+                  <name>БронированиеДинамикиСтрокаПоискаРасширеннаяПодсказка</name>
+                  <id>282</id>
+                  <type>Label</type>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </extendedTooltip>
+                <contextMenu>
+                  <name>БронированиеДинамикиСтрокаПоискаКонтекстноеМеню</name>
+                  <id>281</id>
+                  <autoFill>true</autoFill>
+                </contextMenu>
+                <source>БронированиеДинамики</source>
+                <extInfo xsi:type="form:SearchStringAdditionExtInfo">
+                  <autoMaxWidth>true</autoMaxWidth>
+                </extInfo>
+              </searchStringAddition>
+              <viewStatusAddition>
+                <name>БронированиеДинамикиСостояниеПросмотра</name>
+                <id>283</id>
+                <extendedTooltip>
+                  <name>БронированиеДинамикиСостояниеПросмотраРасширеннаяПодсказка</name>
+                  <id>285</id>
+                  <type>Label</type>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </extendedTooltip>
+                <contextMenu>
+                  <name>БронированиеДинамикиСостояниеПросмотраКонтекстноеМеню</name>
+                  <id>284</id>
+                  <autoFill>true</autoFill>
+                </contextMenu>
+                <type>ViewStatusAddition</type>
+                <source>БронированиеДинамики</source>
+                <extInfo xsi:type="form:ViewStatusAdditionExtInfo">
+                  <autoMaxWidth>true</autoMaxWidth>
+                </extInfo>
+              </viewStatusAddition>
+              <searchControlAddition>
+                <name>БронированиеДинамикиУправлениеПоиском</name>
+                <id>286</id>
+                <extendedTooltip>
+                  <name>БронированиеДинамикиУправлениеПоискомРасширеннаяПодсказка</name>
+                  <id>288</id>
+                  <type>Label</type>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </extendedTooltip>
+                <contextMenu>
+                  <name>БронированиеДинамикиУправлениеПоискомКонтекстноеМеню</name>
+                  <id>287</id>
+                  <autoFill>true</autoFill>
+                </contextMenu>
+                <type>SearchControlAddition</type>
+                <source>БронированиеДинамики</source>
+                <extInfo xsi:type="form:SearchControlAdditionExtInfo">
+                  <autoMaxWidth>true</autoMaxWidth>
+                </extInfo>
+              </searchControlAddition>
+              <extendedTooltip>
+                <name>БронированиеДинамикиРасширеннаяПодсказка</name>
+                <id>279</id>
+                <type>Label</type>
+                <autoMaxWidth>true</autoMaxWidth>
+                <autoMaxHeight>true</autoMaxHeight>
+                <extInfo xsi:type="form:LabelDecorationExtInfo">
+                  <horizontalAlign>Left</horizontalAlign>
+                </extInfo>
+              </extendedTooltip>
+              <contextMenu>
+                <name>БронированиеДинамикиКонтекстноеМеню</name>
+                <id>277</id>
+                <autoFill>true</autoFill>
+              </contextMenu>
+              <representation>HierarchicalList</representation>
+              <changeRowSet>true</changeRowSet>
+              <changeRowOrder>true</changeRowOrder>
+              <autoMaxWidth>true</autoMaxWidth>
+              <autoMaxHeight>true</autoMaxHeight>
+              <autoMaxRowsCount>true</autoMaxRowsCount>
+              <selectionMode>MultiRow</selectionMode>
+              <header>true</header>
+              <headerHeight>1</headerHeight>
+              <footerHeight>1</footerHeight>
+              <horizontalScrollBar>AutoUse</horizontalScrollBar>
+              <verticalScrollBar>AutoUse</verticalScrollBar>
+              <horizontalLines>true</horizontalLines>
+              <verticalLines>true</verticalLines>
+              <useAlternationRowColor>true</useAlternationRowColor>
+              <searchOnInput>Auto</searchOnInput>
+              <initialListView>Auto</initialListView>
+              <horizontalStretch>true</horizontalStretch>
+              <verticalStretch>true</verticalStretch>
+              <enableStartDrag>true</enableStartDrag>
+              <fileDragMode>AsFileRef</fileDragMode>
+              <rowPictureDataPath xsi:type="form:DataPath">
+                <segments>БронированиеДинамики.DefaultPicture</segments>
+              </rowPictureDataPath>
+              <extInfo xsi:type="form:DynamicListTableExtInfo">
+                <autoRefreshPeriod>60</autoRefreshPeriod>
+                <period>
+                  <startDate>0001-01-01T00:00:00</startDate>
+                  <endDate>0001-01-01T00:00:00</endDate>
+                </period>
+                <topLevelParent xsi:type="core:UndefinedValue"/>
+                <showRoot>true</showRoot>
+                <allowGettingCurrentRowURL>true</allowGettingCurrentRowURL>
+              </extInfo>
+            </items>
+            <visible>true</visible>
+            <enabled>true</enabled>
+            <userVisible>
+              <common>true</common>
+            </userVisible>
+            <title>
+              <key>ru</key>
+              <value>Бронирование динамики</value>
+            </title>
+            <toolTip>
+              <key>ru</key>
+              <value>Страница бронирование динамики</value>
+            </toolTip>
+            <extendedTooltip>
+              <name>СтраницаБронированиеДинамикиРасширеннаяПодсказка</name>
+              <id>275</id>
+              <type>Label</type>
+              <autoMaxWidth>true</autoMaxWidth>
+              <autoMaxHeight>true</autoMaxHeight>
+              <extInfo xsi:type="form:LabelDecorationExtInfo">
+                <horizontalAlign>Left</horizontalAlign>
+              </extInfo>
+            </extendedTooltip>
+            <type>Page</type>
+            <extInfo xsi:type="form:PageGroupExtInfo">
+              <group>Vertical</group>
+              <showTitle>true</showTitle>
+            </extInfo>
+          </items>
+          <visible>true</visible>
+          <enabled>true</enabled>
+          <userVisible>
+            <common>true</common>
+          </userVisible>
+          <title>
+            <key>ru</key>
+            <value>Страницы остатки по ячейке</value>
+          </title>
+          <toolTip>
+            <key>ru</key>
+            <value>Страницы остатки по ячейке</value>
+          </toolTip>
+          <extendedTooltip>
+            <name>СтраницыОстаткиПоЯчейкеРасширеннаяПодсказка</name>
+            <id>207</id>
+            <type>Label</type>
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <extInfo xsi:type="form:LabelDecorationExtInfo">
+              <horizontalAlign>Left</horizontalAlign>
+            </extInfo>
+          </extendedTooltip>
+          <type>Pages</type>
+          <extInfo xsi:type="form:PagesGroupExtInfo">
+            <pagesRepresentation>TabsOnTop</pagesRepresentation>
+            <currentRowUse>Auto</currentRowUse>
+          </extInfo>
+        </items>
+        <visible>true</visible>
+        <enabled>true</enabled>
+        <userVisible>
+          <common>true</common>
+        </userVisible>
+        <title>
+          <key>ru</key>
+          <value>Остатки по ячейке</value>
+        </title>
+        <toolTip>
+          <key>ru</key>
+          <value>Группа остатки по ячейке</value>
+        </toolTip>
+        <extendedTooltip>
+          <name>ГруппаОстаткиПоЯчейкеРасширеннаяПодсказка</name>
+          <id>187</id>
+          <type>Label</type>
+          <autoMaxWidth>true</autoMaxWidth>
+          <autoMaxHeight>true</autoMaxHeight>
+          <extInfo xsi:type="form:LabelDecorationExtInfo">
+            <horizontalAlign>Left</horizontalAlign>
+          </extInfo>
+        </extendedTooltip>
+        <type>UsualGroup</type>
+        <extInfo xsi:type="form:UsualGroupExtInfo">
+          <group>HorizontalIfPossible</group>
+          <behavior>Collapsible</behavior>
+          <representation>StrongSeparation</representation>
+          <showLeftMargin>true</showLeftMargin>
+          <united>true</united>
+          <showTitle>true</showTitle>
+          <throughAlign>Auto</throughAlign>
+          <currentRowUse>Auto</currentRowUse>
+        </extInfo>
+      </items>
+      <visible>true</visible>
+      <enabled>true</enabled>
+      <userVisible>
+        <common>true</common>
+      </userVisible>
+      <title>
+        <key>ru</key>
+        <value>Выбор кода размещения</value>
+      </title>
+      <toolTip>
+        <key>ru</key>
+        <value>Страница выбор</value>
+      </toolTip>
+      <extendedTooltip>
+        <name>СтраницаВыборРасширеннаяПодсказка</name>
+        <id>49</id>
+        <type>Label</type>
+        <autoMaxWidth>true</autoMaxWidth>
+        <autoMaxHeight>true</autoMaxHeight>
+        <extInfo xsi:type="form:LabelDecorationExtInfo">
+          <horizontalAlign>Left</horizontalAlign>
+        </extInfo>
+      </extendedTooltip>
+      <type>Page</type>
+      <extInfo xsi:type="form:PageGroupExtInfo">
+        <group>Vertical</group>
+        <showTitle>true</showTitle>
+      </extInfo>
+    </items>
+    <items xsi:type="form:FormGroup">
+      <name>СтраницаСписок</name>
+      <id>50</id>
+      <items xsi:type="form:FormGroup">
+        <name>ГруппаПользовательскихНастроек2</name>
+        <id>245</id>
+        <visible>true</visible>
+        <enabled>true</enabled>
+        <userVisible>
+          <common>true</common>
+        </userVisible>
+        <title>
+          <key>ru</key>
+          <value>Настройка фильтров</value>
+        </title>
+        <toolTip>
+          <key>ru</key>
+          <value>Группа пользовательских настроек2</value>
+        </toolTip>
+        <extendedTooltip>
+          <name>ГруппаПользовательскихНастроек2РасширеннаяПодсказка</name>
+          <id>246</id>
+          <type>Label</type>
+          <autoMaxWidth>true</autoMaxWidth>
+          <autoMaxHeight>true</autoMaxHeight>
+          <extInfo xsi:type="form:LabelDecorationExtInfo">
+            <horizontalAlign>Left</horizontalAlign>
+          </extInfo>
+        </extendedTooltip>
+        <type>UsualGroup</type>
+        <extInfo xsi:type="form:UsualGroupExtInfo">
+          <group>HorizontalIfPossible</group>
+          <behavior>Collapsible</behavior>
+          <collapsedRepresentationTitle>
+            <key>ru</key>
+            <value>Настройка фильтров</value>
+          </collapsedRepresentationTitle>
+          <representation>StrongSeparation</representation>
+          <showLeftMargin>true</showLeftMargin>
+          <united>true</united>
+          <showTitle>true</showTitle>
+          <throughAlign>Auto</throughAlign>
+          <currentRowUse>Auto</currentRowUse>
+        </extInfo>
+      </items>
+      <items xsi:type="form:Table">
+        <name>ПлоскийСписок</name>
+        <id>3</id>
+        <visible>true</visible>
+        <enabled>true</enabled>
+        <userVisible>
+          <common>true</common>
+        </userVisible>
+        <dataPath xsi:type="form:DataPath">
+          <segments>ПлоскийСписок</segments>
+        </dataPath>
+        <items xsi:type="form:FormField">
+          <name>КодРазмещенияСсылка</name>
+          <id>19</id>
+          <title>
+            <key>ru</key>
+            <value>Код размещения</value>
+          </title>
+          <visible>true</visible>
+          <enabled>true</enabled>
+          <userVisible>
+            <common>true</common>
+          </userVisible>
+          <dataPath xsi:type="form:DataPath">
+            <segments>ПлоскийСписок.КодРазмещения</segments>
+          </dataPath>
+          <extendedTooltip>
+            <name>КодРазмещенияСсылкаРасширеннаяПодсказка</name>
+            <id>21</id>
+            <type>Label</type>
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <extInfo xsi:type="form:LabelDecorationExtInfo">
+              <horizontalAlign>Left</horizontalAlign>
+            </extInfo>
+          </extendedTooltip>
+          <contextMenu>
+            <name>КодРазмещенияСсылкаКонтекстноеМеню</name>
+            <id>20</id>
+            <autoFill>true</autoFill>
+          </contextMenu>
+          <type>LabelField</type>
+          <editMode>Enter</editMode>
+          <showInHeader>true</showInHeader>
+          <headerHorizontalAlign>Left</headerHorizontalAlign>
+          <showInFooter>true</showInFooter>
+          <extInfo xsi:type="form:LabelFieldExtInfo">
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+          </extInfo>
+        </items>
+        <items xsi:type="form:FormField">
+          <name>Кладовая</name>
+          <id>31</id>
+          <visible>true</visible>
+          <enabled>true</enabled>
+          <userVisible>
+            <common>true</common>
+          </userVisible>
+          <dataPath xsi:type="form:DataPath">
+            <segments>ПлоскийСписок.Кладовая</segments>
+          </dataPath>
+          <extendedTooltip>
+            <name>КладоваяРасширеннаяПодсказка</name>
+            <id>33</id>
+            <type>Label</type>
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <extInfo xsi:type="form:LabelDecorationExtInfo">
+              <horizontalAlign>Left</horizontalAlign>
+            </extInfo>
+          </extendedTooltip>
+          <contextMenu>
+            <name>КладоваяКонтекстноеМеню</name>
+            <id>32</id>
+            <autoFill>true</autoFill>
+          </contextMenu>
+          <type>LabelField</type>
+          <editMode>Enter</editMode>
+          <showInHeader>true</showInHeader>
+          <headerHorizontalAlign>Left</headerHorizontalAlign>
+          <showInFooter>true</showInFooter>
+          <extInfo xsi:type="form:LabelFieldExtInfo">
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+          </extInfo>
+        </items>
+        <items xsi:type="form:FormField">
+          <name>ПлоскийСписокКодSAP</name>
+          <id>250</id>
+          <visible>true</visible>
+          <enabled>true</enabled>
+          <userVisible>
+            <common>true</common>
+          </userVisible>
+          <dataPath xsi:type="form:DataPath">
+            <segments>ПлоскийСписок.КодSAP</segments>
+          </dataPath>
+          <extendedTooltip>
+            <name>ПлоскийСписокКодSAPРасширеннаяПодсказка</name>
+            <id>252</id>
+            <type>Label</type>
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <extInfo xsi:type="form:LabelDecorationExtInfo">
+              <horizontalAlign>Left</horizontalAlign>
+            </extInfo>
+          </extendedTooltip>
+          <contextMenu>
+            <name>ПлоскийСписокКодSAPКонтекстноеМеню</name>
+            <id>251</id>
+            <autoFill>true</autoFill>
+          </contextMenu>
+          <type>LabelField</type>
+          <editMode>Enter</editMode>
+          <showInHeader>true</showInHeader>
+          <headerHorizontalAlign>Left</headerHorizontalAlign>
+          <showInFooter>true</showInFooter>
+          <extInfo xsi:type="form:LabelFieldExtInfo">
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+          </extInfo>
+        </items>
+        <items xsi:type="form:FormField">
+          <name>ТоварРегистра</name>
+          <id>40</id>
+          <visible>true</visible>
+          <enabled>true</enabled>
+          <userVisible>
+            <common>true</common>
+          </userVisible>
+          <dataPath xsi:type="form:DataPath">
+            <segments>ПлоскийСписок.Номенклатура</segments>
+          </dataPath>
+          <extendedTooltip>
+            <name>ТоварРегистраРасширеннаяПодсказка</name>
+            <id>42</id>
+            <type>Label</type>
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <extInfo xsi:type="form:LabelDecorationExtInfo">
+              <horizontalAlign>Left</horizontalAlign>
+            </extInfo>
+          </extendedTooltip>
+          <contextMenu>
+            <name>ТоварРегистраКонтекстноеМеню</name>
+            <id>41</id>
+            <autoFill>true</autoFill>
+          </contextMenu>
+          <type>LabelField</type>
+          <editMode>Enter</editMode>
+          <showInHeader>true</showInHeader>
+          <headerHorizontalAlign>Left</headerHorizontalAlign>
+          <showInFooter>true</showInFooter>
+          <extInfo xsi:type="form:LabelFieldExtInfo">
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+          </extInfo>
+        </items>
+        <items xsi:type="form:FormField">
+          <name>ПлоскийСписокЕдиницаИзмерения</name>
+          <id>253</id>
+          <title>
+            <key>ru</key>
+            <value>Единица</value>
+          </title>
+          <visible>true</visible>
+          <enabled>true</enabled>
+          <userVisible>
+            <common>true</common>
+          </userVisible>
+          <dataPath xsi:type="form:DataPath">
+            <segments>ПлоскийСписок.ЕдиницаИзмерения</segments>
+          </dataPath>
+          <extendedTooltip>
+            <name>ПлоскийСписокЕдиницаИзмеренияРасширеннаяПодсказка</name>
+            <id>255</id>
+            <type>Label</type>
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <extInfo xsi:type="form:LabelDecorationExtInfo">
+              <horizontalAlign>Left</horizontalAlign>
+            </extInfo>
+          </extendedTooltip>
+          <contextMenu>
+            <name>ПлоскийСписокЕдиницаИзмеренияКонтекстноеМеню</name>
+            <id>254</id>
+            <autoFill>true</autoFill>
+          </contextMenu>
+          <type>LabelField</type>
+          <editMode>Enter</editMode>
+          <showInHeader>true</showInHeader>
+          <headerHorizontalAlign>Left</headerHorizontalAlign>
+          <showInFooter>true</showInFooter>
+          <extInfo xsi:type="form:LabelFieldExtInfo">
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+          </extInfo>
+        </items>
+        <items xsi:type="form:FormField">
+          <name>СрокГодности</name>
+          <id>37</id>
+          <visible>true</visible>
+          <enabled>true</enabled>
+          <userVisible>
+            <common>true</common>
+          </userVisible>
+          <dataPath xsi:type="form:DataPath">
+            <segments>ПлоскийСписок.СрокГодности</segments>
+          </dataPath>
+          <extendedTooltip>
+            <name>СрокГодностиРасширеннаяПодсказка</name>
+            <id>39</id>
+            <type>Label</type>
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <extInfo xsi:type="form:LabelDecorationExtInfo">
+              <horizontalAlign>Left</horizontalAlign>
+            </extInfo>
+          </extendedTooltip>
+          <contextMenu>
+            <name>СрокГодностиКонтекстноеМеню</name>
+            <id>38</id>
+            <autoFill>true</autoFill>
+          </contextMenu>
+          <type>LabelField</type>
+          <editMode>Enter</editMode>
+          <showInHeader>true</showInHeader>
+          <headerHorizontalAlign>Left</headerHorizontalAlign>
+          <showInFooter>true</showInFooter>
+          <extInfo xsi:type="form:LabelFieldExtInfo">
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <format>
+              <key>ru</key>
+              <value>ДФ=dd.MM.yyyy</value>
+            </format>
+          </extInfo>
+        </items>
+        <items xsi:type="form:FormField">
+          <name>ИтогоОстаток</name>
+          <id>25</id>
+          <title>
+            <key>ru</key>
+            <value>Остаток</value>
+          </title>
+          <visible>true</visible>
+          <enabled>true</enabled>
+          <userVisible>
+            <common>true</common>
+          </userVisible>
+          <dataPath xsi:type="form:DataPath">
+            <segments>ПлоскийСписок.ИтогоОстаток</segments>
+          </dataPath>
+          <extendedTooltip>
+            <name>ИтогоОстатокРасширеннаяПодсказка</name>
+            <id>27</id>
+            <type>Label</type>
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <extInfo xsi:type="form:LabelDecorationExtInfo">
+              <horizontalAlign>Left</horizontalAlign>
+            </extInfo>
+          </extendedTooltip>
+          <contextMenu>
+            <name>ИтогоОстатокКонтекстноеМеню</name>
+            <id>26</id>
+            <autoFill>true</autoFill>
+          </contextMenu>
+          <type>LabelField</type>
+          <horizontalAlign>Center</horizontalAlign>
+          <editMode>Enter</editMode>
+          <showInHeader>true</showInHeader>
+          <headerHorizontalAlign>Left</headerHorizontalAlign>
+          <showInFooter>true</showInFooter>
+          <extInfo xsi:type="form:LabelFieldExtInfo">
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+          </extInfo>
+        </items>
+        <items xsi:type="form:FormField">
+          <name>ИтогоРезерв</name>
+          <id>28</id>
+          <title>
+            <key>ru</key>
+            <value>Резерв</value>
+          </title>
+          <visible>true</visible>
+          <enabled>true</enabled>
+          <userVisible>
+            <common>true</common>
+          </userVisible>
+          <dataPath xsi:type="form:DataPath">
+            <segments>ПлоскийСписок.ИтогоРезерв</segments>
+          </dataPath>
+          <extendedTooltip>
+            <name>ИтогоРезервРасширеннаяПодсказка</name>
+            <id>30</id>
+            <type>Label</type>
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <extInfo xsi:type="form:LabelDecorationExtInfo">
+              <horizontalAlign>Left</horizontalAlign>
+            </extInfo>
+          </extendedTooltip>
+          <contextMenu>
+            <name>ИтогоРезервКонтекстноеМеню</name>
+            <id>29</id>
+            <autoFill>true</autoFill>
+          </contextMenu>
+          <type>LabelField</type>
+          <horizontalAlign>Center</horizontalAlign>
+          <editMode>Enter</editMode>
+          <showInHeader>true</showInHeader>
+          <headerHorizontalAlign>Left</headerHorizontalAlign>
+          <showInFooter>true</showInFooter>
+          <extInfo xsi:type="form:LabelFieldExtInfo">
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+          </extInfo>
+        </items>
+        <items xsi:type="form:FormField">
+          <name>ИтогоОжидаемый</name>
+          <id>22</id>
+          <title>
+            <key>ru</key>
+            <value>Ожидаемый</value>
+          </title>
+          <visible>true</visible>
+          <enabled>true</enabled>
+          <userVisible>
+            <common>true</common>
+          </userVisible>
+          <dataPath xsi:type="form:DataPath">
+            <segments>ПлоскийСписок.ИтогоОжидаемый</segments>
+          </dataPath>
+          <extendedTooltip>
+            <name>ИтогоОжидаемыйРасширеннаяПодсказка</name>
+            <id>24</id>
+            <type>Label</type>
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <extInfo xsi:type="form:LabelDecorationExtInfo">
+              <horizontalAlign>Left</horizontalAlign>
+            </extInfo>
+          </extendedTooltip>
+          <contextMenu>
+            <name>ИтогоОжидаемыйКонтекстноеМеню</name>
+            <id>23</id>
+            <autoFill>true</autoFill>
+          </contextMenu>
+          <type>LabelField</type>
+          <horizontalAlign>Center</horizontalAlign>
+          <editMode>Enter</editMode>
+          <showInHeader>true</showInHeader>
+          <headerHorizontalAlign>Left</headerHorizontalAlign>
+          <showInFooter>true</showInFooter>
+          <extInfo xsi:type="form:LabelFieldExtInfo">
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+          </extInfo>
+        </items>
+        <items xsi:type="form:FormField">
+          <name>ПлоскийСписокДокументДвижения</name>
+          <id>247</id>
+          <visible>true</visible>
+          <enabled>true</enabled>
+          <userVisible>
+            <common>true</common>
+          </userVisible>
+          <dataPath xsi:type="form:DataPath">
+            <segments>ПлоскийСписок.ДокументДвижения</segments>
+          </dataPath>
+          <extendedTooltip>
+            <name>ПлоскийСписокДокументДвиженияРасширеннаяПодсказка</name>
+            <id>249</id>
+            <type>Label</type>
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <extInfo xsi:type="form:LabelDecorationExtInfo">
+              <horizontalAlign>Left</horizontalAlign>
+            </extInfo>
+          </extendedTooltip>
+          <contextMenu>
+            <name>ПлоскийСписокДокументДвиженияКонтекстноеМеню</name>
+            <id>248</id>
+            <autoFill>true</autoFill>
+          </contextMenu>
+          <type>LabelField</type>
+          <editMode>Enter</editMode>
+          <showInHeader>true</showInHeader>
+          <headerHorizontalAlign>Left</headerHorizontalAlign>
+          <showInFooter>true</showInFooter>
+          <extInfo xsi:type="form:LabelFieldExtInfo">
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+          </extInfo>
+        </items>
+        <items xsi:type="form:FormField">
+          <name>ПлоскийСписокКоличествоПаллетВСтеллаже</name>
+          <id>256</id>
+          <title>
+            <key>ru</key>
+            <value>Паллет в стеллаже</value>
+          </title>
+          <visible>true</visible>
+          <enabled>true</enabled>
+          <userVisible>
+            <common>true</common>
+          </userVisible>
+          <dataPath xsi:type="form:DataPath">
+            <segments>ПлоскийСписок.КоличествоПаллетВСтеллаже</segments>
+          </dataPath>
+          <extendedTooltip>
+            <name>ПлоскийСписокКоличествоПаллетВСтеллажеРасширеннаяПодсказка</name>
+            <id>258</id>
+            <type>Label</type>
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <extInfo xsi:type="form:LabelDecorationExtInfo">
+              <horizontalAlign>Left</horizontalAlign>
+            </extInfo>
+          </extendedTooltip>
+          <contextMenu>
+            <name>ПлоскийСписокКоличествоПаллетВСтеллажеКонтекстноеМеню</name>
+            <id>257</id>
+            <autoFill>true</autoFill>
+          </contextMenu>
+          <type>LabelField</type>
+          <editMode>Enter</editMode>
+          <showInHeader>true</showInHeader>
+          <headerHorizontalAlign>Left</headerHorizontalAlign>
+          <showInFooter>true</showInFooter>
+          <extInfo xsi:type="form:LabelFieldExtInfo">
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+          </extInfo>
+        </items>
+        <items xsi:type="form:FormField">
+          <name>ПлоскийСписокОстаточныйСрокГодности</name>
+          <id>265</id>
+          <visible>true</visible>
+          <enabled>true</enabled>
+          <userVisible>
+            <common>true</common>
+          </userVisible>
+          <dataPath xsi:type="form:DataPath">
+            <segments>ПлоскийСписок.ОстаточныйСрокГодности</segments>
+          </dataPath>
+          <extendedTooltip>
+            <name>ПлоскийСписокОстаточныйСрокГодностиРасширеннаяПодсказка</name>
+            <id>267</id>
+            <type>Label</type>
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <extInfo xsi:type="form:LabelDecorationExtInfo">
+              <horizontalAlign>Left</horizontalAlign>
+            </extInfo>
+          </extendedTooltip>
+          <contextMenu>
+            <name>ПлоскийСписокОстаточныйСрокГодностиКонтекстноеМеню</name>
+            <id>266</id>
+            <autoFill>true</autoFill>
+          </contextMenu>
+          <type>LabelField</type>
+          <editMode>Enter</editMode>
+          <showInHeader>true</showInHeader>
+          <headerHorizontalAlign>Left</headerHorizontalAlign>
+          <showInFooter>true</showInFooter>
+          <extInfo xsi:type="form:LabelFieldExtInfo">
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+          </extInfo>
+        </items>
+        <items xsi:type="form:FormField">
+          <name>ПлоскийСписокОстаточныйСрокГодностиДней</name>
+          <id>271</id>
+          <visible>true</visible>
+          <enabled>true</enabled>
+          <userVisible>
+            <common>true</common>
+          </userVisible>
+          <dataPath xsi:type="form:DataPath">
+            <segments>ПлоскийСписок.ОстаточныйСрокГодностиДней</segments>
+          </dataPath>
+          <extendedTooltip>
+            <name>ПлоскийСписокОстаточныйСрокГодностиДнейРасширеннаяПодсказка</name>
+            <id>273</id>
+            <type>Label</type>
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <extInfo xsi:type="form:LabelDecorationExtInfo">
+              <horizontalAlign>Left</horizontalAlign>
+            </extInfo>
+          </extendedTooltip>
+          <contextMenu>
+            <name>ПлоскийСписокОстаточныйСрокГодностиДнейКонтекстноеМеню</name>
+            <id>272</id>
+            <autoFill>true</autoFill>
+          </contextMenu>
+          <type>LabelField</type>
+          <editMode>Enter</editMode>
+          <showInHeader>true</showInHeader>
+          <headerHorizontalAlign>Left</headerHorizontalAlign>
+          <showInFooter>true</showInFooter>
+          <extInfo xsi:type="form:LabelFieldExtInfo">
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+          </extInfo>
+        </items>
+        <autoCommandBar>
+          <name>ПлоскийСписокКоманднаяПанель</name>
+          <id>5</id>
+          <horizontalAlign>Left</horizontalAlign>
+          <autoFill>true</autoFill>
+        </autoCommandBar>
+        <searchStringAddition>
+          <name>ПлоскийСписокСтрокаПоиска</name>
+          <id>7</id>
+          <extendedTooltip>
+            <name>ПлоскийСписокСтрокаПоискаРасширеннаяПодсказка</name>
+            <id>9</id>
+            <type>Label</type>
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <extInfo xsi:type="form:LabelDecorationExtInfo">
+              <horizontalAlign>Left</horizontalAlign>
+            </extInfo>
+          </extendedTooltip>
+          <contextMenu>
+            <name>ПлоскийСписокСтрокаПоискаКонтекстноеМеню</name>
+            <id>8</id>
+            <autoFill>true</autoFill>
+          </contextMenu>
+          <source>ПлоскийСписок</source>
+          <extInfo xsi:type="form:SearchStringAdditionExtInfo">
+            <autoMaxWidth>true</autoMaxWidth>
+          </extInfo>
+        </searchStringAddition>
+        <viewStatusAddition>
+          <name>ПлоскийСписокСостояниеПросмотра</name>
+          <id>10</id>
+          <extendedTooltip>
+            <name>ПлоскийСписокСостояниеПросмотраРасширеннаяПодсказка</name>
+            <id>12</id>
+            <type>Label</type>
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <extInfo xsi:type="form:LabelDecorationExtInfo">
+              <horizontalAlign>Left</horizontalAlign>
+            </extInfo>
+          </extendedTooltip>
+          <contextMenu>
+            <name>ПлоскийСписокСостояниеПросмотраКонтекстноеМеню</name>
+            <id>11</id>
+            <autoFill>true</autoFill>
+          </contextMenu>
+          <type>ViewStatusAddition</type>
+          <source>ПлоскийСписок</source>
+          <extInfo xsi:type="form:ViewStatusAdditionExtInfo">
+            <autoMaxWidth>true</autoMaxWidth>
+          </extInfo>
+        </viewStatusAddition>
+        <searchControlAddition>
+          <name>ПлоскийСписокУправлениеПоиском</name>
+          <id>13</id>
+          <extendedTooltip>
+            <name>ПлоскийСписокУправлениеПоискомРасширеннаяПодсказка</name>
+            <id>15</id>
+            <type>Label</type>
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <extInfo xsi:type="form:LabelDecorationExtInfo">
+              <horizontalAlign>Left</horizontalAlign>
+            </extInfo>
+          </extendedTooltip>
+          <contextMenu>
+            <name>ПлоскийСписокУправлениеПоискомКонтекстноеМеню</name>
+            <id>14</id>
+            <autoFill>true</autoFill>
+          </contextMenu>
+          <type>SearchControlAddition</type>
+          <source>ПлоскийСписок</source>
+          <extInfo xsi:type="form:SearchControlAdditionExtInfo">
+            <autoMaxWidth>true</autoMaxWidth>
+          </extInfo>
+        </searchControlAddition>
+        <extendedTooltip>
+          <name>ПлоскийСписокРасширеннаяПодсказка</name>
+          <id>6</id>
+          <type>Label</type>
+          <autoMaxWidth>true</autoMaxWidth>
+          <autoMaxHeight>true</autoMaxHeight>
+          <extInfo xsi:type="form:LabelDecorationExtInfo">
+            <horizontalAlign>Left</horizontalAlign>
+          </extInfo>
+        </extendedTooltip>
+        <contextMenu>
+          <name>ПлоскийСписокКонтекстноеМеню</name>
+          <id>4</id>
+          <autoFill>true</autoFill>
+        </contextMenu>
+        <representation>HierarchicalList</representation>
+        <changeRowSet>true</changeRowSet>
+        <changeRowOrder>true</changeRowOrder>
+        <autoMaxWidth>true</autoMaxWidth>
+        <autoMaxHeight>true</autoMaxHeight>
+        <autoMaxRowsCount>true</autoMaxRowsCount>
+        <selectionMode>MultiRow</selectionMode>
+        <header>true</header>
+        <headerHeight>1</headerHeight>
+        <footerHeight>1</footerHeight>
+        <horizontalScrollBar>AutoUse</horizontalScrollBar>
+        <verticalScrollBar>AutoUse</verticalScrollBar>
+        <horizontalLines>true</horizontalLines>
+        <verticalLines>true</verticalLines>
+        <useAlternationRowColor>true</useAlternationRowColor>
+        <searchOnInput>Auto</searchOnInput>
+        <initialListView>Auto</initialListView>
+        <initialTreeView>ExpandTopLevel</initialTreeView>
+        <horizontalStretch>true</horizontalStretch>
+        <verticalStretch>true</verticalStretch>
+        <enableStartDrag>true</enableStartDrag>
+        <enableDrag>true</enableDrag>
+        <fileDragMode>AsFileRef</fileDragMode>
+        <rowPictureDataPath xsi:type="form:DataPath">
+          <segments>ПлоскийСписок.DefaultPicture</segments>
+        </rowPictureDataPath>
+        <extInfo xsi:type="form:DynamicListTableExtInfo">
+          <autoRefresh>true</autoRefresh>
+          <autoRefreshPeriod>60</autoRefreshPeriod>
+          <period>
+            <startDate>0001-01-01T00:00:00</startDate>
+            <endDate>0001-01-01T00:00:00</endDate>
+          </period>
+          <topLevelParent xsi:type="core:UndefinedValue"/>
+          <showRoot>true</showRoot>
+          <allowGettingCurrentRowURL>true</allowGettingCurrentRowURL>
+          <userSettingsGroup>ГруппаПользовательскихНастроек2</userSettingsGroup>
+        </extInfo>
+      </items>
+      <visible>true</visible>
+      <enabled>true</enabled>
+      <userVisible>
+        <common>true</common>
+      </userVisible>
+      <title>
+        <key>ru</key>
+        <value>Остатки по кодам</value>
+      </title>
+      <toolTip>
+        <key>ru</key>
+        <value>Страница список</value>
+      </toolTip>
+      <extendedTooltip>
+        <name>СтраницаСписокРасширеннаяПодсказка</name>
+        <id>51</id>
+        <type>Label</type>
+        <autoMaxWidth>true</autoMaxWidth>
+        <autoMaxHeight>true</autoMaxHeight>
+        <extInfo xsi:type="form:LabelDecorationExtInfo">
+          <horizontalAlign>Left</horizontalAlign>
+        </extInfo>
+      </extendedTooltip>
+      <type>Page</type>
+      <extInfo xsi:type="form:PageGroupExtInfo">
+        <group>Vertical</group>
+        <showTitle>true</showTitle>
+      </extInfo>
+    </items>
+    <visible>true</visible>
+    <enabled>true</enabled>
+    <userVisible>
+      <common>true</common>
+    </userVisible>
+    <title>
+      <key>ru</key>
+      <value>Группа страницы</value>
+    </title>
+    <toolTip>
+      <key>ru</key>
+      <value>Группа страницы</value>
+    </toolTip>
+    <extendedTooltip>
+      <name>ГруппаСтраницыРасширеннаяПодсказка</name>
+      <id>47</id>
+      <type>Label</type>
+      <autoMaxWidth>true</autoMaxWidth>
+      <autoMaxHeight>true</autoMaxHeight>
+      <extInfo xsi:type="form:LabelDecorationExtInfo">
+        <horizontalAlign>Left</horizontalAlign>
+      </extInfo>
+    </extendedTooltip>
+    <type>Pages</type>
+    <extInfo xsi:type="form:PagesGroupExtInfo">
+      <pagesRepresentation>TabsOnTop</pagesRepresentation>
+      <currentRowUse>Auto</currentRowUse>
+    </extInfo>
+  </items>
+  <autoCommandBar>
+    <name>ФормаКоманднаяПанель</name>
+    <id>-1</id>
+    <items xsi:type="form:Button">
+      <name>ФормаИзменитьФорму</name>
+      <id>240</id>
+      <visible>true</visible>
+      <enabled>true</enabled>
+      <userVisible>
+        <common>true</common>
+      </userVisible>
+      <extendedTooltip>
+        <name>ФормаИзменитьФормуРасширеннаяПодсказка</name>
+        <id>241</id>
+        <type>Label</type>
+        <autoMaxWidth>true</autoMaxWidth>
+        <autoMaxHeight>true</autoMaxHeight>
+        <extInfo xsi:type="form:LabelDecorationExtInfo">
+          <horizontalAlign>Left</horizontalAlign>
+        </extInfo>
+      </extendedTooltip>
+      <commandName>Form.StandardCommand.CustomizeForm</commandName>
+      <representation>Auto</representation>
+      <autoMaxWidth>true</autoMaxWidth>
+      <autoMaxHeight>true</autoMaxHeight>
+      <placementArea>UserCmds</placementArea>
+      <representationInContextMenu>Auto</representationInContextMenu>
+    </items>
+    <horizontalAlign>Left</horizontalAlign>
+  </autoCommandBar>
+  <handlers>
+    <event>OnCreateAtServer</event>
+    <name>ПриСозданииНаСервере</name>
+  </handlers>
+  <saveWindowSettings>true</saveWindowSettings>
+  <autoTitle>true</autoTitle>
+  <autoUrl>true</autoUrl>
+  <group>Vertical</group>
+  <autoFillCheck>true</autoFillCheck>
+  <allowFormCustomize>true</allowFormCustomize>
+  <enabled>true</enabled>
+  <showTitle>true</showTitle>
+  <showCloseButton>true</showCloseButton>
+  <attributes>
+    <name>ПлоскийСписок</name>
+    <title>
+      <key>ru</key>
+      <value>Плоский список</value>
+    </title>
+    <id>1</id>
+    <valueType>
+      <types>DynamicList</types>
+    </valueType>
+    <view>
+      <common>true</common>
+    </view>
+    <edit>
+      <common>true</common>
+    </edit>
+    <extInfo xsi:type="form:DynamicListExtInfo">
+      <queryText>ВЫБРАТЬ
+	РазмещениеТовараОстатки.КодРазмещения КАК КодРазмещения,
+	СУММА(РазмещениеТовараОстатки.КоличествоОстаток) КАК ИтогоОстаток,
+	0 КАК ИтогоОжидаемый,
+	0 КАК ИтогоРезерв,
+	РазмещениеТовараОстатки.Номенклатура КАК Номенклатура,
+	РазмещениеТовараОстатки.ЕдиницаИзмерения КАК ЕдиницаИзмерения,
+	РазмещениеТовараОстатки.СрокГодности КАК СрокГодности,
+	НоменклатураОстатки.Артикул КАК КодSAP,
+	КодыРазмещения.Кладовая КАК Кладовая,
+	NULL КАК ДокументДвижения,
+	ТипыСтеллажныхКонструкций.КоличествоПаллетВСтеллаже КАК КоличествоПаллетВСтеллаже,
+	ВЫРАЗИТЬ(ВЫБОР
+			КОГДА НоменклатураОстатки.ОбщийСрокГодности > 0
+				ТОГДА РАЗНОСТЬДАТ(&amp;ТЕКУЩАЯДАТА, РазмещениеТовараОстатки.СрокГодности, ДЕНЬ) * 100 / НоменклатураОстатки.ОбщийСрокГодности
+			ИНАЧЕ 0
+		КОНЕЦ КАК ЧИСЛО(15, 0)) КАК ОстаточныйСрокГодности,
+	ВЫРАЗИТЬ(ВЫБОР
+			КОГДА НоменклатураОстатки.ОбщийСрокГодности > 0
+				ТОГДА РАЗНОСТЬДАТ(&amp;ТЕКУЩАЯДАТА, РазмещениеТовараОстатки.СрокГодности, ДЕНЬ)
+			ИНАЧЕ 0
+		КОНЕЦ КАК ЧИСЛО(15, 0)) КАК ОстаточныйСрокГодностиДней
+ИЗ
+	РегистрНакопления.РазмещениеТовара.Остатки КАК РазмещениеТовараОстатки
+		ЛЕВОЕ СОЕДИНЕНИЕ Справочник.Номенклатура КАК НоменклатураОстатки
+		ПО РазмещениеТовараОстатки.Номенклатура = НоменклатураОстатки.Ссылка
+		ЛЕВОЕ СОЕДИНЕНИЕ Справочник.КодыРазмещения КАК КодыРазмещения
+			ЛЕВОЕ СОЕДИНЕНИЕ Справочник.Стеллажи КАК Стеллажи
+				ЛЕВОЕ СОЕДИНЕНИЕ Справочник.ТипыСтеллажныхКонструкций КАК ТипыСтеллажныхКонструкций
+				ПО Стеллажи.ТипСтеллажа = ТипыСтеллажныхКонструкций.Ссылка
+			ПО КодыРазмещения.Стеллаж = Стеллажи.Ссылка
+		ПО РазмещениеТовараОстатки.КодРазмещения = КодыРазмещения.Ссылка
+
+СГРУППИРОВАТЬ ПО
+	РазмещениеТовараОстатки.КодРазмещения,
+	РазмещениеТовараОстатки.Номенклатура,
+	РазмещениеТовараОстатки.ЕдиницаИзмерения,
+	РазмещениеТовараОстатки.СрокГодности,
+	НоменклатураОстатки.Артикул,
+	НоменклатураОстатки.ОбщийСрокГодности,
+	КодыРазмещения.Кладовая,
+	ТипыСтеллажныхКонструкций.КоличествоПаллетВСтеллаже
+
+ОБЪЕДИНИТЬ ВСЕ
+
+ВЫБРАТЬ
+	ОжидаемыйПриходОстатки.КодРазмещения,
+	0,
+	СУММА(ОжидаемыйПриходОстатки.КоличествоОстаток),
+	0,
+	ОжидаемыйПриходОстатки.Номенклатура,
+	ОжидаемыйПриходОстатки.ЕдиницаИзмерения,
+	ОжидаемыйПриходОстатки.СрокГодности,
+	НоменклатураОжидаемый.Артикул,
+	КодыРазмещения.Кладовая,
+	ОжидаемыйПриходОстатки.Документ,
+	NULL,
+	ВЫРАЗИТЬ(ВЫБОР
+			КОГДА НоменклатураОжидаемый.ОбщийСрокГодности > 0
+				ТОГДА РАЗНОСТЬДАТ(&amp;ТЕКУЩАЯДАТА, ОжидаемыйПриходОстатки.СрокГодности, ДЕНЬ) * 100 / НоменклатураОжидаемый.ОбщийСрокГодности
+			ИНАЧЕ 0
+		КОНЕЦ КАК ЧИСЛО(15, 0)),
+	ВЫРАЗИТЬ(ВЫБОР
+			КОГДА НоменклатураОжидаемый.ОбщийСрокГодности > 0
+				ТОГДА РАЗНОСТЬДАТ(&amp;ТЕКУЩАЯДАТА, ОжидаемыйПриходОстатки.СрокГодности, ДЕНЬ)
+			ИНАЧЕ 0
+		КОНЕЦ КАК ЧИСЛО(15, 0))
+ИЗ
+	РегистрНакопления.ОжидаемыйПриход.Остатки КАК ОжидаемыйПриходОстатки
+		ЛЕВОЕ СОЕДИНЕНИЕ Справочник.Номенклатура КАК НоменклатураОжидаемый
+		ПО ОжидаемыйПриходОстатки.Номенклатура = НоменклатураОжидаемый.Ссылка
+		ЛЕВОЕ СОЕДИНЕНИЕ Справочник.КодыРазмещения КАК КодыРазмещения
+		ПО ОжидаемыйПриходОстатки.КодРазмещения = КодыРазмещения.Ссылка
+
+СГРУППИРОВАТЬ ПО
+	ОжидаемыйПриходОстатки.КодРазмещения,
+	ОжидаемыйПриходОстатки.Номенклатура,
+	ОжидаемыйПриходОстатки.ЕдиницаИзмерения,
+	ОжидаемыйПриходОстатки.СрокГодности,
+	НоменклатураОжидаемый.Артикул,
+	НоменклатураОжидаемый.ОбщийСрокГодности,
+	КодыРазмещения.Кладовая,
+	ОжидаемыйПриходОстатки.Документ
+
+ОБЪЕДИНИТЬ ВСЕ
+
+ВЫБРАТЬ
+	РезервРазмещенияОстатки.КодРазмещения,
+	0,
+	0,
+	СУММА(РезервРазмещенияОстатки.КоличествоОстаток),
+	РезервРазмещенияОстатки.Номенклатура,
+	РезервРазмещенияОстатки.ЕдиницаИзмерения,
+	РезервРазмещенияОстатки.СрокГодности,
+	НоменклатураРезерв.Артикул,
+	КодыРазмещения.Кладовая,
+	РезервРазмещенияОстатки.Документ,
+	NULL,
+	0,
+	0
+ИЗ
+	РегистрНакопления.РезервРазмещения.Остатки КАК РезервРазмещенияОстатки
+		ЛЕВОЕ СОЕДИНЕНИЕ Справочник.Номенклатура КАК НоменклатураРезерв
+		ПО РезервРазмещенияОстатки.Номенклатура = НоменклатураРезерв.Ссылка
+		ЛЕВОЕ СОЕДИНЕНИЕ Справочник.КодыРазмещения КАК КодыРазмещения
+		ПО РезервРазмещенияОстатки.КодРазмещения = КодыРазмещения.Ссылка
+
+СГРУППИРОВАТЬ ПО
+	РезервРазмещенияОстатки.КодРазмещения,
+	РезервРазмещенияОстатки.Номенклатура,
+	РезервРазмещенияОстатки.ЕдиницаИзмерения,
+	РезервРазмещенияОстатки.СрокГодности,
+	НоменклатураРезерв.Артикул,
+	КодыРазмещения.Кладовая,
+	РезервРазмещенияОстатки.Документ</queryText>
+      <autoFillAvailableFields>true</autoFillAvailableFields>
+      <customQuery>true</customQuery>
+      <autoSaveUserSettings>true</autoSaveUserSettings>
+      <getInvisibleFieldPresentations>true</getInvisibleFieldPresentations>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>КодРазмещения</dataPath>
+        <field>КодРазмещения</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>Кладовая</dataPath>
+        <field>Кладовая</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>ИтогоОстаток</dataPath>
+        <field>ИтогоОстаток</field>
+        <title>
+          <localValue>
+            <content>
+              <key>ru</key>
+              <value>Итого остаток</value>
+            </content>
+          </localValue>
+        </title>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>ИтогоОжидаемый</dataPath>
+        <field>ИтогоОжидаемый</field>
+        <title>
+          <localValue>
+            <content>
+              <key>ru</key>
+              <value>Итого ожидаемый</value>
+            </content>
+          </localValue>
+        </title>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>КодSAP</dataPath>
+        <field>КодSAP</field>
+        <title>
+          <localValue>
+            <content>
+              <key>ru</key>
+              <value>Код SAP</value>
+            </content>
+          </localValue>
+        </title>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>СерийныйНомер</dataPath>
+        <field>СерийныйНомер</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>ДокументДвижения</dataPath>
+        <field>ДокументДвижения</field>
+        <title>
+          <localValue>
+            <content>
+              <key>ru</key>
+              <value>Документ движения</value>
+            </content>
+          </localValue>
+        </title>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>ИтогоРезерв</dataPath>
+        <field>ИтогоРезерв</field>
+        <title>
+          <localValue>
+            <content>
+              <key>ru</key>
+              <value>Итого резерв</value>
+            </content>
+          </localValue>
+        </title>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>СрокГодности</dataPath>
+        <field>СрокГодности</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>Номенклатура</dataPath>
+        <field>Номенклатура</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>ЕдиницаИзмерения</dataPath>
+        <field>ЕдиницаИзмерения</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>Характеристика</dataPath>
+        <field>Характеристика</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>Документ</dataPath>
+        <field>Документ</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>КоличествоПаллетВСтеллаже</dataPath>
+        <field>КоличествоПаллетВСтеллаже</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>ОстаточныйСрокГодности</dataPath>
+        <field>ОстаточныйСрокГодности</field>
+        <title>
+          <localValue>
+            <content>
+              <key>ru</key>
+              <value>ОСГ, %</value>
+            </content>
+          </localValue>
+        </title>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>ОстаточныйСрокГодностиДней</dataPath>
+        <field>ОстаточныйСрокГодностиДней</field>
+        <title>
+          <localValue>
+            <content>
+              <key>ru</key>
+              <value>ОСГ, дней</value>
+            </content>
+          </localValue>
+        </title>
+      </fields>
+      <parameters>
+        <name>Период</name>
+        <title>
+          <localValue>
+            <content>
+              <key>ru</key>
+              <value>Период</value>
+            </content>
+          </localValue>
+        </title>
+        <valueType>
+          <types>Date</types>
+          <dateQualifiers/>
+        </valueType>
+        <values xsi:type="core:DateValue">
+          <value>0001-01-01T00:00:00</value>
+        </values>
+      </parameters>
+      <parameters>
+        <name>ТЕКУЩАЯДАТА</name>
+        <title>
+          <localValue>
+            <content>
+              <key>ru</key>
+              <value>ТЕКУЩАЯДАТА</value>
+            </content>
+          </localValue>
+        </title>
+        <valueType>
+          <types>Date</types>
+          <dateQualifiers/>
+        </valueType>
+        <values xsi:type="core:DateValue">
+          <value>0001-01-01T00:00:00</value>
+        </values>
+        <useRestriction>true</useRestriction>
+      </parameters>
+    </extInfo>
+  </attributes>
+  <attributes>
+    <name>ОстаткиТаблица</name>
+    <title>
+      <key>ru</key>
+      <value>Остатки таблица</value>
+    </title>
+    <id>2</id>
+    <valueType>
+      <types>DynamicList</types>
+    </valueType>
+    <view>
+      <common>true</common>
+    </view>
+    <edit>
+      <common>true</common>
+    </edit>
+    <main>true</main>
+    <extInfo xsi:type="form:DynamicListExtInfo">
+      <queryText>ВЫБРАТЬ
+	СправочникКодыРазмещения.Ссылка КАК Ссылка,
+	СправочникКодыРазмещения.СостояниеЯчейки КАК СостояниеЯчейки,
+	СправочникКодыРазмещения.Кладовая КАК КладоваяЯчейки,
+	СправочникКодыРазмещения.Товар КАК ТоварЯчейки,
+	СправочникКодыРазмещения.ТипКонтейнера КАК ТипКонтейнера,
+	РегОстатки.Номенклатура КАК ТоварРегистра,
+	РегОстатки.ЕдиницаИзмерения КАК ЕдиницаИзмеренияРегистра,
+	РегОстатки.СрокГодности КАК СрокГодности,
+	ЕСТЬNULL(РегОстатки.КоличествоОстаток, 0) КАК ИтогоОстаток,
+	ЕСТЬNULL(РегОжидаемый.КоличествоОстаток, 0) КАК ИтогоОжидаемый,
+	ЕСТЬNULL(РегРезерв.КоличествоОстаток, 0) КАК ИтогоРезерв,
+	ВЫРАЗИТЬ(ВЫБОР
+			КОГДА СправочникНоменклатура.КоличествоВПаллете > 0
+				ТОГДА ЦЕЛ(ЕСТЬNULL(РегОстатки.КоличествоОстаток, 0) / СправочникНоменклатура.КоличествоВПаллете)
+			ИНАЧЕ 0
+		КОНЕЦ КАК ЧИСЛО(15, 0)) КАК КоличествоПаллет,
+	ВЫРАЗИТЬ(ВЫБОР
+			КОГДА СправочникНоменклатура.КоличествоВУпаковке > 0
+					И СправочникНоменклатура.КоличествоВПаллете > 0
+				ТОГДА ЦЕЛ((ЕСТЬNULL(РегОстатки.КоличествоОстаток, 0) - СправочникНоменклатура.КоличествоВПаллете * (ВЫРАЗИТЬ(ЕСТЬNULL(РегОстатки.КоличествоОстаток, 0) / СправочникНоменклатура.КоличествоВПаллете - 0.5 КАК ЧИСЛО(15, 0)))) / СправочникНоменклатура.КоличествоВУпаковке)
+			ИНАЧЕ 0
+		КОНЕЦ КАК ЧИСЛО(15, 0)) КАК КоличествоКоробок,
+	ВЫРАЗИТЬ(ВЫБОР
+			КОГДА СправочникНоменклатура.КоличествоВУпаковке > 0
+				ТОГДА ЕСТЬNULL(РегОстатки.КоличествоОстаток, 0) - СправочникНоменклатура.КоличествоВУпаковке * (ВЫРАЗИТЬ(ЕСТЬNULL(РегОстатки.КоличествоОстаток, 0) / СправочникНоменклатура.КоличествоВУпаковке - 0.5 КАК ЧИСЛО(15, 0)))
+			ИНАЧЕ 0
+		КОНЕЦ КАК ЧИСЛО(15, 0)) КАК КоличествоШтук,
+	ЕСТЬNULL(РегОстатки.КоличествоОстаток, 0) - СправочникНоменклатура.КоличествоВПаллете * (ВЫРАЗИТЬ(ЕСТЬNULL(РегОстатки.КоличествоОстаток, 0) / СправочникНоменклатура.КоличествоВПаллете - 0.5 КАК ЧИСЛО(15, 0))) КАК остатокОтДеления,
+	СправочникНоменклатура.КоличествоВПаллете КАК КоличествоВПаллете,
+	СправочникНоменклатура.КоличествоВУпаковке КАК КоличествоВУпаковке,
+	СправочникНоменклатура.Артикул КАК КодSAP,
+	ТипыСтеллажныхКонструкций.КоличествоПаллетВСтеллаже КАК КоличествоПаллетВСтеллаже,
+	ВЫРАЗИТЬ(ВЫБОР
+			КОГДА СправочникНоменклатура.ОбщийСрокГодности > 0
+				ТОГДА РАЗНОСТЬДАТ(&amp;ТЕКУЩАЯДАТА, ЕСТЬNULL(РегОстатки.СрокГодности, РегОжидаемый.СрокГодности), ДЕНЬ) * 100 / СправочникНоменклатура.ОбщийСрокГодности
+			ИНАЧЕ 0
+		КОНЕЦ КАК ЧИСЛО(15, 0)) КАК ОстаточныйСрокГодности,
+	ВЫРАЗИТЬ(ВЫБОР
+			КОГДА СправочникНоменклатура.ОбщийСрокГодности > 0
+				ТОГДА РАЗНОСТЬДАТ(&amp;ТЕКУЩАЯДАТА, ЕСТЬNULL(РегОстатки.СрокГодности, РегОжидаемый.СрокГодности), ДЕНЬ)
+			ИНАЧЕ 0
+		КОНЕЦ КАК ЧИСЛО(15, 0)) КАК ОстаточныйСрокГодностиДней
+ИЗ
+	Справочник.КодыРазмещения КАК СправочникКодыРазмещения
+		ЛЕВОЕ СОЕДИНЕНИЕ (ВЫБРАТЬ
+			РегОстаткиВлож.КодРазмещения КАК Кодразмещения,
+			МИНИМУМ(РегОстаткиВлож.Номенклатура) КАК Номенклатура,
+			МИНИМУМ(РегОстаткиВлож.ЕдиницаИзмерения) КАК ЕдиницаИзмерения,
+			МИНИМУМ(РегОстаткиВлож.СрокГодности) КАК СрокГодности,
+			СУММА(РегОстаткиВлож.КоличествоОстаток) КАК КоличествоОстаток
+		ИЗ
+			РегистрНакопления.РазмещениеТовара.Остатки КАК РегОстаткиВлож
+		
+		СГРУППИРОВАТЬ ПО
+			РегОстаткиВлож.КодРазмещения) КАК РегОстатки
+			ЛЕВОЕ СОЕДИНЕНИЕ Справочник.ЕдиницыИзмерения КАК ЕдиницыИзмерения
+			ПО РегОстатки.ЕдиницаИзмерения = ЕдиницыИзмерения.Ссылка
+		ПО (РегОстатки.Кодразмещения = СправочникКодыРазмещения.Ссылка)
+		ЛЕВОЕ СОЕДИНЕНИЕ (ВЫБРАТЬ
+			РегОжидаемыйВлож.КодРазмещения КАК Кодразмещения,
+			МИНИМУМ(РегОжидаемыйВлож.Номенклатура) КАК Номенклатура,
+			МИНИМУМ(РегОжидаемыйВлож.ЕдиницаИзмерения) КАК ЕдиницаИзмерения,
+			МИНИМУМ(РегОжидаемыйВлож.СрокГодности) КАК СрокГодности,
+			СУММА(РегОжидаемыйВлож.КоличествоОстаток) КАК КоличествоОстаток
+		ИЗ
+			РегистрНакопления.ОжидаемыйПриход.Остатки КАК РегОжидаемыйВлож
+		
+		СГРУППИРОВАТЬ ПО
+			РегОжидаемыйВлож.КодРазмещения) КАК РегОжидаемый
+		ПО (РегОжидаемый.Кодразмещения = СправочникКодыРазмещения.Ссылка)
+		ЛЕВОЕ СОЕДИНЕНИЕ (ВЫБРАТЬ
+			РегРезервВлож.КодРазмещения КАК Кодразмещения,
+			СУММА(РегРезервВлож.КоличествоОстаток) КАК КоличествоОстаток
+		ИЗ
+			РегистрНакопления.РезервРазмещения.Остатки КАК РегРезервВлож
+		
+		СГРУППИРОВАТЬ ПО
+			РегРезервВлож.КодРазмещения) КАК РегРезерв
+		ПО (РегРезерв.Кодразмещения = СправочникКодыРазмещения.Ссылка)
+		ЛЕВОЕ СОЕДИНЕНИЕ Справочник.Номенклатура КАК СправочникНоменклатура
+		ПО (РегОстатки.Номенклатура = СправочникНоменклатура.Ссылка)
+		ЛЕВОЕ СОЕДИНЕНИЕ Справочник.Стеллажи КАК Стеллажи
+			ЛЕВОЕ СОЕДИНЕНИЕ Справочник.ТипыСтеллажныхКонструкций КАК ТипыСтеллажныхКонструкций
+			ПО Стеллажи.ТипСтеллажа = ТипыСтеллажныхКонструкций.Ссылка
+		ПО СправочникКодыРазмещения.Стеллаж = Стеллажи.Ссылка</queryText>
+      <mainTable>Catalog.КодыРазмещения</mainTable>
+      <dynamicDataRead>true</dynamicDataRead>
+      <autoFillAvailableFields>true</autoFillAvailableFields>
+      <customQuery>true</customQuery>
+      <autoSaveUserSettings>true</autoSaveUserSettings>
+      <getInvisibleFieldPresentations>true</getInvisibleFieldPresentations>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>Ссылка</dataPath>
+        <field>Ссылка</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>Документ</dataPath>
+        <field>Документ</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>СостояниеЯчейки</dataPath>
+        <field>СостояниеЯчейки</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>КладоваяЯчейки</dataPath>
+        <field>КладоваяЯчейки</field>
+        <title>
+          <localValue>
+            <content>
+              <key>ru</key>
+              <value>Кладовая ячейки</value>
+            </content>
+          </localValue>
+        </title>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>ИтогоОстаток</dataPath>
+        <field>ИтогоОстаток</field>
+        <title>
+          <localValue>
+            <content>
+              <key>ru</key>
+              <value>Итого остаток</value>
+            </content>
+          </localValue>
+        </title>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>ЕдиницаИзмеренияРегистра</dataPath>
+        <field>ЕдиницаИзмеренияРегистра</field>
+        <title>
+          <localValue>
+            <content>
+              <key>ru</key>
+              <value>Единица измерения регистра</value>
+            </content>
+          </localValue>
+        </title>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>ТоварЯчейки</dataPath>
+        <field>ТоварЯчейки</field>
+        <title>
+          <localValue>
+            <content>
+              <key>ru</key>
+              <value>Товар ячейки</value>
+            </content>
+          </localValue>
+        </title>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>СерийныйНомер</dataPath>
+        <field>СерийныйНомер</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>ИтогоРезерв</dataPath>
+        <field>ИтогоРезерв</field>
+        <title>
+          <localValue>
+            <content>
+              <key>ru</key>
+              <value>Резерв</value>
+            </content>
+          </localValue>
+        </title>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>СрокГодности</dataPath>
+        <field>СрокГодности</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>ТипКонтейнера</dataPath>
+        <field>ТипКонтейнера</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>ЕдиницаИзмерения</dataPath>
+        <field>ЕдиницаИзмерения</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>КоличествоКоробок</dataPath>
+        <field>КоличествоКоробок</field>
+        <title>
+          <localValue>
+            <content>
+              <key>ru</key>
+              <value>Количество коробок</value>
+            </content>
+          </localValue>
+        </title>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>ТоварРегистра</dataPath>
+        <field>ТоварРегистра</field>
+        <title>
+          <localValue>
+            <content>
+              <key>ru</key>
+              <value>Товар регистра</value>
+            </content>
+          </localValue>
+        </title>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>ИтогоОжидаемый</dataPath>
+        <field>ИтогоОжидаемый</field>
+        <title>
+          <localValue>
+            <content>
+              <key>ru</key>
+              <value>Ожидаемый</value>
+            </content>
+          </localValue>
+        </title>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>КоличествоПаллет</dataPath>
+        <field>КоличествоПаллет</field>
+        <title>
+          <localValue>
+            <content>
+              <key>ru</key>
+              <value>Количество паллет</value>
+            </content>
+          </localValue>
+        </title>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>КоличествоШтук</dataPath>
+        <field>КоличествоШтук</field>
+        <title>
+          <localValue>
+            <content>
+              <key>ru</key>
+              <value>Количество штук</value>
+            </content>
+          </localValue>
+        </title>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>остатокОтДеления</dataPath>
+        <field>остатокОтДеления</field>
+        <title>
+          <localValue>
+            <content>
+              <key>ru</key>
+              <value>Остаток от деления</value>
+            </content>
+          </localValue>
+        </title>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>КоличествоВПаллете</dataPath>
+        <field>КоличествоВПаллете</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>КоличествоВУпаковке</dataPath>
+        <field>КоличествоВУпаковке</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>КодSAP</dataPath>
+        <field>КодSAP</field>
+        <title>
+          <localValue>
+            <content>
+              <key>ru</key>
+              <value>Код SAP</value>
+            </content>
+          </localValue>
+        </title>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>Кодразмещения</dataPath>
+        <field>Кодразмещения</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>Номенклатура</dataPath>
+        <field>Номенклатура</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>КоличествоОстаток</dataPath>
+        <field>КоличествоОстаток</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>Характеристика</dataPath>
+        <field>Характеристика</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>Стеллаж</dataPath>
+        <field>Стеллаж</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>Кладовая</dataPath>
+        <field>Кладовая</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>Этаж</dataPath>
+        <field>Этаж</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>Ячейка</dataPath>
+        <field>Ячейка</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>Штрихкод</dataPath>
+        <field>Штрихкод</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>Подячейка</dataPath>
+        <field>Подячейка</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>Подячейка2</dataPath>
+        <field>Подячейка2</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>Организация</dataPath>
+        <field>Организация</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>Товар</dataPath>
+        <field>Товар</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>Предопределенный</dataPath>
+        <field>Предопределенный</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>ИмяПредопределенныхДанных</dataPath>
+        <field>ИмяПредопределенныхДанных</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>ЭтоГруппа</dataPath>
+        <field>ЭтоГруппа</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>Код</dataPath>
+        <field>Код</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>ПометкаУдаления</dataPath>
+        <field>ПометкаУдаления</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>Родитель</dataPath>
+        <field>Родитель</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>КоличествоПаллетВСтеллаже</dataPath>
+        <field>КоличествоПаллетВСтеллаже</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>ЗонаСклада</dataPath>
+        <field>ЗонаСклада</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>ПорядокОбхода</dataPath>
+        <field>ПорядокОбхода</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>ДополнительныеРеквизиты</dataPath>
+        <field>ДополнительныеРеквизиты</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>ОстаточныйСрокГодности</dataPath>
+        <field>ОстаточныйСрокГодности</field>
+        <title>
+          <localValue>
+            <content>
+              <key>ru</key>
+              <value>Остаточный срок годности, %</value>
+            </content>
+          </localValue>
+        </title>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>ОстаточныйСрокГодностиДней</dataPath>
+        <field>ОстаточныйСрокГодностиДней</field>
+        <title>
+          <localValue>
+            <content>
+              <key>ru</key>
+              <value>Остаточный срок годности, дней</value>
+            </content>
+          </localValue>
+        </title>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>СтепеньЖесткости</dataPath>
+        <field>СтепеньЖесткости</field>
+      </fields>
+      <parameters>
+        <name>Период</name>
+        <title>
+          <localValue>
+            <content>
+              <key>ru</key>
+              <value>Период</value>
+            </content>
+          </localValue>
+        </title>
+        <valueType>
+          <types>Date</types>
+          <dateQualifiers/>
+        </valueType>
+        <values xsi:type="core:DateValue">
+          <value>0001-01-01T00:00:00</value>
+        </values>
+      </parameters>
+      <parameters>
+        <name>ТЕКУЩАЯДАТА</name>
+        <title>
+          <localValue>
+            <content>
+              <key>ru</key>
+              <value>ТЕКУЩАЯДАТА</value>
+            </content>
+          </localValue>
+        </title>
+        <valueType>
+          <types>Date</types>
+          <dateQualifiers/>
+        </valueType>
+        <values xsi:type="core:DateValue">
+          <value>0001-01-01T00:00:00</value>
+        </values>
+        <useRestriction>true</useRestriction>
+      </parameters>
+    </extInfo>
+  </attributes>
+  <attributes>
+    <name>ОстаткиПоЯчейке</name>
+    <title>
+      <key>ru</key>
+      <value>Остатки по ячейке</value>
+    </title>
+    <id>3</id>
+    <valueType>
+      <types>DynamicList</types>
+    </valueType>
+    <view>
+      <common>true</common>
+    </view>
+    <edit>
+      <common>true</common>
+    </edit>
+    <extInfo xsi:type="form:DynamicListExtInfo">
+      <queryText>ВЫБРАТЬ
+	РазмещениеТовараОстатки.КодРазмещения КАК КодРазмещения,
+	СУММА(РазмещениеТовараОстатки.КоличествоОстаток) КАК ИтогоОстаток,
+	0 КАК ИтогоОжидаемый,
+	0 КАК ИтогоРезерв,
+	РазмещениеТовараОстатки.Номенклатура КАК Номенклатура,
+	РазмещениеТовараОстатки.ЕдиницаИзмерения КАК ЕдиницаИзмерения,
+	РазмещениеТовараОстатки.СрокГодности КАК СрокГодности,
+	РазмещениеТовараОстатки.Характеристика КАК ХарактеристикаТовара,
+	РазмещениеТовараОстатки.СерийныйНомер КАК СерийныйНомер,
+	null КАК Документ,
+	НоменклатураОстатки.Код КАК Код,
+	НоменклатураОстатки.Артикул КАК Артикул
+ИЗ
+	РегистрНакопления.РазмещениеТовара.Остатки КАК РазмещениеТовараОстатки
+		ЛЕВОЕ СОЕДИНЕНИЕ Справочник.Номенклатура КАК НоменклатураОстатки
+		ПО РазмещениеТовараОстатки.Номенклатура = НоменклатураОстатки.Ссылка
+ГДЕ
+	РазмещениеТовараОстатки.КодРазмещения = &amp;КодРазмещения
+
+СГРУППИРОВАТЬ ПО
+	РазмещениеТовараОстатки.КодРазмещения,
+	РазмещениеТовараОстатки.Номенклатура,
+	РазмещениеТовараОстатки.ЕдиницаИзмерения,
+	РазмещениеТовараОстатки.СрокГодности,
+	РазмещениеТовараОстатки.Характеристика,
+	РазмещениеТовараОстатки.СерийныйНомер,
+	РазмещениеТовараОстатки.Документ,
+	НоменклатураОстатки.Код,
+	НоменклатураОстатки.Артикул
+
+ОБЪЕДИНИТЬ ВСЕ
+
+ВЫБРАТЬ
+	ОжидаемыйПриходОстатки.КодРазмещения,
+	0,
+	СУММА(ОжидаемыйПриходОстатки.КоличествоОстаток),
+	0,
+	ОжидаемыйПриходОстатки.Номенклатура,
+	ОжидаемыйПриходОстатки.ЕдиницаИзмерения,
+	ОжидаемыйПриходОстатки.СрокГодности,
+	ОжидаемыйПриходОстатки.Характеристика,
+	ОжидаемыйПриходОстатки.СерийныйНомер,
+	ОжидаемыйПриходОстатки.Документ,
+	НоменклатураОжидаемый.Код,
+	НоменклатураОжидаемый.Артикул
+ИЗ
+	РегистрНакопления.ОжидаемыйПриход.Остатки КАК ОжидаемыйПриходОстатки
+		ЛЕВОЕ СОЕДИНЕНИЕ Справочник.Номенклатура КАК НоменклатураОжидаемый
+		ПО ОжидаемыйПриходОстатки.Номенклатура = НоменклатураОжидаемый.Ссылка
+ГДЕ
+	ОжидаемыйПриходОстатки.КодРазмещения = &amp;КодРазмещения
+
+СГРУППИРОВАТЬ ПО
+	ОжидаемыйПриходОстатки.КодРазмещения,
+	ОжидаемыйПриходОстатки.Номенклатура,
+	ОжидаемыйПриходОстатки.ЕдиницаИзмерения,
+	ОжидаемыйПриходОстатки.СрокГодности,
+	ОжидаемыйПриходОстатки.Характеристика,
+	ОжидаемыйПриходОстатки.СерийныйНомер,
+	ОжидаемыйПриходОстатки.Документ,
+	НоменклатураОжидаемый.Код,
+	НоменклатураОжидаемый.Артикул
+
+ОБЪЕДИНИТЬ ВСЕ
+
+ВЫБРАТЬ
+	РезервРазмещенияОстатки.КодРазмещения,
+	0,
+	0,
+	СУММА(РезервРазмещенияОстатки.КоличествоОстаток),
+	РезервРазмещенияОстатки.Номенклатура,
+	РезервРазмещенияОстатки.ЕдиницаИзмерения,
+	РезервРазмещенияОстатки.СрокГодности,
+	РезервРазмещенияОстатки.Характеристика,
+	РезервРазмещенияОстатки.СерийныйНомер,
+	РезервРазмещенияОстатки.Документ,
+	НоменклатураРезерв.Код,
+	НоменклатураРезерв.Артикул
+ИЗ
+	РегистрНакопления.РезервРазмещения.Остатки КАК РезервРазмещенияОстатки
+		ЛЕВОЕ СОЕДИНЕНИЕ Справочник.Номенклатура КАК НоменклатураРезерв
+		ПО РезервРазмещенияОстатки.Номенклатура = НоменклатураРезерв.Ссылка
+ГДЕ
+	РезервРазмещенияОстатки.КодРазмещения = &amp;КодРазмещения
+
+СГРУППИРОВАТЬ ПО
+	РезервРазмещенияОстатки.КодРазмещения,
+	РезервРазмещенияОстатки.Номенклатура,
+	РезервРазмещенияОстатки.ЕдиницаИзмерения,
+	РезервРазмещенияОстатки.СрокГодности,
+	РезервРазмещенияОстатки.Характеристика,
+	РезервРазмещенияОстатки.СерийныйНомер,
+	РезервРазмещенияОстатки.Документ,
+	НоменклатураРезерв.Код,
+	НоменклатураРезерв.Артикул</queryText>
+      <autoFillAvailableFields>true</autoFillAvailableFields>
+      <customQuery>true</customQuery>
+      <autoSaveUserSettings>true</autoSaveUserSettings>
+      <getInvisibleFieldPresentations>true</getInvisibleFieldPresentations>
+    </extInfo>
+  </attributes>
+  <attributes>
+    <name>КодРазмещения</name>
+    <title>
+      <key>ru</key>
+      <value>Код размещения</value>
+    </title>
+    <id>4</id>
+    <valueType>
+      <types>CatalogRef.КодыРазмещения</types>
+    </valueType>
+    <view>
+      <common>true</common>
+    </view>
+    <edit>
+      <common>true</common>
+    </edit>
+  </attributes>
+  <attributes>
+    <name>ОстаткиПоПаллетнымЭтикеткам</name>
+    <title>
+      <key>ru</key>
+      <value>Остатки по паллетным этикеткам</value>
+    </title>
+    <id>5</id>
+    <valueType>
+      <types>DynamicList</types>
+    </valueType>
+    <view>
+      <common>true</common>
+    </view>
+    <edit>
+      <common>true</common>
+    </edit>
+    <extInfo xsi:type="form:DynamicListExtInfo">
+      <mainTable>InformationRegister.РазмещениеПаллетныхЭтикеток</mainTable>
+      <dynamicDataRead>true</dynamicDataRead>
+      <autoFillAvailableFields>true</autoFillAvailableFields>
+      <autoSaveUserSettings>true</autoSaveUserSettings>
+      <getInvisibleFieldPresentations>true</getInvisibleFieldPresentations>
+    </extInfo>
+  </attributes>
+  <attributes>
+    <name>БронированиеДинамики</name>
+    <title>
+      <key>ru</key>
+      <value>Бронирование динамики</value>
+    </title>
+    <id>6</id>
+    <valueType>
+      <types>DynamicList</types>
+    </valueType>
+    <view>
+      <common>true</common>
+    </view>
+    <edit>
+      <common>true</common>
+    </edit>
+    <extInfo xsi:type="form:DynamicListExtInfo">
+      <queryText>ВЫБРАТЬ
+	БронированиеДинамикиОстатки.ДокументБронирования КАК ДокументБронирования,
+	БронированиеДинамикиОстатки.НомерПаллетаСАП КАК НомерПаллетаСАП,
+	БронированиеДинамикиОстатки.КодРазмещения КАК КодРазмещения,
+	БронированиеДинамикиОстатки.Номенклатура КАК Номенклатура,
+	БронированиеДинамикиОстатки.СрокГодности КАК СрокГодности,
+	БронированиеДинамикиОстатки.СерийныйНомер КАК СерийныйНомер,
+	БронированиеДинамикиОстатки.ЕдиницаИзмерения КАК ЕдиницаИзмерения,
+	БронированиеДинамикиОстатки.ПравилоСрокаГодности КАК ПравилоСрокаГодности,
+	БронированиеДинамикиОстатки.ЖелаемыйСрокГодности КАК ЖелаемыйСрокГодности,
+	БронированиеДинамикиОстатки.КоличествоОстатокОстаток КАК Остаток,
+	БронированиеДинамикиОстатки.КоличествоРезервОстаток КАК Резерв,
+	БронированиеДинамикиОстатки.КоличествоОжидаемыйОстаток КАК Ожидаемый
+ИЗ
+	РегистрНакопления.БронированиеДинамики.Остатки КАК БронированиеДинамикиОстатки
+ГДЕ
+	БронированиеДинамикиОстатки.КодРазмещения = &amp;КодРазмещения</queryText>
+      <mainTable>AccumulationRegister.БронированиеДинамики.Balance</mainTable>
+      <autoFillAvailableFields>true</autoFillAvailableFields>
+      <customQuery>true</customQuery>
+      <autoSaveUserSettings>true</autoSaveUserSettings>
+      <getInvisibleFieldPresentations>true</getInvisibleFieldPresentations>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>Остаток</dataPath>
+        <field>Остаток</field>
+        <title>
+          <localValue>
+            <content>
+              <key>ru</key>
+              <value>Остаток</value>
+            </content>
+          </localValue>
+        </title>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>Номенклатура</dataPath>
+        <field>Номенклатура</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>ДокументБронирования</dataPath>
+        <field>ДокументБронирования</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>НомерПаллетаСАП</dataPath>
+        <field>НомерПаллетаСАП</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>КодРазмещения</dataPath>
+        <field>КодРазмещения</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>СрокГодности</dataPath>
+        <field>СрокГодности</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>СерийныйНомер</dataPath>
+        <field>СерийныйНомер</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>ЕдиницаИзмерения</dataPath>
+        <field>ЕдиницаИзмерения</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>ПравилоСрокаГодности</dataPath>
+        <field>ПравилоСрокаГодности</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>ЖелаемыйСрокГодности</dataPath>
+        <field>ЖелаемыйСрокГодности</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>Резерв</dataPath>
+        <field>Резерв</field>
+        <title>
+          <localValue>
+            <content>
+              <key>ru</key>
+              <value>Резерв</value>
+            </content>
+          </localValue>
+        </title>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>Ожидаемый</dataPath>
+        <field>Ожидаемый</field>
+        <title>
+          <localValue>
+            <content>
+              <key>ru</key>
+              <value>Ожидаемый</value>
+            </content>
+          </localValue>
+        </title>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>КоличествоРезервОстаток</dataPath>
+        <field>КоличествоРезервОстаток</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>КоличествоОстатокОстаток</dataPath>
+        <field>КоличествоОстатокОстаток</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>КоличествоОжидаемыйОстаток</dataPath>
+        <field>КоличествоОжидаемыйОстаток</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>ОбластьДанныхОсновныеДанные</dataPath>
+        <field>ОбластьДанныхОсновныеДанные</field>
+      </fields>
+      <parameters>
+        <name>Период</name>
+        <title>
+          <localValue>
+            <content>
+              <key>ru</key>
+              <value>Период</value>
+            </content>
+          </localValue>
+        </title>
+        <valueType>
+          <types>Date</types>
+          <dateQualifiers/>
+        </valueType>
+        <values xsi:type="core:DateValue">
+          <value>0001-01-01T00:00:00</value>
+        </values>
+      </parameters>
+      <parameters>
+        <name>КодРазмещения</name>
+        <title>
+          <localValue>
+            <content>
+              <key>ru</key>
+              <value>Код размещения</value>
+            </content>
+          </localValue>
+        </title>
+        <valueType>
+          <types>CatalogRef.КодыРазмещения</types>
+        </valueType>
+        <values xsi:type="core:UndefinedValue"/>
+        <useRestriction>true</useRestriction>
+      </parameters>
+    </extInfo>
+  </attributes>
+  <commandInterface>
+    <navigationPanel/>
+    <commandBar/>
+  </commandInterface>
+  <extInfo xsi:type="form:DynamicListFormExtInfo"/>
+</form:Form>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="16f478c5-2771-46ad-a358-df9477e0d573">
+  <producedTypes>
+    <refType typeId="ab25295e-4a2b-4290-8723-c5f0658ad314" valueTypeId="7f01b73f-7a13-434c-8d10-a08a39f708f9"/>
+    <listType typeId="fd457077-ee8e-40ef-9f0f-3bbc6c1a63ab" valueTypeId="073c5ac8-0954-4311-916f-8e8b0f22fa11"/>
+    <managerType typeId="cefdfc9c-5ca2-40b1-927c-df09465a5df9" valueTypeId="5384fdba-754d-441e-893d-fa50a297b23e"/>
+  </producedTypes>
+  <name>ВариантыОплатыДоставки</name>
+  <synonym>
+    <key>ru</key>
+    <value>Варианты оплаты доставки</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="092e2d2c-8b33-4661-9bcf-ada47b0b3d9f">
+    <name>Отправитель</name>
+    <synonym>
+      <key>ru</key>
+      <value>Оплата отправителем</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="eb68f3fc-e7dc-49ad-a812-4351b79c5e9a">
+    <name>Получатель</name>
+    <synonym>
+      <key>ru</key>
+      <value>Оплата получателем</value>
+    </synonym>
+    <comment>Оплата получателем</comment>
+  </enumValues>
+</mdclass:Enum>

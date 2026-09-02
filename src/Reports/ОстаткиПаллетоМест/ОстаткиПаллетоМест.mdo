@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="7e7367d5-ea52-414b-b766-b41e68f2be6b">
+  <producedTypes>
+    <objectType typeId="9abab847-bf9f-433c-a28d-2257b97dc4c4" valueTypeId="73dbae84-bc63-4bc4-89f2-04fe4537f517"/>
+    <managerType typeId="6f621fe6-c3ef-4818-b147-5a3beb0c3562" valueTypeId="52dbf809-c5aa-4f87-be51-2c107ed548f3"/>
+  </producedTypes>
+  <name>ОстаткиПаллетоМест</name>
+  <synonym>
+    <key>ru</key>
+    <value>Остатки паллето мест</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <mainDataCompositionSchema>Report.ОстаткиПаллетоМест.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <templates uuid="836e3958-c83b-414d-adda-79e9cdb15296">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

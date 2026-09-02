@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="043b59cc-d40e-45c6-b1b4-563d313c1993">
+  <name>ОчередьВыгрузки</name>
+  <synonym>
+    <key>ru</key>
+    <value>Очередь выгрузки</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>InformationRegister.ОчередьОбменаМобСУТЗ_Java</content>
+  <content>InformationRegister.ОчередьОбменаМобСУТЗ_NET</content>
+  <parentSubsystem>Subsystem.МобильнаяСУТЗ.Subsystem.ОбменДанными</parentSubsystem>
+</mdclass:Subsystem>

@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b624ddac-1632-44fe-a288-89e59702fb1e">
+  <producedTypes>
+    <selectionType typeId="c7f597f9-a678-4b42-a746-dde7e7c4f3ec" valueTypeId="5033e302-ec11-42d9-9d6f-504c2d937340"/>
+    <listType typeId="ba96fc6e-ef52-47dc-a55c-87e287e01e2f" valueTypeId="55327581-8127-4541-a6a3-435b52f66f5c"/>
+    <managerType typeId="6b99938c-06f6-4a38-a532-a90f7e38f9e6" valueTypeId="b6a585ee-7f6f-4842-8972-f65f3333b0ff"/>
+    <recordSetType typeId="c92a1bdb-e2e7-4370-a4ec-50d11ac05e5d" valueTypeId="a3086067-1482-4556-af29-faff62a86f84"/>
+    <recordKeyType typeId="d5aab04f-ce06-45c1-b178-df1781fad36c" valueTypeId="c58c4ae7-bb9e-4a20-be14-3b36605650bf"/>
+    <recordType typeId="4feb8200-36f1-4984-952e-0e5869391ecb" valueTypeId="90680f7f-0d1f-4384-93c0-e18c7eeaf0d0"/>
+    <recordManagerType typeId="159ffba4-3696-4af4-aac3-488c8e66d448" valueTypeId="56abbb3c-52b4-41e3-b091-06e90fb48d14"/>
+  </producedTypes>
+  <name>СостояниеОчередиЗаданий</name>
+  <synonym>
+    <key>ru</key>
+    <value>Состояние очереди заданий</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <defaultRecordForm>InformationRegister.СостояниеОчередиЗаданий.Form.ФормаЗаписи</defaultRecordForm>
+  <defaultListForm>InformationRegister.СостояниеОчередиЗаданий.Form.ФормаСписка</defaultListForm>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="7283affc-fa04-462d-852c-d245d865c144">
+    <name>СостояниеОчереди</name>
+    <synonym>
+      <key>ru</key>
+      <value>Состояние очереди</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>100</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+  </resources>
+  <attributes uuid="3d38d540-573c-4330-9c40-cd8f97a9f37f">
+    <name>СтатусОбновленияОчереди</name>
+    <synonym>
+      <key>ru</key>
+      <value>Статус обновления очереди</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>1</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <dimensions uuid="64d2d7e0-fb75-4f34-8b35-6996362b64bb">
+    <name>ОперацияСклада</name>
+    <synonym>
+      <key>ru</key>
+      <value>Операция склада</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ОперацииСклада</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <indexing>Index</indexing>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="3ad60f99-8a1f-45a8-a246-f22aac853d52">
+    <name>Пользователь</name>
+    <synonym>
+      <key>ru</key>
+      <value>Пользователь</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Пользователи</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <indexing>Index</indexing>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <forms uuid="98f17ac6-cd24-4ce5-9cfa-e5cdd59970ba">
+    <name>ФормаЗаписи</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма записи</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="2b28e686-7de8-4bd6-b1b5-c87ca564b9c8">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:InformationRegister>

@@ -1,0 +1,315 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="0d28c780-2dab-4797-b926-979066423258">
+  <producedTypes>
+    <refType typeId="ba155805-10a5-4fd1-ab9f-cbd4bed7bf85" valueTypeId="eb83204a-069d-4afc-b204-4a44a19cdf3d"/>
+    <listType typeId="011d272c-5b4d-4646-a0bf-43cc8e784012" valueTypeId="ab3ee9aa-1d18-45bf-bc4b-61b5b7d02a99"/>
+    <managerType typeId="5426f974-c226-4e27-8e86-961fbc88863d" valueTypeId="ce5d65e9-12f1-4d89-9e09-c2ebcb7bc1e4"/>
+  </producedTypes>
+  <name>ВидРаботыМобСУТЗ</name>
+  <synonym>
+    <key>ru</key>
+    <value>Вид работы моб СУТЗ</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="173bce3a-420c-4601-950c-0254bbf4bb87">
+    <name>Возврат</name>
+    <synonym>
+      <key>ru</key>
+      <value>Возврат</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="3b6fa5eb-652f-4223-859c-8d14f26725c0">
+    <name>ДопУслугаОХ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Доп услуга ОХ</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="d9f53751-398b-4106-a18c-9fc7612e9560">
+    <name>ИнвентаризацияПоЗаданию</name>
+    <synonym>
+      <key>ru</key>
+      <value>Инвентаризация по заданию</value>
+    </synonym>
+    <comment>Инвентаризация</comment>
+  </enumValues>
+  <enumValues uuid="149740ca-a69b-4971-829d-e0b9b80b5240">
+    <name>ИнвентаризацияПоФакту</name>
+    <synonym>
+      <key>ru</key>
+      <value>Инвентаризация по факту</value>
+    </synonym>
+    <comment>Инвентаризация</comment>
+  </enumValues>
+  <enumValues uuid="42459bde-6310-4bd4-bb3d-efb0189a9a31">
+    <name>ИнвентаризацияПоСписку</name>
+    <synonym>
+      <key>ru</key>
+      <value>Инвентаризация по списку</value>
+    </synonym>
+    <comment>Инвентаризация по списку ячеек</comment>
+  </enumValues>
+  <enumValues uuid="02fa803c-2783-4bd9-aa84-5a0a5d1d7df3">
+    <name>КомплексноеПеремещение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Комплексное перемещение</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="775bc031-5425-4a1e-ba43-7f1951b8e421">
+    <name>КомплексныйОтбор</name>
+    <synonym>
+      <key>ru</key>
+      <value>Комплексный отбор</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="9137cfaf-90c9-4fec-bc96-64f17df8d06f">
+    <name>МаркировкаПриПриеме</name>
+    <synonym>
+      <key>ru</key>
+      <value>Маркировка при приеме</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="f2df2c9d-6461-47e2-b4d7-9b89ebd9676b">
+    <name>МаркировкаИРазмещениеПриПриеме</name>
+    <synonym>
+      <key>ru</key>
+      <value>Маркировка и размещение при приеме</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="b4f8dc10-db69-4015-92cf-8d1cdf93b63f">
+    <name>Оптимизация</name>
+    <synonym>
+      <key>ru</key>
+      <value>Оптимизация</value>
+    </synonym>
+    <comment>Оптимизация</comment>
+  </enumValues>
+  <enumValues uuid="7314373a-eecb-4f37-b159-3435ec55c116">
+    <name>ОтборИзТочкиПередачи</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отбор из точки передачи</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="9b77603b-7ddb-4d52-82be-12ad1f83dfed">
+    <name>ОтборКоробочный</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отбор паллетный</value>
+    </synonym>
+    <comment>Отбор товара паллетами</comment>
+  </enumValues>
+  <enumValues uuid="be1d22f4-fdb7-47a9-9ee9-d5448bfb53bc">
+    <name>ОтборСборки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отбор сборки</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="b5c6de90-2d7c-4955-ad9c-467dff09c52e">
+    <name>Отгрузка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отгрузка</value>
+    </synonym>
+    <comment>Отгрузка товара</comment>
+  </enumValues>
+  <enumValues uuid="3691f959-f429-4c42-9aaa-9aa4bc447c85">
+    <name>ОтгрузкаПриОтборе</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отгрузка при отборе</value>
+    </synonym>
+    <comment>Отгрузка при отборе товара</comment>
+  </enumValues>
+  <enumValues uuid="8bbdc5ce-4004-4149-b648-e8858f11f4a7">
+    <name>ОтгрузкаСТочкиПередачи</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отгрузка с точки передачи</value>
+    </synonym>
+    <comment>Отгрузка с точки передачи</comment>
+  </enumValues>
+  <enumValues uuid="7019e4e1-668d-4c06-9de7-a1b6d51a65e3">
+    <name>Перерыв</name>
+    <synonym>
+      <key>ru</key>
+      <value>Перерыв</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="79539c46-6b05-4722-9905-0fbde02bff90">
+    <name>ПоискПаллета</name>
+    <synonym>
+      <key>ru</key>
+      <value>Поиск паллета</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="08254538-747e-4c6d-8c10-0841e3a762d6">
+    <name>Пополнение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Пополнение</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="cbcfb074-21ad-45c6-9785-3613be55a293">
+    <name>Прием</name>
+    <synonym>
+      <key>ru</key>
+      <value>Прием</value>
+    </synonym>
+    <comment>Прием товара</comment>
+  </enumValues>
+  <enumValues uuid="4a051846-48d4-4419-9c4e-1e4924af194b">
+    <name>ПриходИзЗПР</name>
+    <synonym>
+      <key>ru</key>
+      <value>Приход из ЗПР</value>
+    </synonym>
+    <comment>Приход из зоны принятия решений</comment>
+  </enumValues>
+  <enumValues uuid="1f592cf5-39e7-459c-8242-fec5cdb035ac">
+    <name>ПриходСМашины</name>
+    <synonym>
+      <key>ru</key>
+      <value>Приход с машины</value>
+    </synonym>
+    <comment>Приход из машины</comment>
+  </enumValues>
+  <enumValues uuid="64f653ab-cdb9-42a7-b809-280747fd3a6c">
+    <name>ПриходСПроизводства</name>
+    <synonym>
+      <key>ru</key>
+      <value>Приход с производства</value>
+    </synonym>
+    <comment>Приход из производства</comment>
+  </enumValues>
+  <enumValues uuid="acd124c3-37f9-40ee-a756-4f35b068a279">
+    <name>ПриходСПроизводстваПоЗаданию</name>
+    <synonym>
+      <key>ru</key>
+      <value>Приход с производства по заданию</value>
+    </synonym>
+    <comment>Приход из производства по зараннее созданному заданию</comment>
+  </enumValues>
+  <enumValues uuid="207f90bc-eada-4906-b754-5d0ece8cfa87">
+    <name>ПроверкаЗаказаEAN</name>
+    <synonym>
+      <key>ru</key>
+      <value>Проверка заказа EAN</value>
+    </synonym>
+    <comment>Проверка заказа по ШК EAN</comment>
+  </enumValues>
+  <enumValues uuid="b649838c-bf72-456a-9c63-526642b7cf13">
+    <name>ПроверкаЗаказаSSCC</name>
+    <synonym>
+      <key>ru</key>
+      <value>Проверка заказа SSCC</value>
+    </synonym>
+    <comment>Проверка заказа по кодам маркировки</comment>
+  </enumValues>
+  <enumValues uuid="42ae974b-46f1-483e-8d17-7c96ddbacd65">
+    <name>ПроверкаЦелыхПаллет</name>
+    <synonym>
+      <key>ru</key>
+      <value>Проверка целых паллет</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="de13aff9-e79d-49d7-b907-8dba8f382ce4">
+    <name>ПТВ</name>
+    <synonym>
+      <key>ru</key>
+      <value>ПТВ</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="d9d127a5-4831-4ccc-9f30-b335f755c525">
+    <name>РазмещениеВОтгрузку</name>
+    <synonym>
+      <key>ru</key>
+      <value>Размещение в отгрузку</value>
+    </synonym>
+    <comment>Размещение в отгрузочную зону</comment>
+  </enumValues>
+  <enumValues uuid="c3078ea1-fe8b-4ece-9486-f18850b719ec">
+    <name>РазмещениеВТочкуПередачи</name>
+    <synonym>
+      <key>ru</key>
+      <value>Размещение в точку передачи</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="0480d506-c73a-4a71-99c3-4d3f98a2a080">
+    <name>РазмещениеИзТочкиПередачи</name>
+    <synonym>
+      <key>ru</key>
+      <value>Размещение из точки передачи</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="47929390-d222-430e-bc18-488c10fe1891">
+    <name>РазмещениеИПеремаркировкаПаллета</name>
+    <synonym>
+      <key>ru</key>
+      <value>Размещение и перемаркировка паллета</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="b14dd58a-54af-44be-b0ff-bbaece67c8b0">
+    <name>СканированиеДокументов</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сканирование документов</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="08327301-c116-4c60-bd42-23ac78c4140d">
+    <name>Упаковка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Упаковка</value>
+    </synonym>
+    <comment>Упаковка товара</comment>
+  </enumValues>
+  <enumValues uuid="604e188e-4b91-456a-90e1-bee8461667e5">
+    <name>УправлениеВременемМашин</name>
+    <synonym>
+      <key>ru</key>
+      <value>Управление временем машин</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="df475c6d-8fda-472b-b12a-668d38547026">
+    <name>ПриходСМашиныПоЗаданию</name>
+    <synonym>
+      <key>ru</key>
+      <value>Приход с машины по заданию</value>
+    </synonym>
+    <comment>Приход из машины</comment>
+  </enumValues>
+  <enumValues uuid="15861296-f6c9-4c57-98ab-9f228ebb621a">
+    <name>ПолучениеСтатусаКМ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Получение статуса кода маркировки</value>
+    </synonym>
+    <comment>Получение статуса кода маркировки по данным БД</comment>
+  </enumValues>
+  <enumValues uuid="dfe2671d-7b3f-41db-ae77-631b8f5d3bc3">
+    <name>ПолучениеСтатусаSSCC</name>
+    <synonym>
+      <key>ru</key>
+      <value>Получение статуса SSCC </value>
+    </synonym>
+    <comment>Получение статуса SSCC </comment>
+  </enumValues>
+  <enumValues uuid="5c155b18-fdc1-48f7-9866-1a37c2a996bf">
+    <name>КомплектацияУпаковкиКМ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Комплектация упаковки КМ</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="5f392799-b0c9-4cca-80e7-360400adf6fd">
+    <name>КомплектацияПаллетаКМ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Комплектация паллета КМ</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

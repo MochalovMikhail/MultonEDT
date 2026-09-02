@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="59a1852a-13bb-4e83-a38e-b69fea12b181">
+  <name>УчетСерийныхНомеров</name>
+  <synonym>
+    <key>ru</key>
+    <value>Учет серийных номеров</value>
+  </synonym>
+  <location>Constant.УчетСерийныхНомеров</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>Document.АктПриема.TabularSection.Товары.Attribute.СерийныйНомер</content>
+  <content>Catalog.СерииНоменклатуры</content>
+  <content>Catalog.Номенклатура.Attribute.ВыключитьУчетСерийныхНомеров</content>
+  <content>Catalog.Номенклатура.Attribute.СмешиватьСерийныеНомера</content>
+  <content>Document.ВнутреннийЗаказ.TabularSection.Товары.Attribute.СерийныйНомер</content>
+  <content>Document.ВозвратТоваровОтПокупателя.TabularSection.Товары.Attribute.СерийныйНомер</content>
+  <content>Document.ВозвратТоваровПоставщику.TabularSection.Товары.Attribute.СерийныйНомер</content>
+  <content>Document.ЗаказПоставщику.TabularSection.Товары.Attribute.СерийныйНомер</content>
+  <content>Document.ЗаявкаНаФасовку.TabularSection.Товары.Attribute.СерийныйНомер</content>
+  <content>Document.ЗаявкаПокупателя.TabularSection.Товары.Attribute.СерийныйНомер</content>
+  <content>Document.КомплектацияНоменклатуры.TabularSection.Товары.Attribute.СерийныйНомер</content>
+  <content>Document.КомплектацияНоменклатуры.Attribute.СерияНоменклатуры</content>
+  <content>Document.ПриходнаяНакладная.TabularSection.Товары.Attribute.СерийныйНомер</content>
+  <content>Document.ПересчетСклада.TabularSection.Товары.Attribute.СерийныйНомерПлан</content>
+  <content>Document.ПересчетСклада.TabularSection.Товары.Attribute.СерийныйНомерФакт</content>
+  <content>Document.ПроверкаЗаказа.TabularSection.Товары.Attribute.СерийныйНомер</content>
+  <content>Document.СозданиеКомплекта.TabularSection.Товары.Attribute.СерийныйНомер</content>
+  <content>Document.СпецификацияПрихода.TabularSection.Товары.Attribute.СерийныйНомер</content>
+  <content>Document.СпецификацияПеремещения.TabularSection.Товары.Attribute.СерийныйНомер</content>
+  <content>Document.СпецификацияРасхода.TabularSection.Товары.Attribute.СерийныйНомер</content>
+  <content>Document.ТребованиеНаРазгрузку.TabularSection.Товары.Attribute.СерийныйНомер</content>
+  <content>Document.УпаковкаЗаказа.TabularSection.Товары.Attribute.СерийныйНомер</content>
+  <content>AccumulationRegister.РазмещениеТовара.Dimension.СерийныйНомер</content>
+  <content>AccumulationRegister.РезервРазмещения.Dimension.СерийныйНомер</content>
+  <content>AccumulationRegister.ОжидаемыйПриход.Dimension.СерийныйНомер</content>
+  <content>DataProcessor.АРМ_ПроверкаЗаказов</content>
+  <content>Subsystem.АРМЫ.Subsystem.АРМ_Проверка</content>
+  <content>DataProcessor.АРМ_УпаковкаЗаказа</content>
+  <content>Document.АктНесоответствия.TabularSection.Товары.Attribute.СерийныйНомер</content>
+  <content>Document.БуферИзменений.TabularSection.Товары.Attribute.СерийныйНомер</content>
+  <content>Document.ВозвратПересортицы.TabularSection.Товары.Attribute.СерийныйНомер</content>
+  <content>Document.ЗаказПоставщику.TabularSection.МДЛППлан.Attribute.Серия</content>
+  <content>Document.СписаниеТМЦ.TabularSection.Товары.Attribute.СерийныйНомер</content>
+  <content>Document.ПереводВКарантин.TabularSection.Товары.Attribute.СерийныйНомер</content>
+  <content>Document.ПереводВБрак.TabularSection.Товары.Attribute.СерийныйНомер</content>
+  <content>Document.ВыводИзКарантина.TabularSection.Товары.Attribute.СерийныйНомер</content>
+  <content>Catalog.ПаллетныеЭтикетки.Attribute.СерияНоменклатуры</content>
+</mdclass:FunctionalOption>

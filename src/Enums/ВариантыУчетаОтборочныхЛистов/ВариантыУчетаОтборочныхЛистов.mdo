@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="927922e9-f913-4435-bec1-3ff842a49411">
+  <producedTypes>
+    <refType typeId="04d1f37a-3bb3-4fcf-a857-4fcfe7526c54" valueTypeId="0a324bd7-a7f8-4581-990a-01dd2cc30ec4"/>
+    <listType typeId="7a8bbb3a-5b1a-4f24-bbf8-908a8deafece" valueTypeId="ec5843e0-a349-4825-8c9b-751d0ca39fe4"/>
+    <managerType typeId="c4deec05-bd43-4208-b533-e28b3de17e1a" valueTypeId="7c7541e6-fe31-4e37-987c-3116ec359cdf"/>
+  </producedTypes>
+  <name>ВариантыУчетаОтборочныхЛистов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Варианты учета отборочных листов</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="2ad1e00e-3ba4-45ad-adc2-07f5500d2f2b">
+    <name>СтандартныйОтбор</name>
+    <synonym>
+      <key>ru</key>
+      <value>Стандартный отбор</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="0fd9e908-7d46-4db6-9e5b-5a8dab6a81d8">
+    <name>ДоборПоПроверке</name>
+    <synonym>
+      <key>ru</key>
+      <value>Добор по проверке</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

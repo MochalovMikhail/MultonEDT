@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4795e21b-3ce1-456b-8568-2b97ac39e38c">
+  <name>Обработки</name>
+  <synonym>
+    <key>ru</key>
+    <value>Обработки</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>DataProcessor.ГрупповоеИзменениеРеквизитов</content>
+  <content>DataProcessor.УдалениеНеиспользуемыхЭлементовСправочников</content>
+  <content>DataProcessor.ИнструментыРазработчикаКонсольЗапросов</content>
+  <content>DataProcessor.ТестированиеДинамики</content>
+  <content>DataProcessor.РегламентныеИФоновыеЗадания</content>
+  <content>DataProcessor.ТестированиеВК</content>
+  <content>DataProcessor.АРМ_ОбщиеФормы</content>
+  <content>Report.ОстаткиТовараНаСкладе</content>
+  <content>DataProcessor.ПечатьСкладскихЭтикеток</content>
+  <content>DataProcessor.ОбновлениеВспомогательныхДанных</content>
+  <content>DataProcessor.ФайловыйОбменXML</content>
+  <content>DataProcessor.АнализОтборочнойЗоны</content>
+  <content>DataProcessor.ТранспортСообщенийОбменаFTP</content>
+  <parentSubsystem>Subsystem.Администрирование</parentSubsystem>
+</mdclass:Subsystem>

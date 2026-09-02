@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="8d341f03-352d-4b7f-8d08-9214494eae50">
+  <producedTypes>
+    <selectionType typeId="f4953d40-9e26-43bf-b9e8-afe0b9afda15" valueTypeId="689c24c8-7699-4743-b8bd-864c3f8a02ce"/>
+    <listType typeId="9b11f94e-e0a3-4d9e-8946-8cc80cef8b84" valueTypeId="dc39b44a-b33d-4826-a687-c9803d868559"/>
+    <managerType typeId="bf546b76-228e-4fb1-bbfb-c789505157e0" valueTypeId="767f3bd6-4022-4bdf-8f47-c0ad92c91023"/>
+    <recordSetType typeId="c6eec5fc-cc44-4562-a159-8a5175db3218" valueTypeId="9718c8ac-1672-4b25-a3e8-2763d1a47d69"/>
+    <recordKeyType typeId="62e7f128-b592-4417-8c91-a6d85847c00e" valueTypeId="4d98b976-c1ca-4d22-88f7-8852988f54f2"/>
+    <recordType typeId="e8a0ddeb-3092-4874-b350-ee4af098f438" valueTypeId="ffec23bd-6983-4bc0-a3f0-497d87030a07"/>
+    <recordManagerType typeId="9897ce73-501b-4562-afff-07a671a83ce0" valueTypeId="ab8115d6-44fc-4dea-8db4-4fba1f56a689"/>
+  </producedTypes>
+  <name>ПравилаРасчетаУслугОХ</name>
+  <synonym>
+    <key>ru</key>
+    <value>Правила расчета услуг ОХ</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="ec5956e4-3c95-44c9-8c68-6a92d36299c8">
+    <name>НоменклатураУслуга</name>
+    <synonym>
+      <key>ru</key>
+      <value>Номенклатура услуга</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Номенклатура</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="f61886f9-cd92-4788-9a00-f793a390b3e6">
+    <name>ВидНоменклатуры</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вид номенклатуры</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ВидыНоменклатуры</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <denyIncompleteValues>true</denyIncompleteValues>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="88aaf2dc-8582-473a-b2bb-1048c335c929">
+    <name>ТипКонтейнера</name>
+    <synonym>
+      <key>ru</key>
+      <value>Тип контейнера</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ТипыКонтейнеров</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <denyIncompleteValues>true</denyIncompleteValues>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonCommand xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d9b13ca3-50bc-4f19-b5df-60c4347f27e5">
+  <name>СкладскиеСпецификации</name>
+  <synonym>
+    <key>ru</key>
+    <value>Складские спецификации</value>
+  </synonym>
+  <group>FormNavigationPanelGoTo</group>
+  <commandParameterType>
+    <types>DocumentRef.ЗаказПоставщику</types>
+    <types>DocumentRef.ВозвратТоваровОтПокупателя</types>
+    <types>DocumentRef.УпаковкаМастерКороба</types>
+    <types>DocumentRef.ТребованиеНаРазгрузку</types>
+    <types>DocumentRef.ПересчетСклада</types>
+    <types>DocumentRef.СозданиеКомплекта</types>
+    <types>DocumentRef.ТранспортныйЛист</types>
+    <types>DocumentRef.ЗаявкаПокупателя</types>
+    <types>DocumentRef.СпецификацияПрихода</types>
+    <types>DocumentRef.ВнутреннийЗаказ</types>
+    <types>DocumentRef.ЗаявкаНаФасовку</types>
+    <types>DocumentRef.ОтгрузочныйЛистПоТоварам</types>
+    <types>DocumentRef.СпецификацияПеремещения</types>
+    <types>DocumentRef.УпаковкаЗаказа</types>
+    <types>DocumentRef.БуферИзменений</types>
+    <types>DocumentRef.ДвижениеПоСкладу</types>
+    <types>DocumentRef.АктПриема</types>
+    <types>DocumentRef.ПроверкаЗаказа</types>
+    <types>DocumentRef.КомплектацияНоменклатуры</types>
+    <types>DocumentRef.ПриходнаяНакладная</types>
+    <types>DocumentRef.ОтгрузочныйЛист</types>
+    <types>DocumentRef.ВозвратТоваровПоставщику</types>
+    <types>DocumentRef.СпецификацияРасхода</types>
+  </commandParameterType>
+  <representation>Auto</representation>
+</mdclass:CommonCommand>

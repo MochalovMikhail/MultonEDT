@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d541cf69-b9e5-486e-89cf-24cc94cb1c5d">
+  <producedTypes>
+    <refType typeId="2ab5b283-4a07-4baa-bc01-5dfbde204d5b" valueTypeId="edc53bfe-b614-4da0-b688-972aabdc4f1f"/>
+    <listType typeId="a0d22f6b-c82a-45d5-a51b-02050dbcdc8e" valueTypeId="87a1a3bd-3274-4d03-8c33-9778b0482405"/>
+    <managerType typeId="88577f93-ada2-45ed-9660-3760c5e81b09" valueTypeId="eccc121d-2161-42d9-90b3-3d106775fd15"/>
+  </producedTypes>
+  <name>АлгоритмыОтбора</name>
+  <synonym>
+    <key>ru</key>
+    <value>Алгоритмы отбора товара</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="6b29a387-7b2f-4d91-9836-4301f9caa5d8">
+    <name>ИспользоватьЖелаемый</name>
+    <synonym>
+      <key>ru</key>
+      <value>Желаемый срок годности (стандарт)</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="bc7fad07-11b5-4477-8ba3-23d98093d16d">
+    <name>ИгнорироватьСроки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Игнорировать сроки годности</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="104375f6-bf14-4a74-b986-6a8bf645a80e">
+    <name>МаксимальныйСрок</name>
+    <synonym>
+      <key>ru</key>
+      <value>Максимальный срок годности</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

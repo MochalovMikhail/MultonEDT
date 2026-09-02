@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="6f879080-9f24-49d4-aef7-ceec320bb369">
+  <producedTypes>
+    <refType typeId="d0e76593-538a-4493-a9a7-a9cb5f730e81" valueTypeId="df5380c0-9bfd-449d-80af-a54710f60736"/>
+    <listType typeId="77fd9b50-ae24-42ed-967d-9a8a78529141" valueTypeId="ab0afa00-9515-4dbd-a8ce-8cf4fdcc54a9"/>
+    <managerType typeId="d7d06244-9767-4f85-a9ca-bcec5ab7a87a" valueTypeId="bf3044f4-84ab-41a7-a0a8-9e93e7fd6fc5"/>
+  </producedTypes>
+  <name>ТипыНоменклатуры</name>
+  <synonym>
+    <key>ru</key>
+    <value>Типы номенклатуры</value>
+  </synonym>
+  <comment>(Упр)</comment>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="a696d637-a39f-4828-8aac-8da59d4605f0">
+    <name>Товар</name>
+    <synonym>
+      <key>ru</key>
+      <value>Товар</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="cec2d0ee-13d7-48c6-b691-5e243dab3ad2">
+    <name>Услуга</name>
+    <synonym>
+      <key>ru</key>
+      <value>Услуга</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="4b916fe8-45d0-41db-8085-6a996099d3f4">
+    <name>Набор</name>
+    <synonym>
+      <key>ru</key>
+      <value>Набор-пакет</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="1b5c7aa4-70e6-4d1d-9c25-5810fb79e89a">
+    <name>Комплект</name>
+    <synonym>
+      <key>ru</key>
+      <value>Набор-комплект</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

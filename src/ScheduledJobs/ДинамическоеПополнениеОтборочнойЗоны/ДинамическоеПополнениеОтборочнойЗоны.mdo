@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:ScheduledJob xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a50d540b-6202-4fe7-8f95-552c10bc8c94">
+  <name>ДинамическоеПополнениеОтборочнойЗоны</name>
+  <synonym>
+    <key>ru</key>
+    <value>Динамика: пополнение отборочной зоны</value>
+  </synonym>
+  <methodName>CommonModule.омДинамическоеПополнениеОтборочнойЗоны.ВыполнитьВсеАвтоматом_РЗ</methodName>
+  <description>Динамика: пополнение отборочной зоны</description>
+  <use>true</use>
+  <restartCountOnFailure>99</restartCountOnFailure>
+  <restartIntervalOnFailure>60</restartIntervalOnFailure>
+</mdclass:ScheduledJob>

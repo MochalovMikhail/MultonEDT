@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="82609e5d-b077-44cb-95f6-e5d0701a540c">
+  <producedTypes>
+    <refType typeId="c1ad5e9e-f4f8-4484-8a9a-902de8f36cd2" valueTypeId="3845fd73-3438-4ce4-8c15-6c9d6fe76ef6"/>
+    <listType typeId="6049044a-bc30-4b74-a11c-00b9060248fa" valueTypeId="9637fdc1-5c3d-42c3-b3bb-022e41c9895b"/>
+    <managerType typeId="43e28a63-c54a-4c7e-95e5-b1c415754755" valueTypeId="cac9b069-be3a-46ba-8fc4-d0869d0d543d"/>
+  </producedTypes>
+  <name>НаправлениеБлокировкиСУТЗ</name>
+  <synonym>
+    <key>ru</key>
+    <value>Юр. / физ. лицо</value>
+  </synonym>
+  <comment>(Общ)</comment>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="4c2dd33a-4437-4e8d-9a67-2935b66d9baf">
+    <name>УстановкаБлокировки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Установка блокировки</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="18629dcf-fdee-4094-97a2-b811e3f0bcf5">
+    <name>СнятиеБлокировки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Снятие блокировки</value>
+    </synonym>
+    <comment>(Общ)</comment>
+  </enumValues>
+</mdclass:Enum>

@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DocumentJournal xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="6fbe73ed-31f9-45d2-a9f8-f6c0acca1fb6">
+  <producedTypes>
+    <selectionType typeId="6cd64c52-a30f-4613-a4d8-72548fde127f" valueTypeId="3b8b9f7d-32ca-4b7e-8a97-10f910e6dec4"/>
+    <listType typeId="8f7acdf5-fd60-4cf5-9869-0cef2ad71334" valueTypeId="f10470d9-8891-4e8b-a268-615541ef5ca1"/>
+    <managerType typeId="7277f86a-1b95-4482-adc9-37155ece7eb5" valueTypeId="dd23d8bf-2e5b-41b5-939b-77ad797348a3"/>
+  </producedTypes>
+  <name>СпецификацииКомплектация</name>
+  <synonym>
+    <key>ru</key>
+    <value>Спецификации комплектация</value>
+  </synonym>
+  <defaultForm>DocumentJournal.СпецификацииКомплектация.Form.ФормаСписка</defaultForm>
+  <useStandardCommands>true</useStandardCommands>
+  <registeredDocuments>Document.СозданиеКомплекта</registeredDocuments>
+  <registeredDocuments>Document.УпаковкаМастерКороба</registeredDocuments>
+  <registeredDocuments>Document.УпаковкаЗаказа</registeredDocuments>
+  <registeredDocuments>Document.ЗаявкаНаФасовку</registeredDocuments>
+  <registeredDocuments>Document.КомплектацияНоменклатуры</registeredDocuments>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Type</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Date</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Posted</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>DeletionMark</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Number</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <listPresentation>
+    <key>ru</key>
+    <value>Комплектация/фасовка</value>
+  </listPresentation>
+  <extendedListPresentation>
+    <key>ru</key>
+    <value>Комплектация/фасовка</value>
+  </extendedListPresentation>
+  <columns uuid="8ca277bf-0d8a-4160-855d-200c34faae11">
+    <name>Отправитель</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отправитель</value>
+    </synonym>
+    <references>Document.КомплектацияНоменклатуры.Attribute.Склад</references>
+  </columns>
+  <columns uuid="57903987-e79e-435c-a12a-bda0654cd4b3">
+    <name>Количество</name>
+    <synonym>
+      <key>ru</key>
+      <value>Количество</value>
+    </synonym>
+    <references>Document.УпаковкаЗаказа.Attribute.ИтогоКоличество</references>
+    <references>Document.УпаковкаМастерКороба.Attribute.ИтогоКоличество</references>
+    <references>Document.ЗаявкаНаФасовку.Attribute.ИтогоКоличество</references>
+    <references>Document.КомплектацияНоменклатуры.Attribute.Количество</references>
+    <references>Document.СозданиеКомплекта.Attribute.КоличествоФакт</references>
+  </columns>
+  <columns uuid="b3a893f4-397e-4dcf-92f4-f6d7d88481d9">
+    <name>ДокументОснование</name>
+    <synonym>
+      <key>ru</key>
+      <value>Документ основание</value>
+    </synonym>
+    <references>Document.СозданиеКомплекта.Attribute.ДокументОснование</references>
+    <references>Document.УпаковкаЗаказа.Attribute.ДокументОснование</references>
+    <references>Document.УпаковкаМастерКороба.Attribute.ДокументОснование</references>
+    <references>Document.ЗаявкаНаФасовку.Attribute.ДокументОснование</references>
+    <references>Document.КомплектацияНоменклатуры.Attribute.ДокументОснование</references>
+  </columns>
+  <columns uuid="147e10c5-d12a-4ae3-ac07-63a37d30c6e0">
+    <name>Комментарий</name>
+    <synonym>
+      <key>ru</key>
+      <value>Комментарий</value>
+    </synonym>
+    <references>Document.ЗаявкаНаФасовку.Attribute.Комментарий</references>
+    <references>Document.КомплектацияНоменклатуры.Attribute.Комментарий</references>
+    <references>Document.СозданиеКомплекта.Attribute.Комментарий</references>
+    <references>Document.УпаковкаЗаказа.Attribute.Комментарий</references>
+    <references>Document.УпаковкаМастерКороба.Attribute.Комментарий</references>
+  </columns>
+  <columns uuid="a78d10e7-9782-4c66-ad99-63baf6b2b4ea">
+    <name>Организация</name>
+    <synonym>
+      <key>ru</key>
+      <value>Организация</value>
+    </synonym>
+    <references>Document.ЗаявкаНаФасовку.Attribute.Организация</references>
+    <references>Document.КомплектацияНоменклатуры.Attribute.Организация</references>
+    <references>Document.СозданиеКомплекта.Attribute.Организация</references>
+    <references>Document.УпаковкаЗаказа.Attribute.Организация</references>
+    <references>Document.УпаковкаМастерКороба.Attribute.Организация</references>
+  </columns>
+  <forms uuid="b3d2721a-f566-4e74-80be-46f3db4c731b">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:DocumentJournal>

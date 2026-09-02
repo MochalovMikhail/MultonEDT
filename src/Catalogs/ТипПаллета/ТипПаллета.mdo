@@ -1,0 +1,237 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="149cd6de-d601-42f5-bb6c-0be4addc077e">
+  <producedTypes>
+    <objectType typeId="62d0bfb9-6baf-4248-8351-a0bb8b1cb327" valueTypeId="81964bc6-a01d-4248-b7f2-18a452e579db"/>
+    <refType typeId="4b5136e5-f548-46ca-b28a-a631ca5f72f0" valueTypeId="c4c107f4-7221-475a-ae27-5129d204ae9f"/>
+    <selectionType typeId="14a6410c-4df1-4df8-be2a-511f0b409804" valueTypeId="9b7cab37-df8a-4faf-840f-83e9e8781325"/>
+    <listType typeId="453b8de2-34ca-49b9-bb51-62951eddc7d1" valueTypeId="9985beed-73bb-46fe-9dc9-b545aa3244c0"/>
+    <managerType typeId="110aaeab-7a45-4091-b739-54929e0dd59a" valueTypeId="dcb55967-0705-45d4-80ed-bbd035a70e06"/>
+  </producedTypes>
+  <name>ТипПаллета</name>
+  <synonym>
+    <key>ru</key>
+    <value>Тип паллета</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.ТипПаллета.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>PredefinedDataName</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Predefined</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>DeletionMark</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>IsFolder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Owner</name>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Parent</name>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Description</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Code</name>
+    <synonym>
+      <key>ru</key>
+      <value>Код паллета</value>
+    </synonym>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>2</codeLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <predefined>
+    <items id="33139533-96b1-4166-b4eb-1a1c011310f9">
+      <name>Тип_C</name>
+      <code xsi:type="core:StringValue">
+        <value>C</value>
+      </code>
+    </items>
+    <items id="ac0fe71a-04af-48b9-b540-b6ba2c5e26f8">
+      <name>Тип_D</name>
+      <code xsi:type="core:StringValue">
+        <value>D</value>
+      </code>
+    </items>
+    <items id="ddb5eca5-a69a-450f-9f4f-56bbf9e400bf">
+      <name>Тип_F</name>
+      <code xsi:type="core:StringValue">
+        <value>F</value>
+      </code>
+    </items>
+    <items id="df0eed41-9875-4dbc-a636-efd87e9fa040">
+      <name>Тип_G</name>
+      <code xsi:type="core:StringValue">
+        <value>G</value>
+      </code>
+    </items>
+    <items id="71a55f6a-31dd-4428-89ec-b07f8f5d23ca">
+      <name>Тип_L</name>
+      <code xsi:type="core:StringValue">
+        <value>L</value>
+      </code>
+    </items>
+    <items id="bd7a68d7-359e-49cb-a052-8878596eded4">
+      <name>Тип_M</name>
+      <code xsi:type="core:StringValue">
+        <value>M</value>
+      </code>
+    </items>
+    <items id="349ef696-e89a-41a6-8371-b60eab4ca82b">
+      <name>Тип_R</name>
+      <code xsi:type="core:StringValue">
+        <value>R</value>
+      </code>
+    </items>
+    <items id="6611a646-d345-4abf-99b1-6f5a1d0207ba">
+      <name>Тип_S</name>
+      <code xsi:type="core:StringValue">
+        <value>S</value>
+      </code>
+    </items>
+  </predefined>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <defaultObjectForm>Catalog.ТипПаллета.Form.ФормаЭлемента</defaultObjectForm>
+  <defaultListForm>Catalog.ТипПаллета.Form.ФормаСписка</defaultListForm>
+  <defaultChoiceForm>Catalog.ТипПаллета.Form.ФормаВыбора</defaultChoiceForm>
+  <attributes uuid="70df262c-758e-46ec-97fa-f664b504c1b2">
+    <name>ГенерироватьSSCC</name>
+    <synonym>
+      <key>ru</key>
+      <value>Генерировать SSCC</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="b1b12db2-5e44-44f2-8ec3-44d79e602313">
+    <name>ВыводитьАдресКлиента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Выводить адрес клиента</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="5121f538-38fc-4603-99f7-64a89f8fa008">
+    <name>ЭтоСборныйПаллет</name>
+    <synonym>
+      <key>ru</key>
+      <value>Это сборный паллет</value>
+    </synonym>
+    <comment>Признак определяет палет как сборный для </comment>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <forms uuid="13c2fba2-618e-42f6-af12-bd7fd4369bc0">
+    <name>ФормаЭлемента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма элемента</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="c75e726e-c892-4826-835b-21bd1f706667">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="cb034ccf-347c-4ec2-b396-7b5c53fbbea9">
+    <name>ФормаВыбора</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма выбора</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:Catalog>

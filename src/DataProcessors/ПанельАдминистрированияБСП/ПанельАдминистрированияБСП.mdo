@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="01300691-59e4-4af2-9ba3-54f4ca00e4a6">
+  <producedTypes>
+    <objectType typeId="1c64a72d-4803-44ba-92c7-1cff8a0795a6" valueTypeId="fd41ac5e-26f1-4607-af81-c773f4ee22b2"/>
+    <managerType typeId="5cd52b2c-4e79-4e60-bb7d-44a2426b9085" valueTypeId="6ce01b91-f774-491c-a738-3b7d748855bd"/>
+  </producedTypes>
+  <name>ПанельАдминистрированияБСП</name>
+  <synonym>
+    <key>ru</key>
+    <value>Панель администрирования БСП</value>
+  </synonym>
+  <defaultForm>DataProcessor.ПанельАдминистрированияБСП.Form.Форма</defaultForm>
+  <includeHelpInContents>true</includeHelpInContents>
+  <help>
+    <pages>
+      <lang>ru</lang>
+    </pages>
+  </help>
+  <forms uuid="aa6444a8-6c17-4207-a623-9b734e08e30e">
+    <name>ИнтернетПоддержкаИСервисы</name>
+    <synonym>
+      <key>ru</key>
+      <value>Интернет-поддержка и сервисы</value>
+    </synonym>
+    <help>
+      <pages>
+        <lang>ru</lang>
+      </pages>
+    </help>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="9166288a-24e7-4480-b1fd-e02bf31e70a9">
+    <name>НастройкиПользователейИПрав</name>
+    <synonym>
+      <key>ru</key>
+      <value>Настройки пользователей и прав</value>
+    </synonym>
+    <help>
+      <pages>
+        <lang>ru</lang>
+      </pages>
+    </help>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="cbaf4328-e347-45f3-8d95-7c48e0a9f09a">
+    <name>НастройкиРаботыСФайлами</name>
+    <synonym>
+      <key>ru</key>
+      <value>Настройки работы с файлами</value>
+    </synonym>
+    <help>
+      <pages>
+        <lang>ru</lang>
+      </pages>
+    </help>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="44a66d89-cd9f-4e4e-9e1b-0bf2200f6ca1">
+    <name>Обслуживание</name>
+    <synonym>
+      <key>ru</key>
+      <value>Обслуживание</value>
+    </synonym>
+    <help>
+      <pages>
+        <lang>ru</lang>
+      </pages>
+    </help>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="9f1ddd8a-ce9a-40fd-b945-194e182067f0">
+    <name>ОбщиеНастройки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Общие настройки</value>
+    </synonym>
+    <help>
+      <pages>
+        <lang>ru</lang>
+      </pages>
+    </help>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="b4e244d1-3173-4670-8559-8daecd706e75">
+    <name>Органайзер</name>
+    <synonym>
+      <key>ru</key>
+      <value>Органайзер</value>
+    </synonym>
+    <help>
+      <pages>
+        <lang>ru</lang>
+      </pages>
+    </help>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="09addf94-d0af-44ed-ac58-d34a59204060">
+    <name>ПечатныеФормыОтчетыИОбработки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Печатные формы, отчеты и обработки</value>
+    </synonym>
+    <help>
+      <pages>
+        <lang>ru</lang>
+      </pages>
+    </help>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="ab0eba9f-0fe5-4368-a5cc-fa00c1e2b12e">
+    <name>СинхронизацияДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Синхронизация данных</value>
+    </synonym>
+    <help>
+      <pages>
+        <lang>ru</lang>
+      </pages>
+    </help>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="b33824d6-a9db-4434-9093-f5ecb62375f9">
+    <name>Форма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <commands uuid="328d627f-c92b-4986-8ea5-8db1f38f0300">
+    <name>Обслуживание</name>
+    <synonym>
+      <key>ru</key>
+      <value>Обслуживание</value>
+    </synonym>
+    <group>NavigationPanelImportant</group>
+    <representation>Auto</representation>
+    <toolTip>
+      <key>ru</key>
+      <value>Контроль за состоянием программы, резервное копирование и восстановление, оптимизация быстродействия.</value>
+    </toolTip>
+  </commands>
+  <commands uuid="8783aecd-04eb-4238-8da7-cf839d4aa0ce">
+    <name>ОбщиеНастройки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Общие настройки</value>
+    </synonym>
+    <group>NavigationPanelOrdinary</group>
+    <representation>Auto</representation>
+    <toolTip>
+      <key>ru</key>
+      <value>Изменение заголовка программы, настройка версионирования объектов, дополнительных реквизитов и других общих настроек.</value>
+    </toolTip>
+  </commands>
+  <commands uuid="1afbedc2-4d1f-42d5-9b9d-e37190ea6da8">
+    <name>НастройкиПользователейИПрав</name>
+    <synonym>
+      <key>ru</key>
+      <value>Настройки пользователей и прав</value>
+    </synonym>
+    <group>NavigationPanelOrdinary</group>
+    <representation>Auto</representation>
+    <toolTip>
+      <key>ru</key>
+      <value>Администрирование пользователей, настройка групп доступа, предоставление доступа для внешних пользователей, управление пользовательскими настройками.</value>
+    </toolTip>
+  </commands>
+  <commands uuid="5fecad91-c28d-47d9-ad52-58cb805d3a5f">
+    <name>Органайзер</name>
+    <synonym>
+      <key>ru</key>
+      <value>Органайзер</value>
+    </synonym>
+    <group>NavigationPanelOrdinary</group>
+    <representation>Auto</representation>
+    <toolTip>
+      <key>ru</key>
+      <value>Настройка электронной почты, заметок, напоминаний и бизнес-процессов.</value>
+    </toolTip>
+  </commands>
+  <commands uuid="7715a630-051b-4e98-b261-4510acb2799b">
+    <name>СинхронизацияДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Синхронизация данных</value>
+    </synonym>
+    <group>NavigationPanelOrdinary</group>
+    <representation>Auto</representation>
+    <toolTip>
+      <key>ru</key>
+      <value>Синхронизация данных с другими программами
+и организация совместной работы в распределенной информационной базе.</value>
+    </toolTip>
+  </commands>
+  <commands uuid="e9b1313c-4522-424f-86c1-a7dd5f986b84">
+    <name>НастройкиРаботыСФайлами</name>
+    <synonym>
+      <key>ru</key>
+      <value>Настройки работы с файлами</value>
+    </synonym>
+    <group>NavigationPanelOrdinary</group>
+    <representation>Auto</representation>
+    <toolTip>
+      <key>ru</key>
+      <value>Настройка параметров загрузки, хранения и обработки файлов.</value>
+    </toolTip>
+  </commands>
+  <commands uuid="f75c5330-8fc7-470b-bc28-b6e264bd1cb4">
+    <name>ПечатныеФормыОтчетыИОбработки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Печатные формы, отчеты и обработки</value>
+    </synonym>
+    <group>NavigationPanelOrdinary</group>
+    <representation>Auto</representation>
+    <toolTip>
+      <key>ru</key>
+      <value>Настройка печатных форм, вариантов отчетов, рассылок отчетов, дополнительных отчетов и обработок.</value>
+    </toolTip>
+  </commands>
+  <commands uuid="5838c89a-98c4-4c65-903e-5ab8f5da624b">
+    <name>ИнтернетПоддержкаИСервисы</name>
+    <synonym>
+      <key>ru</key>
+      <value>Интернет-поддержка и сервисы</value>
+    </synonym>
+    <group>NavigationPanelOrdinary</group>
+    <representation>Auto</representation>
+    <toolTip>
+      <key>ru</key>
+      <value>Интернет-сервисы и поддержка. Обновление версии программы. Загрузка классификаторов.</value>
+    </toolTip>
+  </commands>
+</mdclass:DataProcessor>

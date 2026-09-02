@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="15713dbc-de8a-4b6d-a169-b7c157670553">
+  <name>СправочникиSAP</name>
+  <synonym>
+    <key>ru</key>
+    <value>Справочники SAP</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>Catalog.ТипыРасходныхДокументов</content>
+  <content>Catalog.ПравилаОтбораСроковГодности</content>
+  <content>Catalog.ТипМатериала</content>
+  <content>Constant.SAPPlantNumber</content>
+  <content>Constant.SAPWarehouseNumber</content>
+  <content>Catalog.ВидыОтгрузки</content>
+  <content>Catalog.Вкус</content>
+  <content>Catalog.Изготовители</content>
+  <content>Catalog.НомераЛиний</content>
+  <content>Catalog.СтатусыКарантина</content>
+  <content>Catalog.СтепениЖесткости</content>
+  <content>Catalog.ТипПаллета</content>
+  <content>Catalog.ТорговыеМарки</content>
+  <content>Catalog.Смены</content>
+  <content>Catalog.СменыПоПериодам</content>
+  <content>Catalog.ВидыОтгрузокСАП</content>
+  <content>Catalog.МатрицаРасчетаСканированияДМ</content>
+  <parentSubsystem>Subsystem.СправочнаяИнформация</parentSubsystem>
+</mdclass:Subsystem>

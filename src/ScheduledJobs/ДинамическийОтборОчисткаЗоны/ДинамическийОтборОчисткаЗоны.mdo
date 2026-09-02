@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:ScheduledJob xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="cfef2619-ebfd-4abe-bdc6-353e71c7d8ce">
+  <name>ДинамическийОтборОчисткаЗоны</name>
+  <synonym>
+    <key>ru</key>
+    <value>Динамика: очистка динамической зоны</value>
+  </synonym>
+  <methodName>CommonModule.омАвтоматЗапускаОчисткиПоДинамике.АвтоматЗапускаОчисткиПоДинамике_РЗ</methodName>
+  <description>Динамика: очистка динамической зоны</description>
+  <use>true</use>
+  <restartCountOnFailure>10</restartCountOnFailure>
+  <restartIntervalOnFailure>600</restartIntervalOnFailure>
+</mdclass:ScheduledJob>

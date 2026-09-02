@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="00e7fd2f-8f32-4628-a398-e7ff7656ee12">
+  <producedTypes>
+    <objectType typeId="c20a3045-ca73-45ab-9113-b70a7510791f" valueTypeId="a14a3a06-e980-4fd9-8f57-8e307272e0fb"/>
+    <managerType typeId="1ee00af6-0988-46b7-93fb-c464d2d598dd" valueTypeId="5a2b9d6a-0b5e-4aaa-8ce9-db25c7988629"/>
+  </producedTypes>
+  <name>ПоискВхСообщенийЮтрэйс</name>
+  <synonym>
+    <key>ru</key>
+    <value>Поиск входящих сообщений ютрэйс</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>CommonForm.ФормаОтчета</defaultForm>
+  <mainDataCompositionSchema>Report.ПоискВхСообщенийЮтрэйс.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <defaultSettingsForm>CommonForm.ФормаНастроекОтчета</defaultSettingsForm>
+  <defaultVariantForm>CommonForm.ФормаВариантаОтчета</defaultVariantForm>
+  <variantsStorage>SettingsStorage.ХранилищеВариантовОтчетов</variantsStorage>
+  <settingsStorage>SettingsStorage.ХранилищеВариантовОтчетов</settingsStorage>
+  <forms uuid="d716ac46-715a-4557-8602-4b86008c5e14">
+    <name>ФормаОтчета</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <templates uuid="de55dde1-8278-4817-b5eb-4b53c73daeea">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+  <commands uuid="de70eeac-2c9f-4010-b873-fa1d20360c87">
+    <name>КомандаОткрытьОтчет</name>
+    <synonym>
+      <key>ru</key>
+      <value>Команда открыть отчет</value>
+    </synonym>
+    <group>ActionsPanelReports</group>
+    <representation>Auto</representation>
+  </commands>
+</mdclass:Report>

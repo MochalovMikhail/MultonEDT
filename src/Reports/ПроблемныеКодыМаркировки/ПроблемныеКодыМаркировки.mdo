@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="376bc5f3-7b7d-45e9-a141-fd810f1d3e9b">
+  <producedTypes>
+    <objectType typeId="ff42327f-99bb-4a6e-99af-e83d15ee45c0" valueTypeId="2038f9b0-d0d7-478f-8d70-c28e5038960f"/>
+    <managerType typeId="cddba82d-7292-4e65-bca5-25e73e045d25" valueTypeId="0832c5c6-5756-42fc-8c54-c359219b9afe"/>
+  </producedTypes>
+  <name>ПроблемныеКодыМаркировки</name>
+  <synonym>
+    <key>ru</key>
+    <value>Проблемные коды маркировки</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>Report.ПроблемныеКодыМаркировки.Form.ФормаОтчета</defaultForm>
+  <mainDataCompositionSchema>Report.ПроблемныеКодыМаркировки.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <forms uuid="c7d91877-1954-4fd2-8977-ee9accb9847f">
+    <name>ФормаОтчета</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <templates uuid="527a6588-9b05-4676-9773-1dbfb6a478dd">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

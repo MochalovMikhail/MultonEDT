@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="fc210360-fe76-4204-9d30-b0e012f57d09">
+  <producedTypes>
+    <refType typeId="691c4e05-5683-4335-886b-9ba7ed9d2d60" valueTypeId="f1bb39a6-da26-412f-8111-274313a83505"/>
+    <listType typeId="5a1474ee-62e7-46e3-9909-e2d19b14a507" valueTypeId="d1b5fa57-fc5e-4997-b208-481df7326cac"/>
+    <managerType typeId="c4ae0bbd-59df-4c86-99f2-51321a96cebf" valueTypeId="d461974d-a372-4c7f-9ff3-fbf30ab5207d"/>
+  </producedTypes>
+  <name>ВариантыГруппировкиЯчеекПаллетаДляПечФорм</name>
+  <synonym>
+    <key>ru</key>
+    <value>Варианты группировки ячеек паллета для печатных форм</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <defaultListForm>Enum.ВариантыГруппировкиЯчеекПаллетаДляПечФорм.Form.ФормаСписка</defaultListForm>
+  <defaultChoiceForm>Enum.ВариантыГруппировкиЯчеекПаллетаДляПечФорм.Form.ФормаВыбора</defaultChoiceForm>
+  <enumValues uuid="9678ad58-c7e7-4adb-9772-9899faa8049c">
+    <name>СвернутьДоПаллета</name>
+    <synonym>
+      <key>ru</key>
+      <value>Свернуть до паллета</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="8c51954c-8791-482f-b9d1-32c5454d8be7">
+    <name>СтандартнаяФорма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Стандартная форма</value>
+    </synonym>
+  </enumValues>
+  <forms uuid="29007025-5a06-4c81-9b8f-95c3456c2573">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="04962d24-5e55-4e2f-b8b6-436f1af40bf1">
+    <name>ФормаВыбора</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма выбора</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:Enum>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4a1311b0-b97f-4de6-ac93-1f447352fe96">
+  <producedTypes>
+    <managerType typeId="d4660548-246d-4882-97fe-b2042f53db53" valueTypeId="39f3786d-d3bd-4efa-97ed-743755dde059"/>
+    <valueManagerType typeId="38711250-2dbe-453a-9324-f92170c5543d" valueTypeId="8a6948be-928a-4ba8-81ec-5610e98b301d"/>
+    <valueKeyType typeId="96db864a-eb57-46b6-97f7-51af525f0179" valueTypeId="b086bec5-57f9-41ac-8157-06b4ccbf51ba"/>
+  </producedTypes>
+  <name>ПервоеОбновлениеДоступаЗавершилось</name>
+  <synonym>
+    <key>ru</key>
+    <value>Первое обновление доступа завершилось</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <toolTip>
+    <key>ru</key>
+    <value>Показывает, что было выполнено фактическое переключение механизма ограничения доступа на уровне записей из режима стандартного ограничения в режим универсального ограничения.</value>
+  </toolTip>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

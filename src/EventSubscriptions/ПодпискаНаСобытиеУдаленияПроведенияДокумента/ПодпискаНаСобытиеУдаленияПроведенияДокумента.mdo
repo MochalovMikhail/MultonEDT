@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:EventSubscription xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="2a023bb7-0c2c-40b5-ad5b-3889fef64af6">
+  <name>ПодпискаНаСобытиеУдаленияПроведенияДокумента</name>
+  <synonym>
+    <key>ru</key>
+    <value>Подписка на событие удаления проведения документа</value>
+  </synonym>
+  <source>
+    <types>DocumentObject.СпецификацияРасхода</types>
+    <types>DocumentObject.АктПриема</types>
+    <types>DocumentObject.УправленческийОстаток</types>
+    <types>DocumentObject.БлокировкаДвиженийСУТЗ</types>
+    <types>DocumentObject.СпецификацияПеремещения</types>
+    <types>DocumentObject.ПересчетСклада</types>
+    <types>DocumentObject.ДвижениеПоСкладу</types>
+    <types>DocumentObject.ВозвратПересортицы</types>
+    <types>DocumentObject.АктНесоответствия</types>
+    <types>DocumentObject.СпецификацияПрихода</types>
+    <types>DocumentObject.ОтгрузочныйЛистПоТоварам</types>
+  </source>
+  <event>UndoPosting</event>
+  <handler>CommonModule.омПодпискаНаСобытияДокументов.ОбработчикСобытияУдаленияПроведенияДокументаСУТЗ</handler>
+</mdclass:EventSubscription>

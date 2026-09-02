@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="36bfbf9f-864f-4946-9ca0-2453d76e7bff">
+  <producedTypes>
+    <refType typeId="10d6096c-7a56-4e26-b01e-10f63c001cff" valueTypeId="d9209caf-1eb5-4523-90cb-271ee90967d5"/>
+    <listType typeId="6b56a5df-51a7-42cf-8d34-7a9ce500ebbc" valueTypeId="2303776d-7383-4e4b-b456-d4d172b4480e"/>
+    <managerType typeId="d1ddaeb6-f4dc-4f73-89b6-442bd33c0388" valueTypeId="30c85d3c-4edd-4580-9bcb-ba3cde9adf67"/>
+  </producedTypes>
+  <name>МетодыОтбораСроковГодности</name>
+  <synonym>
+    <key>ru</key>
+    <value>Методы отбора сроков годности</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <defaultListForm>Enum.МетодыОтбораСроковГодности.Form.ФормаСписка</defaultListForm>
+  <defaultChoiceForm>Enum.МетодыОтбораСроковГодности.Form.ФормаВыбора</defaultChoiceForm>
+  <enumValues uuid="75c66f74-fa26-4fd2-96d8-c89e1158aa1d">
+    <name>FIFO</name>
+    <synonym>
+      <key>ru</key>
+      <value>FIFO</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="dd10318f-e526-45d4-bc99-5014d09c669c">
+    <name>LIFO</name>
+    <synonym>
+      <key>ru</key>
+      <value>LIFO</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="8a7e475c-1ba6-48f0-a217-23093aeb7b62">
+    <name>ПоУмолчанию</name>
+    <synonym>
+      <key>ru</key>
+      <value>По умолчанию</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="f4754c3d-7579-450b-add8-761450ec7f9a">
+    <name>ЖелаемыйСрок</name>
+    <synonym>
+      <key>ru</key>
+      <value>Желаемый срок</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="83ea5d22-d0ca-4500-ae17-3df7aaa374a4">
+    <name>ТочныйСрок</name>
+    <synonym>
+      <key>ru</key>
+      <value>Точный срок</value>
+    </synonym>
+  </enumValues>
+  <forms uuid="4ae9091c-ba96-4298-8f8c-6dc8964c1a23">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="69a8e89d-7eac-4cf1-ae6e-389076f26825">
+    <name>ФормаВыбора</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма выбора</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:Enum>

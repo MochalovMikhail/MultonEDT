@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b83cb0b1-ad2d-4ee4-b2f3-47f4d0c23f6b">
+  <producedTypes>
+    <objectType typeId="badb6675-9da6-478d-801f-cdd144e08576" valueTypeId="0d034610-f4d0-49f8-a8a5-543c7b13f764"/>
+    <managerType typeId="0d71ac3a-0440-4048-b3cf-dbbfd6d8ee12" valueTypeId="93e7d300-ab1e-4bbb-9498-b0b2538dad8d"/>
+  </producedTypes>
+  <name>АвтозаполнениеТранспортногоЛиста</name>
+  <synonym>
+    <key>ru</key>
+    <value>Автозаполнение транспортного листа</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>DataProcessor.АвтозаполнениеТранспортногоЛиста.Form.ОсновнаяФорма</defaultForm>
+  <attributes uuid="b2b9b98a-3605-471f-888d-2a2e72e7b139">
+    <name>НачПериодаПоиска</name>
+    <synonym>
+      <key>ru</key>
+      <value>Нач периода поиска</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+  </attributes>
+  <attributes uuid="259ba9d7-2c70-42d3-99c1-c2f8ec4bcfe9">
+    <name>КонПериодаПоиска</name>
+    <synonym>
+      <key>ru</key>
+      <value>Кон периода поиска</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+  </attributes>
+  <attributes uuid="e0c08286-b2f0-485a-b656-74ee1a7a6fff">
+    <name>ДатаОтгрузки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата отгрузки</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers>
+        <dateFractions>Date</dateFractions>
+      </dateQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+  </attributes>
+  <tabularSections uuid="87df68d3-5cab-48d2-bfd4-d52637687c60">
+    <producedTypes>
+      <objectType typeId="bf70da12-3c3c-4186-9a8c-9cc920778a01" valueTypeId="c8cd8a49-2915-4755-afb3-0c68f9b4ac25"/>
+      <rowType typeId="33f31da0-8bd9-4faa-bb00-484806fa01ec" valueTypeId="4aa225cd-aa61-440d-b611-b7745a20b7e5"/>
+    </producedTypes>
+    <name>Контрагенты</name>
+    <synonym>
+      <key>ru</key>
+      <value>Контрагенты</value>
+    </synonym>
+    <standardAttributes>
+      <dataHistory>Use</dataHistory>
+      <name>LineNumber</name>
+      <fillValue xsi:type="core:UndefinedValue"/>
+      <fullTextSearch>Use</fullTextSearch>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+    </standardAttributes>
+    <attributes uuid="6d14bcce-e1fb-44df-aae7-007ac6ae1130">
+      <name>Контрагент</name>
+      <synonym>
+        <key>ru</key>
+        <value>Контрагент</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.Склады</types>
+        <types>CatalogRef.Контрагенты</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:UndefinedValue"/>
+    </attributes>
+    <attributes uuid="4b427ce2-1dd4-471c-9373-c160c2355fd4">
+      <name>ВидОтправки</name>
+      <synonym>
+        <key>ru</key>
+        <value>Вид отправки</value>
+      </synonym>
+      <type>
+        <types>EnumRef.ВидыТСДоставки</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:UndefinedValue"/>
+    </attributes>
+    <attributes uuid="3e727660-e093-4bff-ac53-9ac1392e6430">
+      <name>Включить</name>
+      <synonym>
+        <key>ru</key>
+        <value>Включить</value>
+      </synonym>
+      <type>
+        <types>Boolean</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:UndefinedValue"/>
+    </attributes>
+  </tabularSections>
+  <forms uuid="fb8cc4b2-11f4-4725-9362-907a42c8f091">
+    <name>ОсновнаяФорма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная форма</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:DataProcessor>

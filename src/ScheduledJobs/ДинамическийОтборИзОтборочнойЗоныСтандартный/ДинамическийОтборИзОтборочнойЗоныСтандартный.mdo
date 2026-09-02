@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:ScheduledJob xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="88137c0b-89ad-430d-a3ad-0fbc0e9b0889">
+  <name>ДинамическийОтборИзОтборочнойЗоныСтандартный</name>
+  <synonym>
+    <key>ru</key>
+    <value>Динамика: отбор стандартные документы</value>
+  </synonym>
+  <methodName>CommonModule.омАвтоматЗапускаРасходаПоДинамике.ОтборПоДинамикеСтандартныеДокументы_РЗ</methodName>
+  <description>Динамика: отбор из отборочной зоны плановые документы</description>
+  <use>true</use>
+  <restartCountOnFailure>99</restartCountOnFailure>
+  <restartIntervalOnFailure>60</restartIntervalOnFailure>
+</mdclass:ScheduledJob>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:ScheduledJob xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="8661a651-289a-452d-b31d-1e3cfbe0ccd9">
+  <name>ДинамическийОтборОчисткаБронирования</name>
+  <synonym>
+    <key>ru</key>
+    <value>Динамика: очистка бронирования заказов</value>
+  </synonym>
+  <methodName>CommonModule.омАвтоматЗапускаОчисткиПоБронированию.ВызовИзРегламентногоЗадания</methodName>
+  <description>Динамика: очистка динамической зоны</description>
+  <use>true</use>
+  <restartCountOnFailure>10</restartCountOnFailure>
+  <restartIntervalOnFailure>600</restartIntervalOnFailure>
+</mdclass:ScheduledJob>

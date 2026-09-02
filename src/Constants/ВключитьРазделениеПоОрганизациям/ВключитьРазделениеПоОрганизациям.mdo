@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="1c2094e3-a899-466f-955a-bae92c4beab7">
+  <producedTypes>
+    <managerType typeId="67a1c925-cde5-4665-92dc-bb9597f19aea" valueTypeId="3cd1dd3f-f3c1-4a09-93a6-2176c86fa08a"/>
+    <valueManagerType typeId="ec60900c-3ac2-49a1-847d-26c4dae85c43" valueTypeId="07c42ee2-9af6-4bf2-b7c0-1d87e07c3008"/>
+    <valueKeyType typeId="8ba72164-a25d-4c9f-9cf0-1a8731a20391" valueTypeId="93e10f4b-a1d4-4c9e-adfb-a601917e0cc9"/>
+  </producedTypes>
+  <name>ВключитьРазделениеПоОрганизациям</name>
+  <synonym>
+    <key>ru</key>
+    <value>Включить разделение по организациям</value>
+  </synonym>
+  <comment>Включает в системе деление объектов учета по организации</comment>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

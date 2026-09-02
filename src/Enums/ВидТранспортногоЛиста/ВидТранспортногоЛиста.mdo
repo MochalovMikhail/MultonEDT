@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="5268556c-8631-40b2-8a76-b6f0a2b40b2e">
+  <producedTypes>
+    <refType typeId="8f52dff1-c625-41ca-80b7-c292bf2d15e6" valueTypeId="2dab6113-0b7e-4698-a6c6-8e0495458136"/>
+    <listType typeId="c1d2a614-a2d3-412a-81ca-43d32b4feee3" valueTypeId="ce30c74a-9f72-485f-91ab-6fa630411118"/>
+    <managerType typeId="fddd4f79-487c-43e7-b755-ff122994c9af" valueTypeId="fd817fea-8b8a-4cfa-9166-e612a05e15c7"/>
+  </producedTypes>
+  <name>ВидТранспортногоЛиста</name>
+  <synonym>
+    <key>ru</key>
+    <value>Вид транспортного листа</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="af913584-0a4f-49ea-b5e4-7d8eddd3a90c">
+    <name>ТранспортныйЛист</name>
+    <synonym>
+      <key>ru</key>
+      <value>Транспортный лист</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="fd7c132f-42bb-4a35-a960-74cd7890683e">
+    <name>ОтгрузочныйЛист</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отгрузочный лист</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

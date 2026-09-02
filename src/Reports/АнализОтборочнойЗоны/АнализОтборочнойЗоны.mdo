@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="58f350f2-87a4-4cff-9c78-3ca84f56d9cc">
+  <producedTypes>
+    <objectType typeId="0fe9eba0-1690-4939-9c25-4feab13b0050" valueTypeId="efd91a98-c99e-48fd-93ed-1d1fe2797f88"/>
+    <managerType typeId="30a70507-3980-4740-ac07-0963d766cbee" valueTypeId="f652d528-4b53-4436-aa90-bf69c7881b83"/>
+  </producedTypes>
+  <name>АнализОтборочнойЗоны</name>
+  <synonym>
+    <key>ru</key>
+    <value>Анализ отборочной зоны</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <mainDataCompositionSchema>Report.АнализОтборочнойЗоны.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <templates uuid="94358551-e372-4a48-9e58-6c48aaddc7d9">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

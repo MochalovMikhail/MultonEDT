@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f68919bf-6f40-497b-b009-58132b5db7e0">
+  <producedTypes>
+    <objectType typeId="78493123-5717-4305-8e84-4bb22a717aae" valueTypeId="340c0815-223a-401d-84b3-407bcc75519e"/>
+    <managerType typeId="e49dbadf-0743-4f7d-92c5-5566130c532b" valueTypeId="9be6d12c-ec47-4d37-9b7d-c9ad92ae3690"/>
+  </producedTypes>
+  <name>ОбменСUTrace</name>
+  <synonym>
+    <key>ru</key>
+    <value>Обмен с U-Trace</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>DataProcessor.ОбменСUTrace.Form.ФормаОсновная</defaultForm>
+  <attributes uuid="a8dd3099-c600-4f04-aa0c-9142cc8f310c">
+    <name>ДокументОснование</name>
+    <synonym>
+      <key>ru</key>
+      <value>Документ основание</value>
+    </synonym>
+    <type>
+      <types>DocumentRef.ЗаказПоставщику</types>
+      <types>DocumentRef.ЗаявкаПокупателя</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="08cb23e9-9281-4f17-b89e-494082ed84ae">
+    <name>ДокументВызова</name>
+    <synonym>
+      <key>ru</key>
+      <value>Документ вызова</value>
+    </synonym>
+    <type>
+      <types>DocumentRef.ЗаказПоставщику</types>
+      <types>DocumentRef.ЗаявкаПокупателя</types>
+      <types>DocumentRef.СпецификацияПрихода</types>
+      <types>DocumentRef.АктПриема</types>
+      <types>DocumentRef.СпецификацияРасхода</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <tabularSections uuid="bfa0a9fc-baa1-4d49-8a5e-6aa06b8d2872">
+    <producedTypes>
+      <objectType typeId="dadb072c-2b5f-4ae9-8f7a-2d238fc2c410" valueTypeId="b1b1c354-1f36-4095-bb1a-9f4c7b74f7e3"/>
+      <rowType typeId="e9172314-05ac-4fce-a3bd-1fb0c78da0cc" valueTypeId="7412b2b6-8fde-41e7-8d43-a81eb4b49ad4"/>
+    </producedTypes>
+    <name>ТабличнаяЧастьКВыгрузке</name>
+    <synonym>
+      <key>ru</key>
+      <value>Табличная часть к выгрузке</value>
+    </synonym>
+    <standardAttributes>
+      <dataHistory>Use</dataHistory>
+      <name>LineNumber</name>
+      <fillValue xsi:type="core:UndefinedValue"/>
+      <fullTextSearch>Use</fullTextSearch>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+    </standardAttributes>
+    <attributes uuid="267b297e-d23b-4538-bb78-0106c0d0c1c4">
+      <name>ТипОперацииUTrace</name>
+      <synonym>
+        <key>ru</key>
+        <value>Тип операции Utrace</value>
+      </synonym>
+      <type>
+        <types>EnumRef.ТипыОперацийUTrace</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:UndefinedValue"/>
+    </attributes>
+    <attributes uuid="4dded3aa-871e-4632-92a0-658ec989876f">
+      <name>ПаллетнаяЭтикетка</name>
+      <synonym>
+        <key>ru</key>
+        <value>Паллетная этикетка</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.ПаллетныеЭтикетки</types>
+        <types>String</types>
+        <stringQualifiers>
+          <length>10</length>
+        </stringQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:StringValue"/>
+    </attributes>
+    <attributes uuid="7017de93-7b9a-431d-a8a3-fcbf4d91b893">
+      <name>СтатусОбменаUTrace</name>
+      <synonym>
+        <key>ru</key>
+        <value>Статус обмена Utrace</value>
+      </synonym>
+      <type>
+        <types>EnumRef.СтатусОбменаUTrace</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:UndefinedValue"/>
+    </attributes>
+    <attributes uuid="0e1af039-a315-40ac-a84a-46f6c1be9d5b">
+      <name>ДоступностьВыгрузкиСтрока</name>
+      <synonym>
+        <key>ru</key>
+        <value>Доступновть выгрузки</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers/>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:StringValue"/>
+    </attributes>
+    <attributes uuid="4fb08345-1a3c-4076-a5a1-f808b9d6818e">
+      <name>ДоступностьВыгрузкиПризнак</name>
+      <synonym>
+        <key>ru</key>
+        <value>Доступность выгрузки</value>
+      </synonym>
+      <type>
+        <types>Boolean</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:UndefinedValue"/>
+    </attributes>
+    <attributes uuid="7a0cce15-3783-4d01-b226-89adab09489e">
+      <name>НомерПаллетаСАП</name>
+      <synonym>
+        <key>ru</key>
+        <value>№ паллета САП</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>10</precision>
+          <nonNegative>true</nonNegative>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:UndefinedValue"/>
+    </attributes>
+    <attributes uuid="a18a696b-04f6-499a-a3f0-f54cbb725ed4">
+      <name>row_id</name>
+      <synonym>
+        <key>ru</key>
+        <value>Row id</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>9</precision>
+          <nonNegative>true</nonNegative>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:UndefinedValue"/>
+    </attributes>
+    <attributes uuid="4b5153ea-5686-456d-a2fe-1654e366e6cb">
+      <name>messageid</name>
+      <synonym>
+        <key>ru</key>
+        <value>Messageid</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>36</length>
+        </stringQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:StringValue"/>
+    </attributes>
+    <attributes uuid="884cc5b6-a747-46d1-b358-830447406bb9">
+      <name>КодДоставки</name>
+      <synonym>
+        <key>ru</key>
+        <value>Код доставки</value>
+      </synonym>
+      <comment>Номер Outbound Delivery</comment>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>10</length>
+        </stringQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:StringValue"/>
+    </attributes>
+    <attributes uuid="dd464a9a-ef0b-469b-8f30-e8ebb9f60812">
+      <name>РазрешитьВыгрузкуПриОшибке</name>
+      <synonym>
+        <key>ru</key>
+        <value>Разрешить выгрузку при ошибке</value>
+      </synonym>
+      <type>
+        <types>Boolean</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:UndefinedValue"/>
+    </attributes>
+  </tabularSections>
+  <forms uuid="8eb1fbb6-56a6-439a-9311-ba15b67b98a1">
+    <name>ФормаОсновная</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма основная</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="44a8e5a3-15d5-4516-8b85-28650834663d">
+    <name>ФормаАдминистративная</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма административная</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <templates uuid="d51a504e-06c6-4855-898d-606ed9198686">
+    <name>СхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+  <commands uuid="f5b73424-88b6-465a-85cc-3c75c46ad66d">
+    <name>ВыгрузитьДокументВUTrace</name>
+    <synonym>
+      <key>ru</key>
+      <value>Выгрузить в UTrace</value>
+    </synonym>
+    <group>CommandGroup.КомандыОбменДанными</group>
+    <commandParameterType>
+      <types>DocumentRef.ЗаявкаПокупателя</types>
+    </commandParameterType>
+    <representation>Auto</representation>
+    <picture xsi:type="core:PictureRef">
+      <picture>CommonPicture.Отправить</picture>
+    </picture>
+  </commands>
+  <commands uuid="5d248c92-7140-403f-9a3d-cf70207ae95b">
+    <name>КомандаОткрытьАдминФорму</name>
+    <synonym>
+      <key>ru</key>
+      <value>Обмен с Utrace(админ форма)</value>
+    </synonym>
+    <group>NavigationPanelOrdinary</group>
+    <representation>Auto</representation>
+  </commands>
+</mdclass:DataProcessor>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="2723b341-ff48-40bb-959d-9e10428148fe">
+  <producedTypes>
+    <refType typeId="a6359765-6202-48c3-9742-05bed352296c" valueTypeId="39f62677-e78f-4dd1-975a-5b622819983d"/>
+    <listType typeId="6c8672a9-32bc-48f5-85b6-815085fba6e9" valueTypeId="622d5860-2be4-4a9c-9b01-43579201a073"/>
+    <managerType typeId="a2bce70c-b03d-4002-a761-cd3b40f616c4" valueTypeId="9b5f839c-71a9-4e2f-a863-e9ff3eacd790"/>
+  </producedTypes>
+  <name>ДействияЖурналаРегистрации</name>
+  <synonym>
+    <key>ru</key>
+    <value>Выгрузка/загрузка/Действие</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="bc0ff99f-f816-45bb-901e-106898223ee2">
+    <name>Выгружен</name>
+    <synonym>
+      <key>ru</key>
+      <value>Выгружен</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="1abd2a9c-af0b-4939-8ff4-36f076769130">
+    <name>Загружен</name>
+    <synonym>
+      <key>ru</key>
+      <value>Загружен</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="f6ad7503-c4b4-4329-8fbc-e51d19b998e4">
+    <name>Распечатан</name>
+    <synonym>
+      <key>ru</key>
+      <value>Распечатан</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

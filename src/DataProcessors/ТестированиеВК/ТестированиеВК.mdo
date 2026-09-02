@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="819596dd-6118-4ce3-9025-4e6982a7e996">
+  <producedTypes>
+    <objectType typeId="c35d7e20-09be-4d90-aae9-9d8d053a7830" valueTypeId="3dce9cd3-b87c-448c-91e2-216a55168d13"/>
+    <managerType typeId="7f88d143-0eea-470a-aa5c-ce96e0801c86" valueTypeId="2d950d40-7601-4a5c-aa8a-0905089fcea4"/>
+  </producedTypes>
+  <name>ТестированиеВК</name>
+  <synonym>
+    <key>ru</key>
+    <value>Тестирование ВК</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>DataProcessor.ТестированиеВК.Form.Форма</defaultForm>
+  <forms uuid="8265f2e3-2506-4065-9a02-2b2411b02496">
+    <name>Форма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:DataProcessor>

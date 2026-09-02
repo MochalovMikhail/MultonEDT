@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="3d39cb81-c8e4-4426-988e-46e5f1450fdb">
+  <name>Справочники</name>
+  <synonym>
+    <key>ru</key>
+    <value>Справочники</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>Catalog.Пользователи</content>
+  <content>Catalog.ПринтерыСклада</content>
+  <content>Catalog.ОперацииСклада</content>
+  <content>Catalog.ПаллетныеЭтикетки</content>
+  <content>Catalog.ПриоритетыРаботыМобСУТЗ</content>
+  <content>Catalog.СтатусыСкладскихОпераций</content>
+  <parentSubsystem>Subsystem.МобильнаяСУТЗ</parentSubsystem>
+</mdclass:Subsystem>

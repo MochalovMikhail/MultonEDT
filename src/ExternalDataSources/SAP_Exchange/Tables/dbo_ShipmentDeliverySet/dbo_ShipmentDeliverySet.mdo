@@ -1,0 +1,237 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Table xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="74e986b3-11a4-45e2-9066-d7bb429d2bc2">
+  <producedTypes>
+    <refType typeId="82ffd7b0-a720-429f-95c8-4e1fbed46f4b" valueTypeId="d01a38e6-0a4f-485d-9416-55beb7b940ca"/>
+    <listType typeId="265f9bcf-948d-4487-8781-953f6914d55c" valueTypeId="7cdc6ccc-69fc-4786-98a8-d196c0e78847"/>
+    <objectType typeId="53b70a97-4781-42eb-92a8-14ef7d651a0c" valueTypeId="5d12c9dd-c2a4-4187-af47-37cb2afd5dda"/>
+    <managerType typeId="8be7ba69-7c0a-40ae-9bf4-61a1a006d521" valueTypeId="ec0d16b1-3c38-4c7b-ab2e-1a17cfa0d9c8"/>
+    <recordManagerType typeId="4a0349bc-d09a-4e45-b7c8-f1ac94013bf0" valueTypeId="4991013c-f162-413a-8d3c-8562a99c38f5"/>
+    <recordSetType typeId="16eaeed1-a247-4b5c-939e-6211af1caa62" valueTypeId="0c4b9d39-31a6-47b9-8d7c-790a4ee98d6c"/>
+    <recordType typeId="5464bf11-e65b-49b4-a65b-e85346bea35a" valueTypeId="503d00d0-b3fb-4254-b2cd-03140a1a8611"/>
+    <recordKeyType typeId="a2f2909e-dcbc-4fd0-8def-9cf9d137a3f8" valueTypeId="439a090b-6317-4b8a-a46b-4c17d739fc92"/>
+  </producedTypes>
+  <name>dbo_ShipmentDeliverySet</name>
+  <synonym>
+    <key>ru</key>
+    <value>ShipmentDeliverySet</value>
+  </synonym>
+  <parentDataSource>ExternalDataSource.SAP_Exchange</parentDataSource>
+  <nameInDataSource>dbo.ShipmentDeliverySet</nameInDataSource>
+  <keyFields>ExternalDataSource.SAP_Exchange.Table.dbo_ShipmentDeliverySet.Field.Id</keyFields>
+  <unfilledParentValue xsi:type="core:UndefinedValue"/>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>ExternalDataSource.SAP_Exchange.Table.dbo_ShipmentDeliverySet.Field.Id</inputByString>
+  <defaultObjectForm>ExternalDataSource.SAP_Exchange.Table.dbo_ShipmentDeliverySet.Form.ФормаОбъекта</defaultObjectForm>
+  <defaultListForm>ExternalDataSource.SAP_Exchange.Table.dbo_ShipmentDeliverySet.Form.ФормаСписка</defaultListForm>
+  <editType>InDialog</editType>
+  <tableFields uuid="65c5d967-474a-4f1d-875e-676b92ae87ae">
+    <name>Id</name>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>19</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:NumberValue">
+      <value>0</value>
+    </fillValue>
+    <nameInDataSource>Id</nameInDataSource>
+    <readOnly>true</readOnly>
+  </tableFields>
+  <tableFields uuid="fa4349be-98fd-48ab-ab43-84b915539d80">
+    <name>Header_ID</name>
+    <synonym>
+      <key>ru</key>
+      <value>Исходящий трансфер</value>
+    </synonym>
+    <type>
+      <types>ExternalDataSourceTableRef.SAP_Exchange.dbo_ShipmentHeaderSet</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <nameInDataSource>Header_ID</nameInDataSource>
+  </tableFields>
+  <tableFields uuid="9335cd72-6543-480e-88cc-b0faf91aad5f">
+    <name>AWS_ORDER</name>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>20</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <nameInDataSource>AWS_ORDER</nameInDataSource>
+  </tableFields>
+  <tableFields uuid="c6ca62ab-fe5b-4508-8dc5-62e19628e8ed">
+    <name>SEQNUM</name>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>6</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <nameInDataSource>SEQNUM</nameInDataSource>
+  </tableFields>
+  <tableFields uuid="f046db84-36ec-426d-8548-6819286f3ea3">
+    <name>ITEMTYPE</name>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>2</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <nameInDataSource>ITEMTYPE</nameInDataSource>
+    <allowNull>true</allowNull>
+  </tableFields>
+  <tableFields uuid="9b43204b-dbd5-4e02-932c-041c8e3cd9a4">
+    <name>VBELN</name>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>10</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <nameInDataSource>VBELN</nameInDataSource>
+    <allowNull>true</allowNull>
+  </tableFields>
+  <tableFields uuid="709ffad3-9af8-41e0-8679-ca339afdfcfb">
+    <name>TSNUM</name>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>4</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <nameInDataSource>TSNUM</nameInDataSource>
+    <allowNull>true</allowNull>
+  </tableFields>
+  <tableFields uuid="a783c96d-f37c-47e6-a350-853b887bd9bc">
+    <name>KUNNR</name>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>10</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <nameInDataSource>KUNNR</nameInDataSource>
+    <allowNull>true</allowNull>
+  </tableFields>
+  <tableFields uuid="29210c0c-337c-4d30-bf4c-98b1bbd75c8a">
+    <name>NAME1</name>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>35</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <nameInDataSource>NAME1</nameInDataSource>
+    <allowNull>true</allowNull>
+  </tableFields>
+  <tableFields uuid="159848f2-2727-4473-8976-29256763075d">
+    <name>ADDR</name>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>60</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <nameInDataSource>ADDR</nameInDataSource>
+    <allowNull>true</allowNull>
+  </tableFields>
+  <tableFields uuid="1c7df699-162f-4183-bfcb-6014feed7712">
+    <name>CU_SPEC_LC</name>
+    <synonym>
+      <key>ru</key>
+      <value>CU_SPEC_LC</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>1</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <nameInDataSource>CU_SPEC_LC</nameInDataSource>
+    <allowNull>true</allowNull>
+  </tableFields>
+  <tableFields uuid="804634d7-010c-4fb4-b73e-4605c23bc16b">
+    <name>CU_CASH</name>
+    <synonym>
+      <key>ru</key>
+      <value>CU_CASH</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>1</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <nameInDataSource>CU_CASH</nameInDataSource>
+  </tableFields>
+  <tableFields uuid="a802565a-59f9-4f7e-9d3b-d99b32dc4f5b">
+    <name>DEL_TYPE</name>
+    <synonym>
+      <key>ru</key>
+      <value>DEL_TYPE</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>4</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <nameInDataSource>DEL_TYPE</nameInDataSource>
+  </tableFields>
+  <forms uuid="71227a95-83cb-4e9a-908d-fe9dd133bfa8">
+    <name>ФормаОбъекта</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма объекта</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="630bd4b9-c247-4ba9-ad02-dabdf7c56409">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:Table>

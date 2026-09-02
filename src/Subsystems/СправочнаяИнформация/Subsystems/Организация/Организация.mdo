@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="1e9ec8dc-503e-4170-8989-a3fe0fbd825c">
+  <name>Организация</name>
+  <synonym>
+    <key>ru</key>
+    <value>Организация</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>Catalog.КонтактныеЛица</content>
+  <content>Catalog.Контрагенты</content>
+  <content>Catalog.ФизическиеЛица</content>
+  <content>Catalog.КлассификаторСтранМира</content>
+  <content>Role.МенеджерСУТЗ</content>
+  <content>Role.АдминистраторСУТЗ</content>
+  <content>Catalog.НомераГТД</content>
+  <content>Catalog.РолиКонтактныхЛиц</content>
+  <content>Catalog.Склады</content>
+  <content>Catalog.ПодразделенияКонтрагента</content>
+  <content>Catalog.Организации</content>
+  <content>InformationRegister.УникальныеСчетчикиОрганизаций</content>
+  <content>Catalog.НомераЛиний</content>
+  <content>Catalog.Изготовители</content>
+  <content>Catalog.Смены</content>
+  <content>Catalog.СменыПоПериодам</content>
+  <content>Catalog.ВариантыПриходаНаСклад</content>
+  <parentSubsystem>Subsystem.СправочнаяИнформация</parentSubsystem>
+</mdclass:Subsystem>

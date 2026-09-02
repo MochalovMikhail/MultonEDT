@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="af6226d3-ee66-4e54-b284-70a2db841fc8">
+  <producedTypes>
+    <objectType typeId="eb9d9421-d658-4a64-a8c3-cd0d195af5be" valueTypeId="b5787436-1f0d-4423-a77b-674ad4a1b57c"/>
+    <managerType typeId="d69f0ad8-5098-4dd2-bad6-df47298778b6" valueTypeId="88d66d47-0be2-4b8d-9234-a42a6e5422b8"/>
+  </producedTypes>
+  <name>ФайловыйОбменXML</name>
+  <synonym>
+    <key>ru</key>
+    <value>Файловый обмен XML</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>DataProcessor.ФайловыйОбменXML.Form.Форма</defaultForm>
+  <attributes uuid="55773c51-8e51-46a4-8ce5-3264b9848c31">
+    <name>КаталогЗагрузки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Каталог загрузки</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Каталог расположения файлов загрузки</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="4607d7ab-516e-4df2-8e72-8e887521e90c">
+    <name>КаталогОтработанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Каталог отработанных</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Каталог расположения файлов загрузки</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <forms uuid="a116efe5-1b45-46e2-8c4f-d6cd940184ec">
+    <name>Форма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <templates uuid="1e092584-c469-4e00-962d-d11dd23768e2">
+    <name>Макет</name>
+    <synonym>
+      <key>ru</key>
+      <value>Макет</value>
+    </synonym>
+  </templates>
+</mdclass:DataProcessor>

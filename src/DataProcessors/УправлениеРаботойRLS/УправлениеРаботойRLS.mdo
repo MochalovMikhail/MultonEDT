@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="0f4f624f-8736-414f-80f0-0e98c0be6550">
+  <producedTypes>
+    <objectType typeId="3b49e665-1959-45be-acfc-eef7c34d0b57" valueTypeId="a79d81d5-5a64-4fb0-a406-02751ed30713"/>
+    <managerType typeId="602782f2-e3b0-4bc9-a46f-5ff4950c3d88" valueTypeId="7e37645d-4111-4842-b7b9-edd195f73630"/>
+  </producedTypes>
+  <name>УправлениеРаботойRLS</name>
+  <synonym>
+    <key>ru</key>
+    <value>Управление работой RLS</value>
+  </synonym>
+  <comment>Обработка для интерактивного назначения текущих фильтров RLS</comment>
+  <defaultForm>DataProcessor.УправлениеРаботойRLS.Form.ФормаРабочегоСтола</defaultForm>
+  <forms uuid="8a2717b2-bf1d-419d-abe9-f3f204f8e188">
+    <name>ФормаРабочегоСтола</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма рабочего стола</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:DataProcessor>

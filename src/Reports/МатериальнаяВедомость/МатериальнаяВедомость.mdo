@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="dbafb7de-e533-44e3-8672-5ff6b706a181">
+  <producedTypes>
+    <objectType typeId="c7202628-30fe-431f-8539-a1e07df8a6ee" valueTypeId="6a865d4d-4f09-4722-92ce-78b68ce74bfb"/>
+    <managerType typeId="0736aa88-e8ba-48fe-911a-815855d6b125" valueTypeId="0053a5aa-a85e-49cf-80c1-357e50a338df"/>
+  </producedTypes>
+  <name>МатериальнаяВедомость</name>
+  <synonym>
+    <key>ru</key>
+    <value>Материальная ведомость</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>Report.МатериальнаяВедомость.Form.ФормаОтчета</defaultForm>
+  <mainDataCompositionSchema>Report.МатериальнаяВедомость.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <attributes uuid="316e3b66-2de2-4a98-bd1d-98d6d6ec58ae">
+    <name>ТекстSSCC</name>
+    <synonym>
+      <key>ru</key>
+      <value>Текст SSCC</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <multiLine>true</multiLine>
+    <extendedEdit>true</extendedEdit>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <tabularSections uuid="a4c5b9ee-ee3e-4ee0-a0e2-2fb1c5db6d68">
+    <producedTypes>
+      <objectType typeId="4cc087bf-8ac1-4880-b3a7-aa6dd3931c23" valueTypeId="2913b04b-d130-4cd8-b975-3d91026a94e0"/>
+      <rowType typeId="202eef5e-ccb4-4a91-8b34-938a56f0af47" valueTypeId="2426eb89-9769-423c-9800-6b15414a7562"/>
+    </producedTypes>
+    <name>ФильтрПоSSCC</name>
+    <synonym>
+      <key>ru</key>
+      <value>Фильтр по SSCC</value>
+    </synonym>
+    <standardAttributes>
+      <dataHistory>Use</dataHistory>
+      <name>LineNumber</name>
+      <fillValue xsi:type="core:UndefinedValue"/>
+      <fullTextSearch>Use</fullTextSearch>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+    </standardAttributes>
+    <attributes uuid="8ab5c4a4-8aa0-44a2-a977-87dc1cc73405">
+      <name>ПаллетнаяЭтикетка</name>
+      <synonym>
+        <key>ru</key>
+        <value>Паллетная этикетка</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.ПаллетныеЭтикетки</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:UndefinedValue"/>
+    </attributes>
+  </tabularSections>
+  <forms uuid="e882069e-94fc-4774-914e-8f509c08ca37">
+    <name>ФормаОтчета</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <templates uuid="47015b04-d8f4-4351-af45-55eab8f6b0e8">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

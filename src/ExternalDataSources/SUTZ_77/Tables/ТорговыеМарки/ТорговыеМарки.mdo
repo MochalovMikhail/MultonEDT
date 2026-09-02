@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Table xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d809d125-1fdf-4638-97d7-72e843ba0b3c">
+  <producedTypes>
+    <refType typeId="8153150f-e7de-4dd7-8148-c369b0ecb348" valueTypeId="765018d2-7d22-46b8-adbf-184b13dff580"/>
+    <listType typeId="4607473a-cc71-41c3-93d1-2f1d0d226c29" valueTypeId="225667ec-b3d6-4c6d-bc69-cbc8173c8abc"/>
+    <objectType typeId="19a6ac5e-f3ff-46da-a95b-bea7bcabc588" valueTypeId="7ada60a4-4a0c-4e3b-a7d0-ce11554ae0b0"/>
+    <managerType typeId="9d70de1a-9c4e-47d3-b6a3-afac1ff10f4f" valueTypeId="71ccf267-71e5-4b72-86bf-4695fb07740d"/>
+    <recordManagerType typeId="a5180e42-1fea-4c18-9cbf-aaebd01a0413" valueTypeId="71f15ffa-f277-4871-8d0b-e049246b856b"/>
+    <recordSetType typeId="92604a82-1e00-46a5-9597-889ca853357d" valueTypeId="4aed4ce6-fda8-4dfa-819e-574641d1ab50"/>
+    <recordType typeId="867b13ba-43f8-4de6-acb5-2dc93f60768a" valueTypeId="3c39eeeb-f9d1-4145-8a9d-25c1911e13fd"/>
+    <recordKeyType typeId="4db48ec5-9cc8-4e98-92fb-7889daf5db29" valueTypeId="b5c41c19-3be9-4dac-ae22-c27171319051"/>
+  </producedTypes>
+  <name>ТорговыеМарки</name>
+  <synonym>
+    <key>ru</key>
+    <value>Торговые марки (бренды)</value>
+  </synonym>
+  <parentDataSource>ExternalDataSource.SUTZ_77</parentDataSource>
+  <nameInDataSource>dbo.SC1829</nameInDataSource>
+  <keyFields>ExternalDataSource.SUTZ_77.Table.ТорговыеМарки.Field.ROW_ID</keyFields>
+  <unfilledParentValue xsi:type="core:UndefinedValue"/>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>ExternalDataSource.SUTZ_77.Table.ТорговыеМарки.Field.ROW_ID</inputByString>
+  <editType>InDialog</editType>
+  <tableFields uuid="095eaa77-4037-4847-99d4-b9d107b017fa">
+    <name>ROW_ID</name>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:NumberValue">
+      <value>0</value>
+    </fillValue>
+    <nameInDataSource>ROW_ID</nameInDataSource>
+  </tableFields>
+  <tableFields uuid="380026a9-07ed-4ff5-8a9f-f9d6016e1268">
+    <name>ID</name>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>9</length>
+        <fixed>true</fixed>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <nameInDataSource>ID</nameInDataSource>
+  </tableFields>
+  <tableFields uuid="185d100b-e708-4344-bef5-855ee1594d51">
+    <name>CODE</name>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>5</length>
+        <fixed>true</fixed>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <nameInDataSource>CODE</nameInDataSource>
+  </tableFields>
+  <tableFields uuid="93871bb0-a812-4624-8c73-2938675c1b49">
+    <name>DESCR</name>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>25</length>
+        <fixed>true</fixed>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <nameInDataSource>DESCR</nameInDataSource>
+  </tableFields>
+  <tableFields uuid="608cb326-af0d-4f0d-8ddd-712e420ed6f8">
+    <name>ISMARK</name>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:BooleanValue"/>
+    <nameInDataSource>ISMARK</nameInDataSource>
+  </tableFields>
+  <tableFields uuid="9b530864-9e4a-4c1f-b5f2-bb3e35142b9f">
+    <name>VERSTAMP</name>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:NumberValue">
+      <value>0</value>
+    </fillValue>
+    <nameInDataSource>VERSTAMP</nameInDataSource>
+  </tableFields>
+</mdclass:Table>

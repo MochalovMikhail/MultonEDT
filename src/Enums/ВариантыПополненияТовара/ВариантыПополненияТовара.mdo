@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a69b701d-f3b1-4e6b-8a4d-d6ff33dbe974">
+  <producedTypes>
+    <refType typeId="40062282-25b3-44b0-b96b-031355418146" valueTypeId="8d7f8cd4-ce3a-4b2f-9ca9-5e0fab1c0068"/>
+    <listType typeId="e5dd3df0-39ba-4cdf-828b-f1855ef55f1d" valueTypeId="1f264eb5-27c9-445a-b997-5a9c359d7eea"/>
+    <managerType typeId="b4deb1a7-4f9c-4308-b1f7-a90bd424a737" valueTypeId="b4e37e26-01c0-4824-83d9-2dd2e0fc2580"/>
+  </producedTypes>
+  <name>ВариантыПополненияТовара</name>
+  <synonym>
+    <key>ru</key>
+    <value>Варианты пополнения товара</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <defaultListForm>Enum.ВариантыПополненияТовара.Form.ФормаСписка</defaultListForm>
+  <defaultChoiceForm>Enum.ВариантыПополненияТовара.Form.ФормаВыбора</defaultChoiceForm>
+  <enumValues uuid="edff57f3-6192-45cc-9017-f2bc7394f417">
+    <name>ОбычноеПополнение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Обычное пополнение</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="d59e5fb8-92d1-4912-a871-951597c5016c">
+    <name>ПополнениеБезОстаткаВотправителе</name>
+    <synonym>
+      <key>ru</key>
+      <value>Пополнение без остатка вотправителе</value>
+    </synonym>
+    <comment>Пополнение, если в отправителе не остается остатка</comment>
+  </enumValues>
+  <enumValues uuid="e17da8be-d7e3-45d1-8f4e-4bdfbcc6507d">
+    <name>ПополнениеПоСписку</name>
+    <synonym>
+      <key>ru</key>
+      <value>Пополнение по списку</value>
+    </synonym>
+    <comment>Пополнение по списку товаров</comment>
+  </enumValues>
+  <enumValues uuid="7dca544e-9ca9-4b73-9758-8c427195bfa2">
+    <name>ВывестиОстаткиПоКладовой</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вывести остатки по кладовой</value>
+    </synonym>
+    <comment>Вывести остатки по кладовой</comment>
+  </enumValues>
+  <enumValues uuid="1998b3f8-d682-4a28-9e84-aeea4209be14">
+    <name>ПополнениеСКоробки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Пополнение с коробки</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="5d34c6a5-1710-41dd-9ec1-745f851269e7">
+    <name>ПополнениеПаллетоМестами</name>
+    <synonym>
+      <key>ru</key>
+      <value>Пополнение паллето местами без агрегации</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="693d79eb-7874-4c3b-8858-f1eafd919ca3">
+    <name>ПополнениеСЦелойПаллеты</name>
+    <synonym>
+      <key>ru</key>
+      <value>Пополнение с целой паллеты</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="c4c9835e-c194-4ca3-99a4-27e592360e9d">
+    <name>БронированиеДинамикиОжидаемый</name>
+    <synonym>
+      <key>ru</key>
+      <value>Бронь динамики ожидаемый</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="82a17111-14db-4bec-b1fd-2655da70a5c7">
+    <name>БронированиеДинамикиОстаток</name>
+    <synonym>
+      <key>ru</key>
+      <value>Бронь динамики остаток</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="547af298-c0f6-4fbc-b5ea-5f373d2d15ca">
+    <name>ПополнениеДинамики</name>
+    <synonym>
+      <key>ru</key>
+      <value>Пополнение динамики</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="efb40136-b423-49b7-a120-b5f0dbbc5ee3">
+    <name>ОчисткаДинамики</name>
+    <synonym>
+      <key>ru</key>
+      <value>Очистка динамики</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="4110f02b-e544-40be-afdb-71322d09f2e8">
+    <name>ПополнениеПаллетоМестамиСАгрегацией</name>
+    <synonym>
+      <key>ru</key>
+      <value>Пополнение паллето местами с агрегацией</value>
+    </synonym>
+  </enumValues>
+  <forms uuid="66bdb670-073c-4c31-b8eb-04d682b51bc6">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="d0400d7a-0886-4e8a-b044-6c31c9243f4c">
+    <name>ФормаВыбора</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма выбора</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:Enum>

@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="086aa2aa-416b-4107-bde8-bdf0100a588d">
+  <producedTypes>
+    <selectionType typeId="da193a9b-d681-41f7-8630-f70d56860f59" valueTypeId="9e82f8ed-ec4e-4d6a-ac1d-c213e460f33c"/>
+    <listType typeId="93638ff3-436e-4c5e-92a1-74a69348ec4f" valueTypeId="9a11cd4e-72b8-4c25-ba9b-75741b4f7bec"/>
+    <managerType typeId="423512c6-1edf-41b4-85f0-a56e2eddee3f" valueTypeId="cdf65001-8052-481a-92ac-421c30289fc0"/>
+    <recordSetType typeId="9240b70f-14b4-4d1b-8c85-20c50ef9dd12" valueTypeId="d8433d48-1d7e-4a8d-81f6-44dc99973498"/>
+    <recordKeyType typeId="9740c566-131a-4afb-a50a-9c0d0989191b" valueTypeId="12cd3e97-b4a5-4caf-b3f5-dc48a14012c1"/>
+    <recordType typeId="c3fdbbe7-b2c5-4395-ac73-03bf2050e7f5" valueTypeId="163ec9e1-dcbe-41a8-a31f-1006716c15d6"/>
+    <recordManagerType typeId="6b53e38d-4f8c-410d-b1a5-08a2ff9cf40a" valueTypeId="2f122fb1-193b-426f-84bc-1518e19c9e3f"/>
+  </producedTypes>
+  <name>СтатусыДинамикиБронирования</name>
+  <synonym>
+    <key>ru</key>
+    <value>Статусы динамики бронирования</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <defaultListForm>InformationRegister.СтатусыДинамикиБронирования.Form.ФормаСписка</defaultListForm>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <enableTotalsSliceLast>true</enableTotalsSliceLast>
+  <recordPresentation>
+    <key>ru</key>
+    <value>Статус динамики бронирования</value>
+  </recordPresentation>
+  <extendedRecordPresentation>
+    <key>ru</key>
+    <value>Статус динамики бронирования</value>
+  </extendedRecordPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>Статусы динамики бронирования</value>
+  </listPresentation>
+  <extendedListPresentation>
+    <key>ru</key>
+    <value>Статусы динамики бронирования</value>
+  </extendedListPresentation>
+  <resources uuid="2a1a5436-eebd-4236-84e1-2f21ae0d1098">
+    <name>СтатусПополненияДинамики</name>
+    <synonym>
+      <key>ru</key>
+      <value>Статус пополнения динамики</value>
+    </synonym>
+    <type>
+      <types>EnumRef.СтатусПополненияДинамики</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="44f74285-0b4b-4512-b929-139eedb7feba">
+    <name>ПроцентВыполнения</name>
+    <synonym>
+      <key>ru</key>
+      <value>Процент выполнения</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>3</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="fd5c8559-e93d-40ce-b6e0-1fa696f24fc7">
+    <name>ДокументБронирования</name>
+    <synonym>
+      <key>ru</key>
+      <value>Документ бронирования</value>
+    </synonym>
+    <type>
+      <types>DocumentRef.ЗаявкаПокупателя</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <denyIncompleteValues>true</denyIncompleteValues>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <forms uuid="7fbd9f50-1762-475b-89a3-50401e620ec3">
+    <name>ФормаЗаписи</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма записи</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="10507d37-1d65-49e2-83e6-60ac4eaed596">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:InformationRegister>

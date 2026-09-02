@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="5a4fe800-e1a4-4e24-945e-fa88e65a8343">
+  <name>РегистрыСведений</name>
+  <synonym>
+    <key>ru</key>
+    <value>Регистры сведений</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>InformationRegister.ПиктограммыДокументов</content>
+  <content>InformationRegister.КомплектующиеНоменклатуры</content>
+  <content>InformationRegister.ПравилаМаксУровня</content>
+  <content>InformationRegister.ШтрихкодыНоменклатуры</content>
+  <content>InformationRegister.СоединенияСВнешнимиИсточниками</content>
+  <content>InformationRegister.ЗаданияНаПечать</content>
+  <content>InformationRegister.ЗаданияНаВыгрузкуВАСУ</content>
+  <content>InformationRegister.СвойстваДокументов</content>
+  <content>InformationRegister.НаборыЗначенийДоступа</content>
+  <content>InformationRegister.СканированиеПаллетныхЭтикеток</content>
+  <content>InformationRegister.ОчередьЗаданийМобСУТЗ</content>
+  <content>InformationRegister.ЭТ_СоответствиеОбъектовДляОбмена</content>
+  <content>InformationRegister.РазмещениеПаллетныхЭтикеток</content>
+  <content>AccumulationRegister.ОжидаемыйПриход</content>
+  <content>InformationRegister.НастройкиТСДОтгрузка</content>
+  <content>InformationRegister.СтатистикаРаботыСТоваром</content>
+  <content>InformationRegister.АктивностиТСД</content>
+  <content>InformationRegister.БлокировкаЗаданийМобСУТЗ</content>
+  <content>InformationRegister.ЗаданияНаДоборТовара</content>
+  <content>InformationRegister.СтатусыДинамикиБронирования</content>
+  <content>InformationRegister.СтатусыОтбораСборки</content>
+  <content>InformationRegister.КодыМаркировки</content>
+  <parentSubsystem>Subsystem.Администрирование</parentSubsystem>
+</mdclass:Subsystem>

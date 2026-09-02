@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f9696fa3-0779-4cd6-902a-5dfe357fff0a">
+  <name>УчетСроковГодности</name>
+  <synonym>
+    <key>ru</key>
+    <value>Учет сроков годности</value>
+  </synonym>
+  <comment>Включение в системе учетов срока годности</comment>
+  <location>Constant.УчетСроковГодности</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>Document.АктПриема.TabularSection.Товары.Attribute.СрокГодности</content>
+  <content>Catalog.Номенклатура.Attribute.СмешиватьСрокиГодности</content>
+  <content>Catalog.Номенклатура.Attribute.ВыключитьУчетСроковГодности</content>
+  <content>Document.ВнутреннийЗаказ.TabularSection.Товары.Attribute.ПроцентСрокаГодности</content>
+  <content>Document.ВнутреннийЗаказ.TabularSection.Товары.Attribute.ТребуемаяДатаГодности</content>
+  <content>Document.ВозвратТоваровОтПокупателя.TabularSection.Товары.Attribute.СрокГодности</content>
+  <content>Document.ВозвратТоваровПоставщику.TabularSection.Товары.Attribute.СрокГодности</content>
+  <content>Document.ЗаказПоставщику.TabularSection.Товары.Attribute.СрокГодности</content>
+  <content>Document.ЗаявкаНаФасовку.TabularSection.Товары.Attribute.СрокГодности</content>
+  <content>Document.КомплектацияНоменклатуры.Attribute.СрокГодности</content>
+  <content>Document.КомплектацияНоменклатуры.TabularSection.Товары.Attribute.СрокГодности</content>
+  <content>Document.ПриходнаяНакладная.TabularSection.Товары.Attribute.СрокГодности</content>
+  <content>Document.ПересчетСклада.TabularSection.Товары.Attribute.СрокГодностиПлан</content>
+  <content>Document.ПересчетСклада.TabularSection.Товары.Attribute.СрокГодностиФакт</content>
+  <content>Document.ПроверкаЗаказа.TabularSection.Товары.Attribute.СрокГодности</content>
+  <content>Document.СозданиеКомплекта.TabularSection.Товары.Attribute.СрокГодности</content>
+  <content>Document.СпецификацияПрихода.TabularSection.Товары.Attribute.СрокГодности</content>
+  <content>Document.СпецификацияПеремещения.TabularSection.Товары.Attribute.СрокГодности</content>
+  <content>Document.СпецификацияРасхода.TabularSection.Товары.Attribute.СрокГодности</content>
+  <content>Document.ТребованиеНаРазгрузку.TabularSection.Товары.Attribute.СрокГодности</content>
+  <content>Document.УпаковкаЗаказа.TabularSection.Товары.Attribute.СрокГодности</content>
+  <content>AccumulationRegister.РазмещениеТовара.Dimension.СрокГодности</content>
+  <content>AccumulationRegister.РезервРазмещения.Dimension.СрокГодности</content>
+  <content>AccumulationRegister.ОжидаемыйПриход.Dimension.СрокГодности</content>
+  <content>DataProcessor.АРМ_ПроверкаЗаказов</content>
+  <content>Subsystem.АРМЫ.Subsystem.АРМ_Проверка</content>
+  <content>Document.ВозвратПересортицы.TabularSection.Товары.Attribute.СрокГодности</content>
+  <content>Document.ПереводВКарантин.TabularSection.Товары.Attribute.СрокГодности</content>
+  <content>Document.ПереводВБрак.TabularSection.Товары.Attribute.СрокГодности</content>
+  <content>Document.ВыводИзКарантина.TabularSection.Товары.Attribute.СрокГодности</content>
+  <content>Catalog.СерииПроизводителя.Attribute.ДатаПроизводства</content>
+  <content>Catalog.СерииПроизводителя.Attribute.СрокГодности</content>
+  <content>Catalog.ПаллетныеЭтикетки.Attribute.ДатаПроизводства</content>
+  <content>Catalog.ПаллетныеЭтикетки.Attribute.СрокГодности</content>
+  <content>Document.АктНесоответствия.TabularSection.Товары.Attribute.СрокГодности</content>
+  <content>Catalog.Кладовые.Attribute.СмешиватьСрокиГодности</content>
+  <content>Document.ОприходованиеТМЦ.TabularSection.Товары.Attribute.СрокГодности</content>
+  <content>Document.СписаниеТМЦ.TabularSection.Товары.Attribute.СрокГодности</content>
+</mdclass:FunctionalOption>

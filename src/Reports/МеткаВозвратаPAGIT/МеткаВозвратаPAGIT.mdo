@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="75854f83-acbd-4d47-a5ac-170b2508ee64">
+  <producedTypes>
+    <objectType typeId="c5ba9fa1-d777-44f6-8c30-7ae2ddd3c68f" valueTypeId="7fd99e85-4cf3-4ad3-b589-d887db6cfae9"/>
+    <managerType typeId="da890cb6-1c45-44a5-ab27-6c0233c24d53" valueTypeId="4774f606-00d4-410c-8941-2a7bbac42334"/>
+  </producedTypes>
+  <name>МеткаВозвратаPAGIT</name>
+  <synonym>
+    <key>ru</key>
+    <value>Метка возврата PAGIT</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <mainDataCompositionSchema>Report.МеткаВозвратаPAGIT.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <templates uuid="b61c01ab-97c8-4708-8dd2-07a261e1e84a">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

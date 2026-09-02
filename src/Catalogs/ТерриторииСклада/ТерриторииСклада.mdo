@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="87b028dc-2e6b-47f8-9a92-533e8ac45880">
+  <producedTypes>
+    <objectType typeId="cab0eb88-fb92-406e-a5ae-7351cb5af8a3" valueTypeId="db2945b6-f950-45a3-9937-e9fbeae2aa90"/>
+    <refType typeId="489324bb-635f-4fcf-bc45-8b3b0ecdb8d2" valueTypeId="374135ae-0b80-419d-94a6-3f2150cc9f5c"/>
+    <selectionType typeId="f820a1eb-175e-46bf-8d6f-ef1704ec2a61" valueTypeId="53b2e5a0-679b-4d26-bad9-e44c72273e49"/>
+    <listType typeId="f99b75a8-2687-4b61-89ec-31b8cf6b903b" valueTypeId="62ec280e-33ea-4b3a-9704-a875a7e21c84"/>
+    <managerType typeId="b70d13c4-23da-4108-b846-bc07e6202690" valueTypeId="173d3944-52e8-426c-9f6f-b1df9cf7430b"/>
+  </producedTypes>
+  <name>ТерриторииСклада</name>
+  <synonym>
+    <key>ru</key>
+    <value>Территории склада</value>
+  </synonym>
+  <comment>Территории складского комплекса</comment>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.ТерриторииСклада.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.ТерриторииСклада.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Территория склада</value>
+  </objectPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>Территории склада</value>
+  </listPresentation>
+  <dataHistory>Use</dataHistory>
+  <hierarchical>true</hierarchical>
+  <limitLevelCount>true</limitLevelCount>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>3</codeLength>
+  <descriptionLength>50</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <defaultObjectForm>Catalog.ТерриторииСклада.Form.ФормаЭлемента</defaultObjectForm>
+  <defaultListForm>Catalog.ТерриторииСклада.Form.ФормаСписка</defaultListForm>
+  <defaultChoiceForm>Catalog.ТерриторииСклада.Form.ФормаВыбора</defaultChoiceForm>
+  <attributes uuid="e27fcb0a-b544-49b4-835d-8aaf10f7baaf">
+    <name>Организация</name>
+    <synonym>
+      <key>ru</key>
+      <value>Организация</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Организации</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <indexing>Index</indexing>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <forms uuid="1e149939-7b21-4a4c-a34b-05f3ae4eb55b">
+    <name>ФормаЭлемента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма элемента</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="3ce218fb-1277-49a8-8029-ec8ac38f535a">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="f64ff275-daaa-4c8d-b48e-d67d96b7415e">
+    <name>ФормаВыбора</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма выбора</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:Catalog>

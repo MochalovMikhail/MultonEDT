@@ -1,0 +1,1207 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DataCompositionSchema xmlns="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcscom="http://v8.1c.ru/8.1/data-composition-system/common" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<dataSource>
+		<name>ИсточникДанных1</name>
+		<dataSourceType>Local</dataSourceType>
+	</dataSource>
+	<dataSet xsi:type="DataSetQuery">
+		<name>НаборДанных1</name>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Количество</dataPath>
+			<field>Количество</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ДокументОснование</dataPath>
+			<field>ДокументОснование</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ПользовательСканирования</dataPath>
+			<field>ПользовательСканирования</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ДокументСканирования</dataPath>
+			<field>ДокументСканирования</field>
+			<role>
+				<dcscom:dimension>true</dcscom:dimension>
+			</role>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ГруппаПользователей</dataPath>
+			<field>ГруппаПользователей</field>
+			<role>
+				<dcscom:dimension>true</dcscom:dimension>
+			</role>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ОперацияСклада</dataPath>
+			<field>ОперацияСклада</field>
+			<role>
+				<dcscom:dimension>true</dcscom:dimension>
+			</role>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>UUIDСтрокиДокумента</dataPath>
+			<field>UUIDСтрокиДокумента</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ПаллетнаяЭтикетка</dataPath>
+			<field>ПаллетнаяЭтикетка</field>
+			<role>
+				<dcscom:dimension>true</dcscom:dimension>
+			</role>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ВремяСканирования</dataPath>
+			<field>ВремяСканирования</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>КоличествоКоробок</dataPath>
+			<field>КоличествоКоробок</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Количество коробок</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ВесТовара</dataPath>
+			<field>ВесТовара</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Вес товара</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ДокументСсылка</dataPath>
+			<field>ДокументСсылка</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Документ ссылка</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>КоличествоПаллет</dataPath>
+			<field>КоличествоПаллет</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Количество паллет</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<dataSource>ИсточникДанных1</dataSource>
+		<query>ВЫБРАТЬ
+	СканированиеПаллетныхЭтикеток.ПользовательСканирования КАК ПользовательСканирования,
+	СканированиеПаллетныхЭтикеток.ДокументСканирования КАК ДокументСканирования,
+	СканированиеПаллетныхЭтикеток.ОперацияСклада КАК ОперацияСклада,
+	СканированиеПаллетныхЭтикеток.ПаллетнаяЭтикетка КАК ПаллетнаяЭтикетка,
+	СканированиеПаллетныхЭтикеток.UUIDСтрокиДокумента КАК UUIDСтрокиДокумента,
+	СканированиеПаллетныхЭтикеток.ДокументОснование КАК ДокументОснование,
+	СканированиеПаллетныхЭтикеток.ВремяСканирования КАК ВремяСканирования,
+	СГП.ГруппаПользователей КАК ГруппаПользователей,
+	СканированиеПаллетныхЭтикеток.ДокументДвижения КАК ДокументДвижения
+ПОМЕСТИТЬ ВТ1
+ИЗ
+	РегистрСведений.СканированиеПаллетныхЭтикеток КАК СканированиеПаллетныхЭтикеток
+		ЛЕВОЕ СОЕДИНЕНИЕ (ВЫБРАТЬ
+			МАКСИМУМ(СоставыГруппПользователей.ГруппаПользователей) КАК ГруппаПользователей,
+			СоставыГруппПользователей.Пользователь КАК Пользователь
+		ИЗ
+			РегистрСведений.СоставыГруппПользователей КАК СоставыГруппПользователей
+		ГДЕ
+			СоставыГруппПользователей.ГруппаПользователей ССЫЛКА Справочник.ГруппыПользователей
+		
+		СГРУППИРОВАТЬ ПО
+			СоставыГруппПользователей.Пользователь) КАК СГП
+		ПО СканированиеПаллетныхЭтикеток.ПользовательСканирования = СГП.Пользователь
+ГДЕ
+	СканированиеПаллетныхЭтикеток.ВремяСканирования МЕЖДУ &amp;НачалоПериода И &amp;КонецПериода
+	И СканированиеПаллетныхЭтикеток.ОперацияСклада &lt;&gt; ЗНАЧЕНИЕ(Справочник.ОперацииСклада.ЗагрузкаИзПагит)
+	И СканированиеПаллетныхЭтикеток.ОперацияСклада &lt;&gt; ЗНАЧЕНИЕ(Справочник.ОперацииСклада.СозданиеНовойЭтикетки)
+	И СканированиеПаллетныхЭтикеток.ОперацияСклада &lt;&gt; ЗНАЧЕНИЕ(Справочник.ОперацииСклада.РучнаяКорректировка)
+{ГДЕ
+	(СГП.ГруппаПользователей = &amp;ГруппаПользователей
+			ИЛИ СканированиеПаллетныхЭтикеток.ПользовательСканирования = &amp;ГруппаПользователей),
+	(СканированиеПаллетныхЭтикеток.ОперацияСклада В (&amp;ФильтрОперацийСклада))}
+
+ИНДЕКСИРОВАТЬ ПО
+	UUIDСтрокиДокумента,
+	ДокументДвижения
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	ОтгрузочныйЛистПоТоварамТовары.Количество КАК Количество,
+	ОтгрузочныйЛистПоТоварамТовары.row_id КАК row_id,
+	ОтгрузочныйЛистПоТоварамТовары.Номенклатура КАК Номенклатура,
+	ОтгрузочныйЛистПоТоварамТовары.Ссылка КАК СсылкаОтгрузочныйЛист,
+	ОтгрузочныйЛистПоТоварамТовары.НомерПаллетаСАП КАК НомерПаллетаСАП,
+	ОтгрузочныйЛистПоТоварам.ДокументОснование КАК ИсходящийТрансфер
+ПОМЕСТИТЬ ВТОтгрузочныеЛистИсходная
+ИЗ
+	Документ.ОтгрузочныйЛистПоТоварам.Товары КАК ОтгрузочныйЛистПоТоварамТовары
+		ЛЕВОЕ СОЕДИНЕНИЕ Документ.ОтгрузочныйЛистПоТоварам КАК ОтгрузочныйЛистПоТоварам
+		ПО ОтгрузочныйЛистПоТоварамТовары.Ссылка = ОтгрузочныйЛистПоТоварам.Ссылка
+ГДЕ
+	ОтгрузочныйЛистПоТоварам.Проведен
+	И ОтгрузочныйЛистПоТоварамТовары.Ссылка В
+			(ВЫБРАТЬ
+				ВТ1.ДокументСканирования
+			ИЗ
+				ВТ1)
+
+ИНДЕКСИРОВАТЬ ПО
+	НомерПаллетаСАП,
+	Номенклатура,
+	СсылкаОтгрузочныйЛист
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	СпецификацияРасходаТовары.Номенклатура КАК НоменклатураОЛ,
+	СпецификацияРасходаТовары.Ссылка КАК СсылкаОЛ,
+	СпецификацияРасходаТовары.Количество КАК Количество,
+	СпецификацияРасхода.ДокументОснование КАК ДокументОснование,
+	ВТОтгрузочныеЛистИсходная.СсылкаОтгрузочныйЛист КАК СсылкаОтгрузочныйЛист,
+	ВТОтгрузочныеЛистИсходная.row_id КАК row_id,
+	ВТОтгрузочныеЛистИсходная.Номенклатура КАК НоменклатураСборка
+ПОМЕСТИТЬ ВТРазбивкаСборкиПоТоварам
+ИЗ
+	Документ.СпецификацияРасхода.Товары КАК СпецификацияРасходаТовары
+		ЛЕВОЕ СОЕДИНЕНИЕ Документ.СпецификацияРасхода КАК СпецификацияРасхода
+		ПО СпецификацияРасходаТовары.Ссылка = СпецификацияРасхода.Ссылка
+		ЛЕВОЕ СОЕДИНЕНИЕ ВТОтгрузочныеЛистИсходная КАК ВТОтгрузочныеЛистИсходная
+		ПО (ВТОтгрузочныеЛистИсходная.ИсходящийТрансфер = СпецификацияРасхода.ДокументОснование)
+			И (ВТОтгрузочныеЛистИсходная.НомерПаллетаСАП = СпецификацияРасхода.НомерПаллетаСАП)
+ГДЕ
+	СпецификацияРасхода.Проведен
+	И СпецификацияРасхода.НомерПаллетаСАП В
+			(ВЫБРАТЬ
+				ВТОтгрузочныеЛистИсходная.НомерПаллетаСАП
+			ИЗ
+				ВТОтгрузочныеЛистИсходная)
+	И СпецификацияРасхода.ДокументОснование В
+			(ВЫБРАТЬ
+				ВТОтгрузочныеЛистИсходная.ИсходящийТрансфер
+			ИЗ
+				ВТОтгрузочныеЛистИсходная)
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	СУММА(СпецификацияПриходаТовары.Количество) КАК Количество,
+	СпецификацияПриходаТовары.row_id КАК row_id,
+	СпецификацияПриходаТовары.Номенклатура КАК Номенклатура,
+	СпецификацияПриходаТовары.Ссылка КАК Ссылка
+ПОМЕСТИТЬ ВТТЧДокументов
+ИЗ
+	Документ.СпецификацияПрихода.Товары КАК СпецификацияПриходаТовары
+ГДЕ
+	СпецификацияПриходаТовары.Ссылка В
+			(ВЫБРАТЬ
+				ВТ1.ДокументСканирования
+			ИЗ
+				ВТ1)
+	И НЕ СпецификацияПриходаТовары.Ссылка.РазрешитьВводДокументаДвижение
+	И СпецификацияПриходаТовары.Ссылка.Проведен
+
+СГРУППИРОВАТЬ ПО
+	СпецификацияПриходаТовары.row_id,
+	СпецификацияПриходаТовары.Номенклатура,
+	СпецификацияПриходаТовары.Ссылка
+
+ОБЪЕДИНИТЬ ВСЕ
+
+ВЫБРАТЬ
+	СУММА(СпецификацияПеремещенияТовары.Количество),
+	СпецификацияПеремещенияТовары.row_id,
+	СпецификацияПеремещенияТовары.Номенклатура,
+	СпецификацияПеремещенияТовары.Ссылка
+ИЗ
+	Документ.СпецификацияПеремещения.Товары КАК СпецификацияПеремещенияТовары
+ГДЕ
+	СпецификацияПеремещенияТовары.Ссылка В
+			(ВЫБРАТЬ
+				ВТ1.ДокументСканирования
+			ИЗ
+				ВТ1)
+	И СпецификацияПеремещенияТовары.Ссылка.Проведен
+
+СГРУППИРОВАТЬ ПО
+	СпецификацияПеремещенияТовары.Номенклатура,
+	СпецификацияПеремещенияТовары.Ссылка,
+	СпецификацияПеремещенияТовары.row_id
+
+ОБЪЕДИНИТЬ ВСЕ
+
+ВЫБРАТЬ
+	СУММА(СпецификацияРасходаТовары.Количество),
+	СпецификацияРасходаТовары.row_id,
+	СпецификацияРасходаТовары.Номенклатура,
+	СпецификацияРасходаТовары.Ссылка
+ИЗ
+	Документ.СпецификацияРасхода.Товары КАК СпецификацияРасходаТовары
+ГДЕ
+	СпецификацияРасходаТовары.Ссылка В
+			(ВЫБРАТЬ
+				ВТ1.ДокументСканирования
+			ИЗ
+				ВТ1)
+	И СпецификацияРасходаТовары.Ссылка.Проведен
+
+СГРУППИРОВАТЬ ПО
+	СпецификацияРасходаТовары.Номенклатура,
+	СпецификацияРасходаТовары.row_id,
+	СпецификацияРасходаТовары.Ссылка
+
+ОБЪЕДИНИТЬ ВСЕ
+
+ВЫБРАТЬ
+	СУММА(ВТРазбивкаСборкиПоТоварам.Количество),
+	ВТРазбивкаСборкиПоТоварам.row_id,
+	ВТРазбивкаСборкиПоТоварам.НоменклатураОЛ,
+	ВТРазбивкаСборкиПоТоварам.СсылкаОтгрузочныйЛист
+ИЗ
+	ВТРазбивкаСборкиПоТоварам КАК ВТРазбивкаСборкиПоТоварам
+
+СГРУППИРОВАТЬ ПО
+	ВТРазбивкаСборкиПоТоварам.row_id,
+	ВТРазбивкаСборкиПоТоварам.НоменклатураОЛ,
+	ВТРазбивкаСборкиПоТоварам.СсылкаОтгрузочныйЛист
+
+ОБЪЕДИНИТЬ ВСЕ
+
+ВЫБРАТЬ
+	СУММА(ДвижениеПоСкладу.Количество),
+	ДвижениеПоСкладу.row_id,
+	ДвижениеПоСкладу.Номенклатура,
+	ДвижениеПоСкладу.Ссылка
+ИЗ
+	Документ.ДвижениеПоСкладу КАК ДвижениеПоСкладу
+ГДЕ
+	ДвижениеПоСкладу.Ссылка В
+			(ВЫБРАТЬ
+				ВТ1.ДокументДвижения
+			ИЗ
+				ВТ1)
+	И ДвижениеПоСкладу.Проведен
+
+СГРУППИРОВАТЬ ПО
+	ДвижениеПоСкладу.Ссылка,
+	ДвижениеПоСкладу.row_id,
+	ДвижениеПоСкладу.Номенклатура
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	ВТ1.ПользовательСканирования КАК ПользовательСканирования,
+	ВТ1.ДокументСканирования КАК ДокументСканирования,
+	ВТ1.ОперацияСклада КАК ОперацияСклада,
+	ВТ1.ПаллетнаяЭтикетка КАК ПаллетнаяЭтикетка,
+	ВТ1.UUIDСтрокиДокумента КАК UUIDСтрокиДокумента,
+	ВТ1.ДокументОснование КАК ДокументОснование,
+	ВТ1.ВремяСканирования КАК ВремяСканирования,
+	ВТ1.ГруппаПользователей КАК ГруппаПользователей,
+	ВЫБОР
+		КОГДА ВТТЧДОкДвиж.Ссылка ССЫЛКА Документ.ДвижениеПоСкладу
+			ТОГДА ВТТЧДОкДвиж.Количество
+		ИНАЧЕ ВТТЧДокументов.Количество
+	КОНЕЦ КАК Количество,
+	ВЫБОР
+		КОГДА ВТТЧДОкДвиж.Ссылка ССЫЛКА Документ.ДвижениеПоСкладу
+			ТОГДА ВТТЧДОкДвиж.Номенклатура
+		ИНАЧЕ ВТТЧДокументов.Номенклатура
+	КОНЕЦ КАК Номенклатура,
+	ВЫБОР
+		КОГДА ВТТЧДОкДвиж.Ссылка ССЫЛКА Документ.ДвижениеПоСкладу
+			ТОГДА ВТТЧДОкДвиж.Ссылка
+		ИНАЧЕ ВТТЧДокументов.Ссылка
+	КОНЕЦ КАК ДокументСсылка
+ПОМЕСТИТЬ ВТ2
+ИЗ
+	ВТ1 КАК ВТ1
+		ЛЕВОЕ СОЕДИНЕНИЕ ВТТЧДокументов КАК ВТТЧДокументов
+		ПО ВТ1.UUIDСтрокиДокумента = ВТТЧДокументов.row_id
+			И (НЕ ВТТЧДокументов.Ссылка ССЫЛКА Документ.ДвижениеПоСкладу)
+		ЛЕВОЕ СОЕДИНЕНИЕ ВТТЧДокументов КАК ВТТЧДОкДвиж
+		ПО ВТ1.ДокументДвижения = ВТТЧДОкДвиж.Ссылка
+			И (ВТТЧДОкДвиж.Ссылка ССЫЛКА Документ.ДвижениеПоСкладу)
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	ВТ2.ПользовательСканирования КАК ПользовательСканирования,
+	ВТ2.ДокументСканирования КАК ДокументСканирования,
+	ВТ2.ОперацияСклада КАК ОперацияСклада,
+	ВТ2.ПаллетнаяЭтикетка КАК ПаллетнаяЭтикетка,
+	ВТ2.UUIDСтрокиДокумента КАК UUIDСтрокиДокумента,
+	ВТ2.ДокументОснование КАК ДокументОснование,
+	ВТ2.ВремяСканирования КАК ВремяСканирования,
+	ВТ2.ГруппаПользователей КАК ГруппаПользователей,
+	ВТ2.Количество КАК Количество,
+	ВТ2.Номенклатура КАК Номенклатура,
+	ВТ2.ДокументСсылка КАК ДокументСсылка,
+	СправочникНоменклатура.КоличествоВПаллете КАК КоличествоВПаллете,
+	СправочникНоменклатура.КоличествоВУпаковке КАК КоличествоВУпаковке,
+	ВЫРАЗИТЬ(ВЫБОР
+			КОГДА СправочникНоменклатура.КоличествоВПаллете &gt; 0
+					И ВТ2.Количество &gt; 0
+				ТОГДА ВЫБОР
+						КОГДА ВТ2.Количество &lt; СправочникНоменклатура.КоличествоВПаллете
+							ТОГДА 1
+						ИНАЧЕ ЦЕЛ(ВЫРАЗИТЬ(ЕСТЬNULL(ВТ2.Количество, 0) / СправочникНоменклатура.КоличествоВПаллете - 0.5 КАК ЧИСЛО(15, 0)))
+					КОНЕЦ
+			ИНАЧЕ 0
+		КОНЕЦ КАК ЧИСЛО(15, 0)) КАК КоличествоПаллет,
+	ВЫРАЗИТЬ(ВЫБОР
+			КОГДА СправочникНоменклатура.КоличествоВУпаковке &gt; 0
+					И ВТ2.Количество &gt; 0
+				ТОГДА ВЫБОР
+						КОГДА ВТ2.Количество &lt; СправочникНоменклатура.КоличествоВУпаковке
+							ТОГДА 1
+						ИНАЧЕ ЦЕЛ(ВЫРАЗИТЬ(ЕСТЬNULL(ВТ2.Количество, 0) / СправочникНоменклатура.КоличествоВУпаковке - 0.5 КАК ЧИСЛО(15, 0)))
+					КОНЕЦ
+			ИНАЧЕ 0
+		КОНЕЦ КАК ЧИСЛО(15, 0)) КАК КоличествоКоробок,
+	ВидыЛитражей.Литраж КАК Литраж,
+	ВЫРАЗИТЬ(ЕСТЬNULL(ВидыЛитражей.Литраж, 0) * ВТ2.Количество КАК ЧИСЛО(15, 3)) КАК ВесТовараНетто,
+	СправочникНоменклатура.ВесПаллета КАК ВесПаллета,
+	ВЫРАЗИТЬ(ВЫБОР
+			КОГДА СправочникНоменклатура.КоличествоУпаковокВПаллете &gt; 0
+					И СправочникНоменклатура.ВесПаллета &gt; 0
+				ТОГДА (ЕСТЬNULL(СправочникНоменклатура.ВесПаллета, 0) - &amp;ВесПоддона) / СправочникНоменклатура.КоличествоУпаковокВПаллете
+			ИНАЧЕ 0
+		КОНЕЦ КАК ЧИСЛО(15, 3)) КАК ВесКоробкиБрутто
+ПОМЕСТИТЬ ВТ3
+ИЗ
+	ВТ2 КАК ВТ2
+		ЛЕВОЕ СОЕДИНЕНИЕ Справочник.Номенклатура КАК СправочникНоменклатура
+			ЛЕВОЕ СОЕДИНЕНИЕ Справочник.ВидыЛитражей КАК ВидыЛитражей
+			ПО СправочникНоменклатура.Литраж = ВидыЛитражей.Ссылка
+		ПО ВТ2.Номенклатура = СправочникНоменклатура.Ссылка
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	ВТ3.ПользовательСканирования КАК ПользовательСканирования,
+	ВТ3.ДокументСканирования КАК ДокументСканирования,
+	ВТ3.ОперацияСклада КАК ОперацияСклада,
+	ВТ3.ПаллетнаяЭтикетка КАК ПаллетнаяЭтикетка,
+	ВТ3.UUIDСтрокиДокумента КАК UUIDСтрокиДокумента,
+	ВТ3.ДокументОснование КАК ДокументОснование,
+	ВТ3.ВремяСканирования КАК ВремяСканирования,
+	ВТ3.ГруппаПользователей КАК ГруппаПользователей,
+	ВТ3.Количество КАК Количество,
+	ВТ3.ДокументСсылка КАК ДокументСсылка,
+	ВЫБОР
+		КОГДА ВТ3.ДокументСканирования ССЫЛКА Документ.ОтгрузочныйЛистПоТоварам
+			ТОГДА 1
+		ИНАЧЕ ВТ3.КоличествоПаллет
+	КОНЕЦ КАК КоличествоПаллет,
+	ВТ3.КоличествоКоробок КАК КоличествоКоробок,
+	ВЫРАЗИТЬ(ВЫБОР
+			КОГДА ВТ3.ВесКоробкиБрутто &gt; 0
+				ТОГДА ВТ3.ВесКоробкиБрутто * ВТ3.КоличествоКоробок
+			ИНАЧЕ ВТ3.ВесТовараНетто
+		КОНЕЦ КАК ЧИСЛО(15, 3)) КАК ВесТовара
+ПОМЕСТИТЬ ВТ4
+ИЗ
+	ВТ3 КАК ВТ3
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	ВТ4.ПользовательСканирования КАК ПользовательСканирования,
+	ВТ4.ДокументСканирования КАК ДокументСканирования,
+	ВТ4.ОперацияСклада КАК ОперацияСклада,
+	ВТ4.ПаллетнаяЭтикетка КАК ПаллетнаяЭтикетка,
+	ВТ4.UUIDСтрокиДокумента КАК UUIDСтрокиДокумента,
+	ВТ4.ДокументОснование КАК ДокументОснование,
+	ВТ4.ВремяСканирования КАК ВремяСканирования,
+	ВТ4.ГруппаПользователей КАК ГруппаПользователей,
+	СУММА(ВТ4.Количество) КАК Количество,
+	ВТ4.ДокументСсылка КАК ДокументСсылка,
+	СУММА(ВТ4.КоличествоПаллет) КАК КоличествоПаллет,
+	СУММА(ВТ4.КоличествоКоробок) КАК КоличествоКоробок,
+	СУММА(ВТ4.ВесТовара) КАК ВесТовара
+ИЗ
+	ВТ4 КАК ВТ4
+
+СГРУППИРОВАТЬ ПО
+	ВТ4.ПользовательСканирования,
+	ВТ4.ДокументОснование,
+	ВТ4.UUIDСтрокиДокумента,
+	ВТ4.ОперацияСклада,
+	ВТ4.ДокументСсылка,
+	ВТ4.ГруппаПользователей,
+	ВТ4.ВремяСканирования,
+	ВТ4.ПаллетнаяЭтикетка,
+	ВТ4.ДокументСканирования
+
+УПОРЯДОЧИТЬ ПО
+	ПользовательСканирования,
+	ОперацияСклада,
+	ВремяСканирования</query>
+	</dataSet>
+	<totalField>
+		<dataPath>ВесТовара</dataPath>
+		<expression>Сумма(ВесТовара)</expression>
+		<group>ДокументОснование</group>
+		<group>ОперацияСклада</group>
+		<group>ПользовательСканирования</group>
+		<group>ОбщийИтог</group>
+	</totalField>
+	<totalField>
+		<dataPath>КоличествоКоробок</dataPath>
+		<expression>Сумма(КоличествоКоробок)</expression>
+		<group>ДокументОснование</group>
+		<group>ОперацияСклада</group>
+		<group>ПользовательСканирования</group>
+		<group>ОбщийИтог</group>
+	</totalField>
+	<totalField>
+		<dataPath>КоличествоПаллет</dataPath>
+		<expression>Сумма(КоличествоПаллет)</expression>
+		<group>ДокументОснование</group>
+		<group>ОперацияСклада</group>
+		<group>ПользовательСканирования</group>
+		<group>ОбщийИтог</group>
+	</totalField>
+	<parameter>
+		<name>НачалоПериода</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Начало периода</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:dateTime</v8:Type>
+			<v8:DateQualifiers>
+				<v8:DateFractions>DateTime</v8:DateFractions>
+			</v8:DateQualifiers>
+		</valueType>
+		<value xsi:type="xs:dateTime">0001-01-01T00:00:00</value>
+		<useRestriction>false</useRestriction>
+	</parameter>
+	<parameter>
+		<name>КонецПериода</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Конец периода</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:dateTime</v8:Type>
+			<v8:DateQualifiers>
+				<v8:DateFractions>DateTime</v8:DateFractions>
+			</v8:DateQualifiers>
+		</valueType>
+		<value xsi:type="xs:dateTime">0001-01-01T00:00:00</value>
+		<useRestriction>false</useRestriction>
+	</parameter>
+	<parameter>
+		<name>ГруппаПользователей</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Группа пользователей</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type xmlns:d4p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d4p1:CatalogRef.ВнешниеПользователи</v8:Type>
+			<v8:Type xmlns:d4p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d4p1:CatalogRef.ГруппыВнешнихПользователей</v8:Type>
+			<v8:Type xmlns:d4p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d4p1:CatalogRef.ГруппыПользователей</v8:Type>
+			<v8:Type xmlns:d4p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d4p1:CatalogRef.Пользователи</v8:Type>
+		</valueType>
+		<value xsi:nil="true"/>
+		<useRestriction>false</useRestriction>
+	</parameter>
+	<parameter>
+		<name>ФильтрОперацийСклада</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Фильтр операций склада</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type xmlns:d4p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d4p1:CatalogRef.ОперацииСклада</v8:Type>
+		</valueType>
+		<value xsi:nil="true"/>
+		<useRestriction>false</useRestriction>
+		<valueListAllowed>true</valueListAllowed>
+	</parameter>
+	<parameter>
+		<name>ВесПоддона</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Вес поддона</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:decimal</v8:Type>
+			<v8:NumberQualifiers>
+				<v8:Digits>2</v8:Digits>
+				<v8:FractionDigits>0</v8:FractionDigits>
+				<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+			</v8:NumberQualifiers>
+		</valueType>
+		<value xsi:type="xs:decimal">0</value>
+		<useRestriction>true</useRestriction>
+	</parameter>
+	<settingsVariant>
+		<dcsset:name>СотрудникОперация</dcsset:name>
+		<dcsset:presentation xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Группировка сотрудник-операция</v8:content>
+			</v8:item>
+		</dcsset:presentation>
+		<dcsset:settings xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows">
+			<dcsset:selection>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>СистемныеПоля.НомерПоПорядкуВГруппировке</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ДокументОснование</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ВремяСканирования</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>КоличествоКоробок</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>КоличествоПаллет</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ВесТовара</dcsset:field>
+					<dcsset:lwsTitle>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Вес товара, кг</v8:content>
+						</v8:item>
+					</dcsset:lwsTitle>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ПользовательСканирования</dcsset:field>
+					<dcsset:lwsTitle>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Сотрудник</v8:content>
+						</v8:item>
+					</dcsset:lwsTitle>
+				</dcsset:item>
+				<dcsset:viewMode>Normal</dcsset:viewMode>
+				<dcsset:userSettingID>6c3be7cc-f7b9-4c22-b330-ccc69667b1c8</dcsset:userSettingID>
+			</dcsset:selection>
+			<dcsset:filter>
+				<dcsset:viewMode>Normal</dcsset:viewMode>
+				<dcsset:userSettingID>403f8469-029a-4aa2-b223-ec33af25ac43</dcsset:userSettingID>
+			</dcsset:filter>
+			<dcsset:dataParameters>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>НачалоПериода</dcscor:parameter>
+					<dcscor:value xsi:type="xs:dateTime">0001-01-01T00:00:00</dcscor:value>
+					<dcsset:userSettingID>5d4d1948-3818-41c3-968d-5de9907cb2d6</dcsset:userSettingID>
+					<dcsset:userSettingPresentation xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Начало периода</v8:content>
+						</v8:item>
+					</dcsset:userSettingPresentation>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>КонецПериода</dcscor:parameter>
+					<dcscor:value xsi:type="xs:dateTime">0001-01-01T00:00:00</dcscor:value>
+					<dcsset:userSettingID>fa6a34df-3a64-4bd8-b216-e1c88e069d1e</dcsset:userSettingID>
+					<dcsset:userSettingPresentation xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Конец периода</v8:content>
+						</v8:item>
+					</dcsset:userSettingPresentation>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:use>false</dcscor:use>
+					<dcscor:parameter>ГруппаПользователей</dcscor:parameter>
+					<dcscor:value xsi:nil="true"/>
+					<dcsset:userSettingID>6881ef50-c822-4c75-b011-dab5a124922a</dcsset:userSettingID>
+					<dcsset:userSettingPresentation xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа пользователей</v8:content>
+						</v8:item>
+					</dcsset:userSettingPresentation>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:use>false</dcscor:use>
+					<dcscor:parameter>ФильтрОперацийСклада</dcscor:parameter>
+					<dcscor:value xsi:nil="true"/>
+					<dcsset:userSettingID>dd5f1908-88db-4d55-a3ae-3262c90c7773</dcsset:userSettingID>
+					<dcsset:userSettingPresentation xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Операции склада</v8:content>
+						</v8:item>
+					</dcsset:userSettingPresentation>
+				</dcscor:item>
+			</dcsset:dataParameters>
+			<dcsset:order>
+				<dcsset:viewMode>Normal</dcsset:viewMode>
+				<dcsset:userSettingID>6b4bca29-d0aa-41e5-ac29-42a8ad468789</dcsset:userSettingID>
+			</dcsset:order>
+			<dcsset:conditionalAppearance>
+				<dcsset:viewMode>Normal</dcsset:viewMode>
+				<dcsset:userSettingID>1d9f6c6b-aabc-46b3-8aab-ce5bbf7e4d5c</dcsset:userSettingID>
+			</dcsset:conditionalAppearance>
+			<dcsset:outputParameters>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>МакетОформления</dcscor:parameter>
+					<dcscor:value xsi:type="xs:string">Античный</dcscor:value>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:use>false</dcscor:use>
+					<dcscor:parameter>ВертикальноеРасположениеОбщихИтогов</dcscor:parameter>
+					<dcscor:value xsi:type="dcscor:DataCompositionTotalPlacement">End</dcscor:value>
+				</dcscor:item>
+			</dcsset:outputParameters>
+			<dcsset:item xsi:type="dcsset:StructureItemGroup">
+				<dcsset:groupItems>
+					<dcsset:item xsi:type="dcsset:GroupItemField">
+						<dcsset:field>ПользовательСканирования</dcsset:field>
+						<dcsset:groupType>Hierarchy</dcsset:groupType>
+						<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+						<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+						<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+					</dcsset:item>
+				</dcsset:groupItems>
+				<dcsset:order>
+					<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+				</dcsset:order>
+				<dcsset:selection>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>СистемныеПоля.НомерПоПорядку</dcsset:field>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>КоличествоКоробок</dcsset:field>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>КоличествоПаллет</dcsset:field>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>ВесТовара</dcsset:field>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>ПользовательСканирования</dcsset:field>
+						<dcsset:lwsTitle>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Сотрудник</v8:content>
+							</v8:item>
+						</dcsset:lwsTitle>
+					</dcsset:item>
+				</dcsset:selection>
+				<dcsset:outputParameters>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:use>false</dcscor:use>
+						<dcscor:parameter>МакетОформления</dcscor:parameter>
+						<dcscor:value xsi:type="xs:string">Море</dcscor:value>
+					</dcscor:item>
+				</dcsset:outputParameters>
+				<dcsset:item xsi:type="dcsset:StructureItemGroup">
+					<dcsset:groupItems>
+						<dcsset:item xsi:type="dcsset:GroupItemField">
+							<dcsset:field>ОперацияСклада</dcsset:field>
+							<dcsset:groupType>Items</dcsset:groupType>
+							<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+							<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+							<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+						</dcsset:item>
+					</dcsset:groupItems>
+					<dcsset:order>
+						<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+					</dcsset:order>
+					<dcsset:selection>
+						<dcsset:item xsi:type="dcsset:SelectedItemField">
+							<dcsset:field>СистемныеПоля.НомерПоПорядкуВГруппировке</dcsset:field>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:SelectedItemField">
+							<dcsset:field>ОперацияСклада</dcsset:field>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:SelectedItemField">
+							<dcsset:field>КоличествоКоробок</dcsset:field>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:SelectedItemField">
+							<dcsset:field>КоличествоПаллет</dcsset:field>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:SelectedItemField">
+							<dcsset:field>ВесТовара</dcsset:field>
+						</dcsset:item>
+					</dcsset:selection>
+					<dcsset:item xsi:type="dcsset:StructureItemGroup">
+						<dcsset:order>
+							<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+						</dcsset:order>
+						<dcsset:selection>
+							<dcsset:item xsi:type="dcsset:SelectedItemField">
+								<dcsset:field>СистемныеПоля.НомерПоПорядкуВГруппировке</dcsset:field>
+							</dcsset:item>
+							<dcsset:item xsi:type="dcsset:SelectedItemField">
+								<dcsset:field>ДокументСканирования</dcsset:field>
+							</dcsset:item>
+							<dcsset:item xsi:type="dcsset:SelectedItemField">
+								<dcsset:field>ДокументОснование</dcsset:field>
+								<dcsset:lwsTitle>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Документ</v8:content>
+									</v8:item>
+								</dcsset:lwsTitle>
+							</dcsset:item>
+							<dcsset:item xsi:type="dcsset:SelectedItemField">
+								<dcsset:field>ВремяСканирования</dcsset:field>
+								<dcsset:lwsTitle>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Дата/время сборки</v8:content>
+									</v8:item>
+								</dcsset:lwsTitle>
+							</dcsset:item>
+							<dcsset:item xsi:type="dcsset:SelectedItemField">
+								<dcsset:field>КоличествоКоробок</dcsset:field>
+							</dcsset:item>
+							<dcsset:item xsi:type="dcsset:SelectedItemField">
+								<dcsset:field>КоличествоПаллет</dcsset:field>
+							</dcsset:item>
+							<dcsset:item xsi:type="dcsset:SelectedItemField">
+								<dcsset:field>ВесТовара</dcsset:field>
+								<dcsset:lwsTitle>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Вес товара, кг</v8:content>
+									</v8:item>
+								</dcsset:lwsTitle>
+							</dcsset:item>
+						</dcsset:selection>
+					</dcsset:item>
+				</dcsset:item>
+			</dcsset:item>
+			<dcsset:itemsViewMode>Normal</dcsset:itemsViewMode>
+			<dcsset:itemsUserSettingID>dd351f6b-63a2-4050-b064-5dd977955200</dcsset:itemsUserSettingID>
+		</dcsset:settings>
+	</settingsVariant>
+	<settingsVariant>
+		<dcsset:name>ПолнаяТаблицаВсеДокументы</dcsset:name>
+		<dcsset:presentation xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Полная таблица без группировки</v8:content>
+			</v8:item>
+		</dcsset:presentation>
+		<dcsset:settings xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows">
+			<dcsset:selection>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>СистемныеПоля.НомерПоПорядкуВГруппировке</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ДокументОснование</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ВремяСканирования</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>КоличествоКоробок</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>КоличествоПаллет</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ВесТовара</dcsset:field>
+					<dcsset:lwsTitle>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Вес товара, кг</v8:content>
+						</v8:item>
+					</dcsset:lwsTitle>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ПользовательСканирования</dcsset:field>
+					<dcsset:lwsTitle>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Сотрудник</v8:content>
+						</v8:item>
+					</dcsset:lwsTitle>
+				</dcsset:item>
+				<dcsset:viewMode>Normal</dcsset:viewMode>
+				<dcsset:userSettingID>6c3be7cc-f7b9-4c22-b330-ccc69667b1c8</dcsset:userSettingID>
+			</dcsset:selection>
+			<dcsset:filter>
+				<dcsset:viewMode>Normal</dcsset:viewMode>
+				<dcsset:userSettingID>403f8469-029a-4aa2-b223-ec33af25ac43</dcsset:userSettingID>
+			</dcsset:filter>
+			<dcsset:dataParameters>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>НачалоПериода</dcscor:parameter>
+					<dcscor:value xsi:type="xs:dateTime">0001-01-01T00:00:00</dcscor:value>
+					<dcsset:userSettingID>5d4d1948-3818-41c3-968d-5de9907cb2d6</dcsset:userSettingID>
+					<dcsset:userSettingPresentation xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Начало периода</v8:content>
+						</v8:item>
+					</dcsset:userSettingPresentation>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>КонецПериода</dcscor:parameter>
+					<dcscor:value xsi:type="xs:dateTime">0001-01-01T00:00:00</dcscor:value>
+					<dcsset:userSettingID>fa6a34df-3a64-4bd8-b216-e1c88e069d1e</dcsset:userSettingID>
+					<dcsset:userSettingPresentation xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Конец периода</v8:content>
+						</v8:item>
+					</dcsset:userSettingPresentation>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:use>false</dcscor:use>
+					<dcscor:parameter>ГруппаПользователей</dcscor:parameter>
+					<dcscor:value xsi:nil="true"/>
+					<dcsset:userSettingID>6881ef50-c822-4c75-b011-dab5a124922a</dcsset:userSettingID>
+					<dcsset:userSettingPresentation xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа пользователей</v8:content>
+						</v8:item>
+					</dcsset:userSettingPresentation>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:use>false</dcscor:use>
+					<dcscor:parameter>ФильтрОперацийСклада</dcscor:parameter>
+					<dcscor:value xsi:nil="true"/>
+					<dcsset:userSettingID>dd5f1908-88db-4d55-a3ae-3262c90c7773</dcsset:userSettingID>
+					<dcsset:userSettingPresentation xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Операции склада</v8:content>
+						</v8:item>
+					</dcsset:userSettingPresentation>
+				</dcscor:item>
+			</dcsset:dataParameters>
+			<dcsset:order>
+				<dcsset:item xsi:type="dcsset:OrderItemField">
+					<dcsset:field>ПользовательСканирования</dcsset:field>
+					<dcsset:orderType>Asc</dcsset:orderType>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:OrderItemField">
+					<dcsset:field>ОперацияСклада</dcsset:field>
+					<dcsset:orderType>Asc</dcsset:orderType>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:OrderItemField">
+					<dcsset:field>ДокументОснование</dcsset:field>
+					<dcsset:orderType>Asc</dcsset:orderType>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:OrderItemField">
+					<dcsset:field>ДокументСканирования</dcsset:field>
+					<dcsset:orderType>Asc</dcsset:orderType>
+				</dcsset:item>
+				<dcsset:viewMode>Normal</dcsset:viewMode>
+				<dcsset:userSettingID>6b4bca29-d0aa-41e5-ac29-42a8ad468789</dcsset:userSettingID>
+			</dcsset:order>
+			<dcsset:conditionalAppearance>
+				<dcsset:viewMode>Normal</dcsset:viewMode>
+				<dcsset:userSettingID>1d9f6c6b-aabc-46b3-8aab-ce5bbf7e4d5c</dcsset:userSettingID>
+			</dcsset:conditionalAppearance>
+			<dcsset:outputParameters>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>МакетОформления</dcscor:parameter>
+					<dcscor:value xsi:type="xs:string">Античный</dcscor:value>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:use>false</dcscor:use>
+					<dcscor:parameter>ВертикальноеРасположениеОбщихИтогов</dcscor:parameter>
+					<dcscor:value xsi:type="dcscor:DataCompositionTotalPlacement">End</dcscor:value>
+				</dcscor:item>
+			</dcsset:outputParameters>
+			<dcsset:item xsi:type="dcsset:StructureItemGroup">
+				<dcsset:selection>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>СистемныеПоля.НомерПоПорядку</dcsset:field>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>ПользовательСканирования</dcsset:field>
+						<dcsset:lwsTitle>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Сотрудник</v8:content>
+							</v8:item>
+						</dcsset:lwsTitle>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>ОперацияСклада</dcsset:field>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>ДокументСканирования</dcsset:field>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>ДокументОснование</dcsset:field>
+						<dcsset:lwsTitle>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Документ-основание</v8:content>
+							</v8:item>
+						</dcsset:lwsTitle>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>ВремяСканирования</dcsset:field>
+						<dcsset:lwsTitle>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Дата/время сборки</v8:content>
+							</v8:item>
+						</dcsset:lwsTitle>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>КоличествоКоробок</dcsset:field>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>КоличествоПаллет</dcsset:field>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>ВесТовара</dcsset:field>
+						<dcsset:lwsTitle>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Вес товара, кг</v8:content>
+							</v8:item>
+						</dcsset:lwsTitle>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>ПаллетнаяЭтикетка</dcsset:field>
+					</dcsset:item>
+				</dcsset:selection>
+			</dcsset:item>
+			<dcsset:itemsViewMode>Normal</dcsset:itemsViewMode>
+			<dcsset:itemsUserSettingID>dd351f6b-63a2-4050-b064-5dd977955200</dcsset:itemsUserSettingID>
+		</dcsset:settings>
+	</settingsVariant>
+	<settingsVariant>
+		<dcsset:name>ПлоскаяТаблицаСотрудники</dcsset:name>
+		<dcsset:presentation xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Только сотрудники по операциям</v8:content>
+			</v8:item>
+		</dcsset:presentation>
+		<dcsset:settings xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows">
+			<dcsset:selection>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>СистемныеПоля.НомерПоПорядку</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ДокументОснование</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ВремяСканирования</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>КоличествоКоробок</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>КоличествоПаллет</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ВесТовара</dcsset:field>
+					<dcsset:lwsTitle>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Вес товара, кг</v8:content>
+						</v8:item>
+					</dcsset:lwsTitle>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ПользовательСканирования</dcsset:field>
+				</dcsset:item>
+				<dcsset:viewMode>Normal</dcsset:viewMode>
+				<dcsset:userSettingID>6c3be7cc-f7b9-4c22-b330-ccc69667b1c8</dcsset:userSettingID>
+			</dcsset:selection>
+			<dcsset:filter>
+				<dcsset:viewMode>Normal</dcsset:viewMode>
+				<dcsset:userSettingID>403f8469-029a-4aa2-b223-ec33af25ac43</dcsset:userSettingID>
+			</dcsset:filter>
+			<dcsset:dataParameters>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>НачалоПериода</dcscor:parameter>
+					<dcscor:value xsi:type="xs:dateTime">0001-01-01T00:00:00</dcscor:value>
+					<dcsset:userSettingID>5d4d1948-3818-41c3-968d-5de9907cb2d6</dcsset:userSettingID>
+					<dcsset:userSettingPresentation xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Начало периода</v8:content>
+						</v8:item>
+					</dcsset:userSettingPresentation>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>КонецПериода</dcscor:parameter>
+					<dcscor:value xsi:type="xs:dateTime">0001-01-01T00:00:00</dcscor:value>
+					<dcsset:userSettingID>fa6a34df-3a64-4bd8-b216-e1c88e069d1e</dcsset:userSettingID>
+					<dcsset:userSettingPresentation xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Конец периода</v8:content>
+						</v8:item>
+					</dcsset:userSettingPresentation>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:use>false</dcscor:use>
+					<dcscor:parameter>ГруппаПользователей</dcscor:parameter>
+					<dcscor:value xsi:nil="true"/>
+					<dcsset:userSettingID>6881ef50-c822-4c75-b011-dab5a124922a</dcsset:userSettingID>
+					<dcsset:userSettingPresentation xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа пользователей</v8:content>
+						</v8:item>
+					</dcsset:userSettingPresentation>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:use>false</dcscor:use>
+					<dcscor:parameter>ФильтрОперацийСклада</dcscor:parameter>
+					<dcscor:value xsi:nil="true"/>
+					<dcsset:userSettingID>dd5f1908-88db-4d55-a3ae-3262c90c7773</dcsset:userSettingID>
+					<dcsset:userSettingPresentation xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Операции склада</v8:content>
+						</v8:item>
+					</dcsset:userSettingPresentation>
+				</dcscor:item>
+			</dcsset:dataParameters>
+			<dcsset:order>
+				<dcsset:viewMode>Normal</dcsset:viewMode>
+				<dcsset:userSettingID>6b4bca29-d0aa-41e5-ac29-42a8ad468789</dcsset:userSettingID>
+			</dcsset:order>
+			<dcsset:conditionalAppearance>
+				<dcsset:viewMode>Normal</dcsset:viewMode>
+				<dcsset:userSettingID>1d9f6c6b-aabc-46b3-8aab-ce5bbf7e4d5c</dcsset:userSettingID>
+			</dcsset:conditionalAppearance>
+			<dcsset:outputParameters>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>МакетОформления</dcscor:parameter>
+					<dcscor:value xsi:type="xs:string">Античный</dcscor:value>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:use>false</dcscor:use>
+					<dcscor:parameter>ВертикальноеРасположениеОбщихИтогов</dcscor:parameter>
+					<dcscor:value xsi:type="dcscor:DataCompositionTotalPlacement">End</dcscor:value>
+				</dcscor:item>
+			</dcsset:outputParameters>
+			<dcsset:item xsi:type="dcsset:StructureItemGroup">
+				<dcsset:groupItems>
+					<dcsset:item xsi:type="dcsset:GroupItemField">
+						<dcsset:field>ПользовательСканирования</dcsset:field>
+						<dcsset:groupType>Items</dcsset:groupType>
+						<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+						<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+						<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:GroupItemField">
+						<dcsset:field>ОперацияСклада</dcsset:field>
+						<dcsset:groupType>Items</dcsset:groupType>
+						<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+						<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+						<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+					</dcsset:item>
+				</dcsset:groupItems>
+				<dcsset:filter>
+					<dcsset:viewMode>Normal</dcsset:viewMode>
+				</dcsset:filter>
+				<dcsset:order>
+					<dcsset:item xsi:type="dcsset:OrderItemField">
+						<dcsset:field>ПользовательСканирования</dcsset:field>
+						<dcsset:orderType>Asc</dcsset:orderType>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:OrderItemField">
+						<dcsset:field>ОперацияСклада</dcsset:field>
+						<dcsset:orderType>Asc</dcsset:orderType>
+					</dcsset:item>
+					<dcsset:viewMode>Normal</dcsset:viewMode>
+				</dcsset:order>
+				<dcsset:selection>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>СистемныеПоля.НомерПоПорядку</dcsset:field>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>ПользовательСканирования</dcsset:field>
+						<dcsset:lwsTitle>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Сотрудник</v8:content>
+							</v8:item>
+						</dcsset:lwsTitle>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>ОперацияСклада</dcsset:field>
+						<dcsset:lwsTitle>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Операция склада</v8:content>
+							</v8:item>
+						</dcsset:lwsTitle>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>КоличествоКоробок</dcsset:field>
+						<dcsset:lwsTitle>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Количество коробок</v8:content>
+							</v8:item>
+						</dcsset:lwsTitle>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>КоличествоПаллет</dcsset:field>
+						<dcsset:lwsTitle>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Количество паллет</v8:content>
+							</v8:item>
+						</dcsset:lwsTitle>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>ВесТовара</dcsset:field>
+						<dcsset:lwsTitle>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Вес товара, кг</v8:content>
+							</v8:item>
+						</dcsset:lwsTitle>
+					</dcsset:item>
+					<dcsset:viewMode>Normal</dcsset:viewMode>
+				</dcsset:selection>
+				<dcsset:conditionalAppearance>
+					<dcsset:viewMode>Normal</dcsset:viewMode>
+				</dcsset:conditionalAppearance>
+				<dcsset:outputParameters>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:use>false</dcscor:use>
+						<dcscor:parameter>МакетОформления</dcscor:parameter>
+						<dcscor:value xsi:type="xs:string">Море</dcscor:value>
+					</dcscor:item>
+				</dcsset:outputParameters>
+				<dcsset:viewMode>Normal</dcsset:viewMode>
+				<dcsset:itemsViewMode>Normal</dcsset:itemsViewMode>
+			</dcsset:item>
+			<dcsset:itemsViewMode>Normal</dcsset:itemsViewMode>
+			<dcsset:itemsUserSettingID>dd351f6b-63a2-4050-b064-5dd977955200</dcsset:itemsUserSettingID>
+		</dcsset:settings>
+	</settingsVariant>
+</DataCompositionSchema>

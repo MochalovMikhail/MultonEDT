@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="3b3527c8-0911-440c-b229-57c089c7f3d0">
+  <producedTypes>
+    <objectType typeId="ec29c417-7352-4062-9063-3f755f2b6adf" valueTypeId="54ff72a3-b0c9-48b4-917f-7a11e018618e"/>
+    <managerType typeId="fb742696-64cd-403f-a742-83eb29e0136c" valueTypeId="8823a856-f9a7-4cb5-8cff-30ddc5382039"/>
+  </producedTypes>
+  <name>СличительнаяВедомость</name>
+  <synonym>
+    <key>ru</key>
+    <value>Сличительная ведомость</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <mainDataCompositionSchema>Report.СличительнаяВедомость.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <templates uuid="73537b5a-3a89-4880-b2b6-f8ff11015ea8">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4422598b-f5f4-4c9e-a324-f28e3870cc0d">
+  <producedTypes>
+    <refType typeId="7805b30c-17d1-4d8b-afaf-7c430578e7cb" valueTypeId="3d3bd56d-eb4d-4ded-bd3f-0b2f3152bec8"/>
+    <listType typeId="e88dddcb-4903-4c70-a6b0-9e949f2bf075" valueTypeId="12fa0aaa-ad31-45d6-8139-a75dc9acad42"/>
+    <managerType typeId="d6ea1267-c717-45a8-8fe8-2a422eae4b69" valueTypeId="9f506df1-58f3-4024-8ea5-a0a471051f2c"/>
+  </producedTypes>
+  <name>PickingResultMessages</name>
+  <synonym>
+    <key>ru</key>
+    <value>Picking result messages</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="d9bf4af3-c52d-4395-aa55-84e894e4df41">
+    <name>WITHDRAWAL</name>
+    <synonym>
+      <key>ru</key>
+      <value>WITHDRAWAL</value>
+    </synonym>
+    <comment>WITHDRAWAL</comment>
+  </enumValues>
+  <enumValues uuid="e8be0bcb-07ef-423e-853b-87c72a2221f8">
+    <name>SHIPMENT</name>
+    <synonym>
+      <key>ru</key>
+      <value>SHIPMENT</value>
+    </synonym>
+    <comment>SHIPMENT</comment>
+  </enumValues>
+</mdclass:Enum>

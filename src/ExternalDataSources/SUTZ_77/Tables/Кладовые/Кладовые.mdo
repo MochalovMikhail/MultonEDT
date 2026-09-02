@@ -1,0 +1,471 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Table xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="04d3e75c-60c3-4733-b34b-49cd09e1ab0a">
+  <producedTypes>
+    <refType typeId="500445d1-d693-46ef-873e-2cb4ad22bcfa" valueTypeId="2469d2df-3e08-4946-ac57-b556a2cf94be"/>
+    <listType typeId="e6aa89ad-8cbb-430d-b17a-8e9c6b69d220" valueTypeId="7a4b4359-1368-45d3-a2ba-533696b45d30"/>
+    <objectType typeId="4df93d16-bf28-41b4-84b3-0ca2fce5dbdb" valueTypeId="48da8574-68ed-4ed1-942e-ad41e92235b9"/>
+    <managerType typeId="9520fc93-a132-405b-a99a-1af029a81250" valueTypeId="616e8943-96fa-428f-9791-95def861fa90"/>
+    <recordManagerType typeId="ac9746a1-7a4c-4119-ba98-5e5f1f797f2a" valueTypeId="99bad1f8-c2ff-4bcf-a772-7ea891ea5cc4"/>
+    <recordSetType typeId="a4b01491-ede5-4a9c-b4af-a1a1d59bb047" valueTypeId="52c28003-eaf9-4746-aec9-9f6ea5c9dbc7"/>
+    <recordType typeId="39728522-1288-4bea-9695-00f72a29a077" valueTypeId="c64b850c-db63-4dc1-a838-7984588e3207"/>
+    <recordKeyType typeId="0d58caf3-83fc-48b0-becf-829f18df0281" valueTypeId="e4083378-b1dc-49d3-afba-8b75ec2c618a"/>
+  </producedTypes>
+  <name>Кладовые</name>
+  <parentDataSource>ExternalDataSource.SUTZ_77</parentDataSource>
+  <nameInDataSource>dbo.SC525</nameInDataSource>
+  <keyFields>ExternalDataSource.SUTZ_77.Table.Кладовые.Field.ROW_ID</keyFields>
+  <unfilledParentValue xsi:type="core:UndefinedValue"/>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>ExternalDataSource.SUTZ_77.Table.Кладовые.Field.ROW_ID</inputByString>
+  <defaultObjectForm>ExternalDataSource.SUTZ_77.Table.Кладовые.Form.ФормаОбъекта</defaultObjectForm>
+  <defaultListForm>ExternalDataSource.SUTZ_77.Table.Кладовые.Form.ФормаСписка</defaultListForm>
+  <defaultChoiceForm>ExternalDataSource.SUTZ_77.Table.Кладовые.Form.ФормаВыбора</defaultChoiceForm>
+  <editType>InDialog</editType>
+  <tableFields uuid="b07ff124-95f0-4979-8d4a-bf7c0a71d1dc">
+    <name>ROW_ID</name>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:NumberValue">
+      <value>0</value>
+    </fillValue>
+    <nameInDataSource>ROW_ID</nameInDataSource>
+  </tableFields>
+  <tableFields uuid="6e89b93c-e78c-42d8-ba2e-46555125c89e">
+    <name>ID</name>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>9</length>
+        <fixed>true</fixed>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <nameInDataSource>ID</nameInDataSource>
+  </tableFields>
+  <tableFields uuid="3c9dd57f-bbb0-45a4-8e38-17ea483f2c3c">
+    <name>PARENTID</name>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>9</length>
+        <fixed>true</fixed>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <nameInDataSource>PARENTID</nameInDataSource>
+  </tableFields>
+  <tableFields uuid="bd4894c9-9b7e-4a28-87e4-d9851b34f02c">
+    <name>CODE</name>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>2</length>
+        <fixed>true</fixed>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue">
+      <value>  </value>
+    </fillValue>
+    <nameInDataSource>CODE</nameInDataSource>
+  </tableFields>
+  <tableFields uuid="0861469b-e8a1-4934-9540-ba9deb0351bd">
+    <name>DESCR</name>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>60</length>
+        <fixed>true</fixed>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <nameInDataSource>DESCR</nameInDataSource>
+  </tableFields>
+  <tableFields uuid="bc0e3593-ddc5-466b-8c00-d72ac9acf68b">
+    <name>ISFOLDER</name>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>3</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:NumberValue">
+      <value>0</value>
+    </fillValue>
+    <nameInDataSource>ISFOLDER</nameInDataSource>
+  </tableFields>
+  <tableFields uuid="192c3abe-f1cb-4203-927b-1be03f700bdd">
+    <name>ISMARK</name>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:BooleanValue"/>
+    <nameInDataSource>ISMARK</nameInDataSource>
+  </tableFields>
+  <tableFields uuid="997493a9-644c-4a49-bceb-90405aac5330">
+    <name>VERSTAMP</name>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:NumberValue">
+      <value>0</value>
+    </fillValue>
+    <nameInDataSource>VERSTAMP</nameInDataSource>
+  </tableFields>
+  <tableFields uuid="67fefba2-4f64-4bc3-88d8-b0db8f404942">
+    <name>ЗначКладовой</name>
+    <synonym>
+      <key>ru</key>
+      <value>Знач кладовой</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>9</length>
+        <fixed>true</fixed>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue">
+      <value>         </value>
+    </fillValue>
+    <nameInDataSource>SP520</nameInDataSource>
+  </tableFields>
+  <tableFields uuid="f29cf1f6-d45b-4f9d-a9a6-a67705806dee">
+    <name>ТипГруппировки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Тип группировки</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>9</length>
+        <fixed>true</fixed>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue">
+      <value>         </value>
+    </fillValue>
+    <nameInDataSource>SP521</nameInDataSource>
+  </tableFields>
+  <tableFields uuid="b68e4419-d42f-466e-bda5-3000571d7ba9">
+    <name>ЕстьГруппа</name>
+    <synonym>
+      <key>ru</key>
+      <value>Есть группа</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <nameInDataSource>SP522</nameInDataSource>
+  </tableFields>
+  <tableFields uuid="b27e9636-a0fe-41d0-937b-eeed380971fa">
+    <name>ТипЯчеекКладовой</name>
+    <synonym>
+      <key>ru</key>
+      <value>Тип ячеек кладовой</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>9</length>
+        <fixed>true</fixed>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue">
+      <value>         </value>
+    </fillValue>
+    <nameInDataSource>SP1535</nameInDataSource>
+  </tableFields>
+  <tableFields uuid="a767506d-6b0b-45dd-a98c-d9e19363bd04">
+    <name>ПризнакДляЛогистики</name>
+    <synonym>
+      <key>ru</key>
+      <value>Признак для логистики</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>20</length>
+        <fixed>true</fixed>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue">
+      <value>                    </value>
+    </fillValue>
+    <nameInDataSource>SP1672</nameInDataSource>
+  </tableFields>
+  <tableFields uuid="387372d8-1520-4563-81c2-b5eadaca5667">
+    <name>ОтклКонтрольСрока</name>
+    <synonym>
+      <key>ru</key>
+      <value>Откл контроль срока</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>9</length>
+        <fixed>true</fixed>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue">
+      <value>         </value>
+    </fillValue>
+    <nameInDataSource>SP2140</nameInDataSource>
+  </tableFields>
+  <tableFields uuid="443d20ec-61fc-4e4b-940a-afbdeaf21b8b">
+    <name>НеполныеПаллеты</name>
+    <synonym>
+      <key>ru</key>
+      <value>Неполные паллеты</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>9</length>
+        <fixed>true</fixed>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue">
+      <value>         </value>
+    </fillValue>
+    <nameInDataSource>SP2486</nameInDataSource>
+  </tableFields>
+  <tableFields uuid="36c86013-2310-444f-8d54-4cd29f869da7">
+    <name>SP2522</name>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>9</length>
+        <fixed>true</fixed>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <nameInDataSource>SP2522</nameInDataSource>
+  </tableFields>
+  <tableFields uuid="4a961917-704e-451e-9acd-a24629357baf">
+    <name>Подкод</name>
+    <synonym>
+      <key>ru</key>
+      <value>Подкод</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>9</length>
+        <fixed>true</fixed>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue">
+      <value>         </value>
+    </fillValue>
+    <nameInDataSource>SP2599</nameInDataSource>
+  </tableFields>
+  <tableFields uuid="6af74ff7-c484-4a97-9059-c37bf236b2e5">
+    <name>ТерриторияСклада</name>
+    <synonym>
+      <key>ru</key>
+      <value>Территория склада</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>9</length>
+        <fixed>true</fixed>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue">
+      <value>         </value>
+    </fillValue>
+    <nameInDataSource>SP2627</nameInDataSource>
+  </tableFields>
+  <tableFields uuid="492af1fa-9805-4c83-be0c-2a412c887445">
+    <name>НеУчитЭтажСтеллажа</name>
+    <synonym>
+      <key>ru</key>
+      <value>Не учит этаж стеллажа</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>1</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:NumberValue">
+      <value>0</value>
+    </fillValue>
+    <nameInDataSource>SP2628</nameInDataSource>
+  </tableFields>
+  <tableFields uuid="71e3324f-2ad7-4719-b954-e6870c10c319">
+    <name>ВидКарантина</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вид карантина</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>9</length>
+        <fixed>true</fixed>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue">
+      <value>         </value>
+    </fillValue>
+    <nameInDataSource>SP2905</nameInDataSource>
+  </tableFields>
+  <tableFields uuid="8ae2bfda-5b95-4408-8063-c45ecdd16f30">
+    <name>УчетSSCCКодовВTotalStock</name>
+    <synonym>
+      <key>ru</key>
+      <value>Учет SSCCКодов в total stock</value>
+    </synonym>
+    <comment>Учитывать SSCC коды при формировании total stock(SAP W2)</comment>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>9</length>
+        <fixed>true</fixed>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue">
+      <value>         </value>
+    </fillValue>
+    <nameInDataSource>SP2906</nameInDataSource>
+  </tableFields>
+  <tableFields uuid="99ca27c9-7b54-4f04-af3b-ae550cbb3c59">
+    <name>КладоваяУголки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Кладовая уголки</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>9</length>
+        <fixed>true</fixed>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue">
+      <value>         </value>
+    </fillValue>
+    <nameInDataSource>SP3197</nameInDataSource>
+  </tableFields>
+  <tableFields uuid="e14f6765-59da-4c1e-be41-4a5c8fb28df2">
+    <name>КладоваяОтгрузкиПол</name>
+    <synonym>
+      <key>ru</key>
+      <value>Кладовая отгрузки пол</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>9</length>
+        <fixed>true</fixed>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue">
+      <value>         </value>
+    </fillValue>
+    <nameInDataSource>SP3246</nameInDataSource>
+  </tableFields>
+  <tableFields uuid="45fdb67f-c52c-4259-b480-12c5239d8d46">
+    <name>ПроцентОстаточногоСрокаГодностиДляПополнения</name>
+    <synonym>
+      <key>ru</key>
+      <value>Процент остаточного срока годности для пополнения</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>2</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:NumberValue">
+      <value>0</value>
+    </fillValue>
+    <nameInDataSource>SP3558</nameInDataSource>
+  </tableFields>
+  <forms uuid="9943d37d-1f35-4d8c-8b55-3ba06705a6cc">
+    <name>ФормаОбъекта</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма объекта</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="53aa2734-1568-4edd-99f2-a668af30de81">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="f330109d-e583-4182-a363-1bcd6f367467">
+    <name>ФормаВыбора</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма выбора</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:Table>

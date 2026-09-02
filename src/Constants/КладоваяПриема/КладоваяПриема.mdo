@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d826a0a4-8962-4a63-8dfd-71ed342873d4">
+  <producedTypes>
+    <managerType typeId="213d56af-e3df-483a-a845-f422545cc0bc" valueTypeId="c1aba11f-a5b7-48ec-803b-5491c60d4a2c"/>
+    <valueManagerType typeId="6bfb36ad-d3de-4c81-b41d-120243e06543" valueTypeId="99a12ba3-aafa-4eb8-a78d-486fef75d1c9"/>
+    <valueKeyType typeId="d184f190-602f-5f3f-b787-26f29c551ae4" valueTypeId="b46a5b5e-5084-55c9-b71e-edb273991c11"/>
+  </producedTypes>
+  <name>КладоваяПриема</name>
+  <synonym>
+    <key>ru</key>
+    <value>Кладовая приема</value>
+  </synonym>
+  <type>
+    <types>CatalogRef.Кладовые</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

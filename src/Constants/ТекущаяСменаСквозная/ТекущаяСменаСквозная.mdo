@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="72e94f0e-621a-464c-9dc3-60d491b890b3">
+  <producedTypes>
+    <managerType typeId="a849a90c-00a0-438b-950a-9454edb1fd97" valueTypeId="bd29fb27-6e3a-4d15-9d71-ffbd945d0f49"/>
+    <valueManagerType typeId="677be5d6-7bc5-4425-8a9e-6e168aa912f7" valueTypeId="c7eadab7-d36e-42d1-b8c5-c0baba1c6310"/>
+    <valueKeyType typeId="c8306111-78a0-40d9-aef9-9d57c37b6311" valueTypeId="89ff6eae-8346-4e35-8ede-71c5538d460d"/>
+  </producedTypes>
+  <name>ТекущаяСменаСквозная</name>
+  <synonym>
+    <key>ru</key>
+    <value>Текущая смена сквозная</value>
+  </synonym>
+  <type>
+    <types>CatalogRef.СменыПоПериодам</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="3332815d-e096-4e4c-b4d0-811faf0940ac">
+  <producedTypes>
+    <refType typeId="b9e0ac44-fc1b-4ff2-8389-56356e594fe7" valueTypeId="0622f16d-58f1-468e-a08c-4a2025819f17"/>
+    <listType typeId="c5625391-ff74-4d2a-991e-c189517ba2da" valueTypeId="bba34593-141e-48cc-a8be-3d58a3a04dc5"/>
+    <managerType typeId="2b3b070c-cc5e-42da-92be-0a0b31a9b567" valueTypeId="48f68c0c-97f3-408e-8071-9f6f484af22f"/>
+  </producedTypes>
+  <name>ВидНедостачи</name>
+  <synonym>
+    <key>ru</key>
+    <value>Вид недостачи</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="012d16ef-91d7-46e2-ab07-8819bb715f9a">
+    <name>Недостача</name>
+    <synonym>
+      <key>ru</key>
+      <value>Недостача</value>
+    </synonym>
+    <comment>Недостача товара</comment>
+  </enumValues>
+  <enumValues uuid="9b87210f-cd0b-4a68-82e7-b3013dc09d60">
+    <name>Излишки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Излишки</value>
+    </synonym>
+    <comment>Излишки товара</comment>
+  </enumValues>
+</mdclass:Enum>

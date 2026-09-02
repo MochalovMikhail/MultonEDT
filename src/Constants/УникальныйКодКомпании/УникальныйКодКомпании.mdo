@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="24a52ed2-770c-4da9-935f-6577ed9162c7">
+  <producedTypes>
+    <managerType typeId="1e4c6a2b-eafb-4a5a-856f-e2fdaa320e3d" valueTypeId="e34bb876-25b3-4d0b-a3fd-b9573d5003b8"/>
+    <valueManagerType typeId="b981b049-1a1f-467e-b75c-273bd25a314f" valueTypeId="59c29a42-ad94-43c5-afdc-3515d49337a5"/>
+    <valueKeyType typeId="dcb640ff-7cff-50ad-ac5b-13c90e6fdfc4" valueTypeId="584d584a-0525-54e8-9139-7bdc63f834bb"/>
+  </producedTypes>
+  <name>УникальныйКодКомпании</name>
+  <synonym>
+    <key>ru</key>
+    <value>Уникальный код компании</value>
+  </synonym>
+  <type>
+    <types>String</types>
+    <stringQualifiers>
+      <length>9</length>
+      <fixed>true</fixed>
+    </stringQualifiers>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

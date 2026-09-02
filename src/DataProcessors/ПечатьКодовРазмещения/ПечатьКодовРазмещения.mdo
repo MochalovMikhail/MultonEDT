@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="5e6ea399-1e2f-49c0-bf32-1aa2400c8489">
+  <producedTypes>
+    <objectType typeId="fd5e6fab-0903-4b78-a025-b7e4dfc30958" valueTypeId="ad8bb104-39ff-437b-933f-8d6a9f1caa0b"/>
+    <managerType typeId="340bfee5-95cc-45b6-9e59-411a155799f7" valueTypeId="e31c3934-caf7-4c2c-b4b6-c5ab471a7a13"/>
+  </producedTypes>
+  <name>ПечатьКодовРазмещения</name>
+  <synonym>
+    <key>ru</key>
+    <value>Печать кодов размещения</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>DataProcessor.ПечатьКодовРазмещения.Form.ФормаПечатиЭтикеток</defaultForm>
+  <help>
+    <pages>
+      <lang>ru</lang>
+    </pages>
+  </help>
+  <forms uuid="bbd5c08c-7ee6-4b90-a9f0-57a0518e346e">
+    <name>ФормаПечатиЭтикеток</name>
+    <synonym>
+      <key>ru</key>
+      <value>Автосоздание кодов размещения</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <templates uuid="3cb19af4-a287-45a8-9023-34cbe5afeb4f">
+    <name>ЭтикеткаКодаРазмещения</name>
+    <synonym>
+      <key>ru</key>
+      <value>Этикетка кода размещения</value>
+    </synonym>
+  </templates>
+  <commands uuid="648e739d-1751-4a3a-b14f-0a66b20af83f">
+    <name>ПечатьЭтикеткиКодаРазмещения</name>
+    <synonym>
+      <key>ru</key>
+      <value>Печать этикетки кода размещения</value>
+    </synonym>
+    <group>CommandGroup.Печать</group>
+    <commandParameterType>
+      <types>CatalogRef.КодыРазмещения</types>
+    </commandParameterType>
+    <parameterUseMode>Multiple</parameterUseMode>
+    <representation>Auto</representation>
+  </commands>
+</mdclass:DataProcessor>

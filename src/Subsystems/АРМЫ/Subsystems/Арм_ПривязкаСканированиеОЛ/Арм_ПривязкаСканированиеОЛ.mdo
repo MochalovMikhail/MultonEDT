@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="31ba2290-f273-4f63-8a29-fa973fd683f1">
+  <name>Арм_ПривязкаСканированиеОЛ</name>
+  <synonym>
+    <key>ru</key>
+    <value>Арм привязка сканирование ОЛ</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>DataProcessor.АРМ_ПроведениеПривязкаОЛ</content>
+  <parentSubsystem>Subsystem.АРМЫ</parentSubsystem>
+</mdclass:Subsystem>

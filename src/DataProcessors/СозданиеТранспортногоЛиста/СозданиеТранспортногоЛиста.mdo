@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d7611ed3-5d7d-4d0f-918c-04df31bbb85e">
+  <producedTypes>
+    <objectType typeId="ef3817a8-b577-44b3-89c3-bb2cd9af5459" valueTypeId="4135424e-2901-421a-9a15-6a3aba85b360"/>
+    <managerType typeId="2db2403f-69c5-42a0-b0c1-dc63a9878a7e" valueTypeId="daa3974f-62e9-4d15-9ff2-131553772842"/>
+  </producedTypes>
+  <name>СозданиеТранспортногоЛиста</name>
+  <synonym>
+    <key>ru</key>
+    <value>Создание транспортного листа 1</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>DataProcessor.СозданиеТранспортногоЛиста.Form.СозданиеТранспортногоЛиста</defaultForm>
+  <forms uuid="c9803ba7-c130-4257-b8fa-b81ac2e89f8a">
+    <name>СозданиеТранспортногоЛиста</name>
+    <synonym>
+      <key>ru</key>
+      <value>Создание транспортного листа 2</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+    <extendedPresentation>
+      <key>ru</key>
+      <value>Создание Транспортного листа 3</value>
+    </extendedPresentation>
+  </forms>
+  <commands uuid="257b7d1f-ac1e-43eb-afcc-b77020843ef7">
+    <name>КомандаОткрытьОбработкуСозданияТЛ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Создание Тр.листа</value>
+    </synonym>
+    <group>CommandGroup.РаботаСМобСУТЗ</group>
+    <representation>Auto</representation>
+  </commands>
+</mdclass:DataProcessor>

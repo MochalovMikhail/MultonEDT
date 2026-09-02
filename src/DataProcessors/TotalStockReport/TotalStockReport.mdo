@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ccd13a92-4c02-4621-80d6-bf93e089ac2d">
+  <producedTypes>
+    <objectType typeId="2ba5b5e4-418a-4b39-8f41-bc4da93a2015" valueTypeId="cb8906de-a7b0-4e2c-8f93-499c5479436a"/>
+    <managerType typeId="7b7b3012-1a91-4af8-b34d-b7e173054bf6" valueTypeId="05d516f8-fa55-4a01-bd9f-3c395669981c"/>
+  </producedTypes>
+  <name>TotalStockReport</name>
+  <synonym>
+    <key>ru</key>
+    <value>Total stock report</value>
+  </synonym>
+  <comment>Total stock report - выгрузка остатков SSCC в SAP</comment>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>DataProcessor.TotalStockReport.Form.Форма</defaultForm>
+  <tabularSections uuid="ec4a0a9d-5d2f-4c63-a80d-8d24fc28c045">
+    <producedTypes>
+      <objectType typeId="3d1117d8-8d8f-4efd-aef9-f447df17c8ad" valueTypeId="dc4b43d6-cf98-445a-81b5-63cb1a0848c7"/>
+      <rowType typeId="61870cfc-cd4c-4ac4-b001-9daa4db510a3" valueTypeId="29eefe8e-0f7b-4731-88f3-29986a5a8277"/>
+    </producedTypes>
+    <name>ОстаткиПоКладовым</name>
+    <synonym>
+      <key>ru</key>
+      <value>Остатки по кладовым</value>
+    </synonym>
+    <standardAttributes>
+      <dataHistory>Use</dataHistory>
+      <name>LineNumber</name>
+      <fillValue xsi:type="core:UndefinedValue"/>
+      <fullTextSearch>Use</fullTextSearch>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+    </standardAttributes>
+    <attributes uuid="b36cdd91-ae8a-451b-980e-79aec1d4f41e">
+      <name>Кладовая</name>
+      <synonym>
+        <key>ru</key>
+        <value>Кладовая</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.Кладовые</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:UndefinedValue"/>
+    </attributes>
+  </tabularSections>
+  <forms uuid="c1e3c7cd-6fb3-4fc0-9558-ffaab59238de">
+    <name>Форма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <templates uuid="09f00464-a10c-4aa8-82a7-84aef7e2294f">
+    <name>МакетОтчетПоОстаткамДляВыгрузки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Макет отчет по остаткам для выгрузки</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+  <templates uuid="b18e1f8c-4e99-4705-b5f6-7521190af2a3">
+    <name>МакетПечатнаяФормаTotalStock</name>
+    <synonym>
+      <key>ru</key>
+      <value>Макет печатная форма total stock</value>
+    </synonym>
+  </templates>
+</mdclass:DataProcessor>

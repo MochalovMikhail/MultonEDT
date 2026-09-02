@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:ExternalDataSource xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="391cba64-4f92-4ea6-bf80-ebec17a73466">
+  <producedTypes>
+    <managerType typeId="f06fedec-0fa0-4710-97d2-cddebc17ff78" valueTypeId="ef32759e-fb93-461b-a4d9-611dd8f43e0d"/>
+    <tablesManagerType typeId="c6c0d1eb-ba3c-433d-bbfa-b6522ed3a2c9" valueTypeId="04c88b27-5bac-404e-bdc4-f37cc604c35f"/>
+    <cubesManagerType typeId="8cb52d68-6b2d-46af-a17b-43aace28b9a7" valueTypeId="b107ba87-200f-4f59-b605-7b7cbe14e2d5"/>
+  </producedTypes>
+  <name>SAP_Exchange</name>
+  <synonym>
+    <key>ru</key>
+    <value>SAP exchange</value>
+  </synonym>
+  <tables>ExternalDataSource.SAP_Exchange.Table.dbo_AllIncomingMessages</tables>
+  <tables>ExternalDataSource.SAP_Exchange.Table.dbo_GoodsReceiptSet</tables>
+  <tables>ExternalDataSource.SAP_Exchange.Table.dbo_MMasterSet</tables>
+  <tables>ExternalDataSource.SAP_Exchange.Table.dbo_OutGoingPalletHeaderSet</tables>
+  <tables>ExternalDataSource.SAP_Exchange.Table.dbo_OutGoingPalletItemSet</tables>
+  <tables>ExternalDataSource.SAP_Exchange.Table.dbo_OutGoingShipmentHeaderSet</tables>
+  <tables>ExternalDataSource.SAP_Exchange.Table.dbo_PalletHeaderSet</tables>
+  <tables>ExternalDataSource.SAP_Exchange.Table.dbo_PalletItemSet</tables>
+  <tables>ExternalDataSource.SAP_Exchange.Table.dbo_PalletStatusSet</tables>
+  <tables>ExternalDataSource.SAP_Exchange.Table.dbo_SSCC_storage</tables>
+  <tables>ExternalDataSource.SAP_Exchange.Table.dbo_SSCC_storage_history</tables>
+  <tables>ExternalDataSource.SAP_Exchange.Table.dbo_SeqnumGeneratorSet</tables>
+  <tables>ExternalDataSource.SAP_Exchange.Table.dbo_ShipmentDeliverySet</tables>
+  <tables>ExternalDataSource.SAP_Exchange.Table.dbo_ShipmentHeaderSet</tables>
+  <functions uuid="a4ad364a-b6cf-44e1-815e-e92a51d1c28a">
+    <name>dbo_spSetIsReadV83SSCCStorage</name>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>10</length>
+      </stringQualifiers>
+    </type>
+    <expressionInDataSource>dbo.spSetIsReadV83SSCCStorage(&amp;1, &amp;2)</expressionInDataSource>
+  </functions>
+</mdclass:ExternalDataSource>

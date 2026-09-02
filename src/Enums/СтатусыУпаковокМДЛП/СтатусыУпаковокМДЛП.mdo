@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d551d3bb-ab8d-4dbc-8cfb-deac424650d9">
+  <producedTypes>
+    <refType typeId="11f5245b-c169-4da7-b9ff-0ef2c5b73dcc" valueTypeId="91809e4e-96f2-49bc-8eb0-556aca3a2aa2"/>
+    <listType typeId="fcb4b31c-13be-4a67-a35e-86124f2865e3" valueTypeId="766032fe-0b46-46f4-b1b5-39e335ace343"/>
+    <managerType typeId="aaa9f047-f045-491a-ae84-e20ebd317aea" valueTypeId="1fa1992d-21a9-415f-9337-c303425784b3"/>
+  </producedTypes>
+  <name>СтатусыУпаковокМДЛП</name>
+  <synonym>
+    <key>ru</key>
+    <value>Статусы упаковок МДЛП</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="602e664d-0b57-40f0-9855-9c53ffd22644">
+    <name>ВОбороте</name>
+    <synonym>
+      <key>ru</key>
+      <value>В обороте</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="4923b8f3-8665-443a-a1a4-bc4232e98508">
+    <name>ВРезерве</name>
+    <synonym>
+      <key>ru</key>
+      <value>В резерве</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="f8c824e0-1f75-4279-9e9b-e7551da4f642">
+    <name>ВыбылаИзОборота</name>
+    <synonym>
+      <key>ru</key>
+      <value>Выбыла из оборота</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="482b29d4-b6c3-44f6-89dd-62051796e063">
+    <name>ОжидаетВыпуска</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ожидает выпуска</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="78c45a8c-5bbd-4866-aec0-f523c9c2954f">
+    <name>ПереданаНаУничтожение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Передана на уничтожение</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="77f402cf-99fc-4dc9-a31e-3dfee2854ccb">
+    <name>КПоступлению</name>
+    <synonym>
+      <key>ru</key>
+      <value>К поступлению</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="0cc18b1d-1a5d-48d5-be51-98e0caf888cd">
+    <name>ВУпаковке</name>
+    <synonym>
+      <key>ru</key>
+      <value>В упаковке</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="d438451d-35d9-407d-8510-9fdf51e485ce">
+    <name>ОтгруженВРФ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отгружен в РФ</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="238e9f64-82ab-4134-8423-6ca0e4c1de54">
+    <name>ВвезенНаТерриториюРФ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ввезен на территорию РФ</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="40c73d1b-ba9a-4177-8a36-1ec2048c290d">
+    <name>Задекларирован</name>
+    <synonym>
+      <key>ru</key>
+      <value>Задекларирован</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

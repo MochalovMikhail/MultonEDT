@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="00a95fbe-e2c8-49a3-985f-f2891491f4fe">
+  <producedTypes>
+    <objectType typeId="7685d8ad-90e9-48c8-b05a-112c1fbb92b5" valueTypeId="9fcf25a9-bf33-47f4-8541-77704819d6a3"/>
+    <managerType typeId="7f839e0d-988e-470d-8f15-b119b5f6a3fa" valueTypeId="997863e5-b3d5-47bf-a150-d94dac025b50"/>
+  </producedTypes>
+  <name>ОтчетПоSSCC</name>
+  <synonym>
+    <key>ru</key>
+    <value>Отчет по SSCC</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <mainDataCompositionSchema>Report.ОтчетПоSSCC.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <variantsStorage>SettingsStorage.ХранилищеВариантовОтчетов</variantsStorage>
+  <templates uuid="ed474802-27d8-45ff-a766-3788568dbf0c">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

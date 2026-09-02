@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="04626ab6-0fb5-486b-9c6a-ee8a2d1d30f8">
+  <producedTypes>
+    <selectionType typeId="f1dd5895-6589-4dd1-9064-5a8b3f031a3d" valueTypeId="0f524b93-ba3d-4ca8-87a0-88ece8f2cc6f"/>
+    <listType typeId="12319cef-3d5b-4248-933c-2d91a9beed69" valueTypeId="e7022b86-5c6c-4bf8-a3bc-4c25a0f65622"/>
+    <managerType typeId="b02fb6f0-5f36-4e09-80ae-be176f17ac4d" valueTypeId="29c0221c-f428-4939-81c2-2a19cf4dd2e6"/>
+    <recordSetType typeId="edb807cb-f182-429e-8da8-062ee3e40d00" valueTypeId="0d42b4a0-1212-40a3-8625-34cce523652c"/>
+    <recordKeyType typeId="0a0e2639-959d-42db-b06b-29b8c6ccded6" valueTypeId="2343a62f-ee33-4e54-9fef-7f6e90d80463"/>
+    <recordType typeId="c12ac3ce-6a91-4e50-820f-1b08b93b85cc" valueTypeId="1db96a97-7686-4db9-aff2-1afb82bcf012"/>
+    <recordManagerType typeId="33ba34c7-5efe-4fe9-bcf7-7e91314c1c6e" valueTypeId="a69f295d-5b99-480c-9e65-eb9fcc57d6bd"/>
+  </producedTypes>
+  <name>ЗаданияНаПечать</name>
+  <synonym>
+    <key>ru</key>
+    <value>Задания на печать</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <defaultRecordForm>InformationRegister.ЗаданияНаПечать.Form.ФормаЗаписи</defaultRecordForm>
+  <defaultListForm>InformationRegister.ЗаданияНаПечать.Form.ФормаСписка</defaultListForm>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="24a3caf7-9575-47a6-9b05-3b88c63aa1b3">
+    <name>ТабличныйДокументПечати</name>
+    <synonym>
+      <key>ru</key>
+      <value>Табличный документ печати</value>
+    </synonym>
+    <type>
+      <types>ValueStorage</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="283096ff-4d4e-4508-828e-cdd167ed704d">
+    <name>ПринтерПечати</name>
+    <synonym>
+      <key>ru</key>
+      <value>Принтер печати</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>99</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue"/>
+  </resources>
+  <resources uuid="5a9a07e1-3b0d-43c0-8f13-1e3935c266c4">
+    <name>ВремяДобавленияЗадания</name>
+    <synonym>
+      <key>ru</key>
+      <value>Время добавления задания</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <indexing>Index</indexing>
+  </resources>
+  <resources uuid="5dbb809e-a8f6-4617-bfd3-c33297bd352c">
+    <name>ВремяПечатиЗадания</name>
+    <synonym>
+      <key>ru</key>
+      <value>Время печати задания</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <attributes uuid="a92065e2-ee51-407c-9f0f-8a7c19cc500f">
+    <name>ДокументПечати</name>
+    <synonym>
+      <key>ru</key>
+      <value>Документ печати</value>
+    </synonym>
+    <type>
+      <types>DocumentRef</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="536c6f62-6a40-4d38-bb5b-8e5042f25af7">
+    <name>ВидПечатнойФормы</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вид печатной формы</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>50</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue"/>
+  </attributes>
+  <attributes uuid="8457c434-8555-42cf-a986-4f90e5b68d7f">
+    <name>АвторОтправки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Автор отправки</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Пользователи</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <dimensions uuid="46e8fd8f-cd26-4f09-8ba6-6d0b465d6f31">
+    <name>ИдентификаторЗапроса</name>
+    <synonym>
+      <key>ru</key>
+      <value>Идентификатор запроса</value>
+    </synonym>
+    <type>
+      <types>UUID</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="a8b8123e-ee30-4f51-8ae5-2ea293db6000">
+    <name>ЗаданиеВыполнено</name>
+    <synonym>
+      <key>ru</key>
+      <value>Задание выполнено</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <indexing>Index</indexing>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <forms uuid="8758ce5e-ba21-4104-8f3a-67eb45b1c35d">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="c11f665c-f586-4e57-9a66-04d0b118955f">
+    <name>ФормаЗаписи</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма записи</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:InformationRegister>

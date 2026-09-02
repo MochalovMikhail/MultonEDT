@@ -1,0 +1,275 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Table xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="6b27e803-03ad-43e0-9202-43bf5bbd997d">
+  <producedTypes>
+    <refType typeId="ad0907d0-35af-4d85-bc0f-52e095502ea7" valueTypeId="5f6e3636-d7bb-4719-8a8a-6e19e6bd1202"/>
+    <listType typeId="0c51d20d-ffff-4c1b-8df0-7a9a3944558d" valueTypeId="3cad5d09-7bbf-4743-a0b2-dccfae14857a"/>
+    <objectType typeId="6425a30d-312e-46fd-9f5c-c4fdbe648d38" valueTypeId="0f9670db-7067-4802-a6cd-21e8d3567eee"/>
+    <managerType typeId="be232c57-e461-40b9-8c55-e809eff21e4c" valueTypeId="5f5df460-ce8d-4d5c-bdd6-f6a11383a29b"/>
+    <recordManagerType typeId="3fbd33c5-0b06-4f8c-a035-7ef09d4bf654" valueTypeId="e104de8f-e3b6-47ac-ab1f-2a4a84122d86"/>
+    <recordSetType typeId="941df206-d0f2-4215-95cf-b3a5dbbcc0f0" valueTypeId="07db4d41-6d40-4164-9af5-b8c11ea43b37"/>
+    <recordType typeId="92c39efa-24bc-4f29-9af5-4f4948b60873" valueTypeId="0d50391e-0f98-4cad-9eb9-666b8fd16b4f"/>
+    <recordKeyType typeId="fcb63a91-86f1-4736-bad0-349ae3751d90" valueTypeId="ac3250a9-b90c-4a5d-b9cc-0b26fd629d95"/>
+  </producedTypes>
+  <name>dbo_PalletItemSet</name>
+  <synonym>
+    <key>ru</key>
+    <value>PalletItemSet</value>
+  </synonym>
+  <parentDataSource>ExternalDataSource.SAP_Exchange</parentDataSource>
+  <nameInDataSource>dbo.PalletItemSet</nameInDataSource>
+  <keyFields>ExternalDataSource.SAP_Exchange.Table.dbo_PalletItemSet.Field.Id</keyFields>
+  <unfilledParentValue xsi:type="core:UndefinedValue"/>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>ExternalDataSource.SAP_Exchange.Table.dbo_PalletItemSet.Field.Id</inputByString>
+  <defaultObjectForm>ExternalDataSource.SAP_Exchange.Table.dbo_PalletItemSet.Form.ФормаОбъекта</defaultObjectForm>
+  <defaultListForm>ExternalDataSource.SAP_Exchange.Table.dbo_PalletItemSet.Form.ФормаСписка</defaultListForm>
+  <editType>InDialog</editType>
+  <tableFields uuid="46bf75ea-489c-427c-98d6-973063932403">
+    <name>Id</name>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>19</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:NumberValue">
+      <value>0</value>
+    </fillValue>
+    <nameInDataSource>Id</nameInDataSource>
+    <readOnly>true</readOnly>
+  </tableFields>
+  <tableFields uuid="83607cdc-bec2-4c24-a3b9-b13a16b99a97">
+    <name>Header_ID</name>
+    <synonym>
+      <key>ru</key>
+      <value>Исходящий трансфер</value>
+    </synonym>
+    <type>
+      <types>ExternalDataSourceTableRef.SAP_Exchange.dbo_ShipmentHeaderSet</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <nameInDataSource>Header_ID</nameInDataSource>
+  </tableFields>
+  <tableFields uuid="3b714b2f-1222-4c23-95d3-d0f5ef0be34c">
+    <name>AWS_ORDER</name>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>20</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <nameInDataSource>AWS_ORDER</nameInDataSource>
+  </tableFields>
+  <tableFields uuid="c7dfbcaa-e391-4708-afc6-1b89bd6ec9c6">
+    <name>SEQNUM</name>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>6</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <nameInDataSource>SEQNUM</nameInDataSource>
+  </tableFields>
+  <tableFields uuid="c90d1357-63e6-4653-a27a-de02fef76d59">
+    <name>PACKID</name>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>16</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <nameInDataSource>PACKID</nameInDataSource>
+  </tableFields>
+  <tableFields uuid="f471d59c-f9d8-4241-9314-8415ee2cb923">
+    <name>ITEMTYPE</name>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>2</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <nameInDataSource>ITEMTYPE</nameInDataSource>
+  </tableFields>
+  <tableFields uuid="13de18c2-f699-4489-b5f4-69172ce72c22">
+    <name>PACKPOS</name>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>6</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <nameInDataSource>PACKPOS</nameInDataSource>
+  </tableFields>
+  <tableFields uuid="2488a095-a0e2-41a7-90f8-25a9c1ff7e33">
+    <name>PACKOBJTYP</name>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>1</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <nameInDataSource>PACKOBJTYP</nameInDataSource>
+  </tableFields>
+  <tableFields uuid="13e35739-f08d-48c9-92fd-85a065f28925">
+    <name>PACKOBJNR</name>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>10</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <nameInDataSource>PACKOBJNR</nameInDataSource>
+    <allowNull>true</allowNull>
+  </tableFields>
+  <tableFields uuid="e1083793-2246-4553-aa97-5e665abdb8ed">
+    <name>PACKOBJPOS</name>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>6</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <nameInDataSource>PACKOBJPOS</nameInDataSource>
+    <allowNull>true</allowNull>
+  </tableFields>
+  <tableFields uuid="5afdaf93-893c-4bba-aa99-a0d9d28fbb98">
+    <name>MATNR</name>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>32</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <nameInDataSource>MATNR</nameInDataSource>
+  </tableFields>
+  <tableFields uuid="fe754081-f6c2-45c2-a967-eaa64c4c6f45">
+    <name>PACKMNG</name>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>13</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <nameInDataSource>PACKMNG</nameInDataSource>
+  </tableFields>
+  <tableFields uuid="f50d7d51-9aa3-4b60-9636-bf81daa07a7a">
+    <name>EXP_DATE</name>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>8</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <nameInDataSource>EXP_DATE</nameInDataSource>
+    <allowNull>true</allowNull>
+  </tableFields>
+  <tableFields uuid="53fd4307-fd52-410c-851c-7f12db2cbed6">
+    <name>STOCK_STA</name>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>2</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <nameInDataSource>STOCK_STA</nameInDataSource>
+  </tableFields>
+  <tableFields uuid="740ca363-6675-4ec9-8aad-3f4696c7af37">
+    <name>EXP_DATE_RULE</name>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>2</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <nameInDataSource>EXP_DATE_RULE</nameInDataSource>
+  </tableFields>
+  <tableFields uuid="dc2869c5-f988-4694-becc-27de98b6af1d">
+    <name>ZZMATEGID</name>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>18</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <nameInDataSource>ZZMATEGID</nameInDataSource>
+    <allowNull>true</allowNull>
+  </tableFields>
+  <tableFields uuid="7099c69e-e591-46fb-a051-5ea6645f8275">
+    <name>ZZSTPGRID</name>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>10</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <nameInDataSource>ZZSTPGRID</nameInDataSource>
+    <allowNull>true</allowNull>
+  </tableFields>
+  <forms uuid="ea6a1322-f080-47f5-9f44-128aaca188eb">
+    <name>ФормаОбъекта</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма объекта</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="7a55c9e9-ba47-4c23-87ed-b659a320daf0">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:Table>

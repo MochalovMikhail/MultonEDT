@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ae4ac031-2aff-4eef-9f9b-41b4c8fc8e6c">
+  <producedTypes>
+    <selectionType typeId="826efbd4-6475-4bcc-9d0c-3e67962334b3" valueTypeId="f599dbce-98c4-4704-ae2a-09b48b664911"/>
+    <listType typeId="7a852a39-033b-4a3d-afca-aa1a033a4fa4" valueTypeId="b91e9020-7fb4-461b-8ddb-cdab7ba79586"/>
+    <managerType typeId="6a2d09ea-151e-4fc6-9470-725d4b382238" valueTypeId="b86e6f67-08fa-4f7a-88c2-babb235f6d3c"/>
+    <recordSetType typeId="95e48c1d-32e1-4fe7-a0e1-52cfd527edd7" valueTypeId="b62e673f-876f-4871-8721-f07f4bb1470e"/>
+    <recordKeyType typeId="1fde3cc5-5d48-4677-8026-cbd251577b8f" valueTypeId="923cbe2d-b728-436f-a176-62300883c64b"/>
+    <recordType typeId="2a897e7d-2309-41df-9af6-a21cb4aa282a" valueTypeId="44f80310-8aac-4131-855a-efc4c8dc8c11"/>
+    <recordManagerType typeId="b3b11a65-df93-48f1-9589-1f3185cbf715" valueTypeId="8844191e-1489-4edd-9d57-f4140c61d4eb"/>
+  </producedTypes>
+  <name>РазмещениеПаллетныхЭтикеток</name>
+  <synonym>
+    <key>ru</key>
+    <value>Размещение паллетных этикеток</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <defaultRecordForm>InformationRegister.РазмещениеПаллетныхЭтикеток.Form.ФормаЗаписи</defaultRecordForm>
+  <defaultListForm>InformationRegister.РазмещениеПаллетныхЭтикеток.Form.ФормаСписка</defaultListForm>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <recordPresentation>
+    <key>ru</key>
+    <value>Размещение паллетных этикеток</value>
+  </recordPresentation>
+  <extendedRecordPresentation>
+    <key>ru</key>
+    <value>Размещение паллетных этикеток</value>
+  </extendedRecordPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>Размещение паллетных этикеток</value>
+  </listPresentation>
+  <extendedListPresentation>
+    <key>ru</key>
+    <value>Размещение паллетных этикеток</value>
+  </extendedListPresentation>
+  <explanation>
+    <key>ru</key>
+    <value>Размещение паллетных этикеток</value>
+  </explanation>
+  <resources uuid="afcbddde-ce92-4781-aa44-e91185d359d4">
+    <name>КодРазмещения</name>
+    <synonym>
+      <key>ru</key>
+      <value>Код размещения</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.КодыРазмещения</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <indexing>Index</indexing>
+  </resources>
+  <resources uuid="c6f5b429-2d47-45fc-87ac-57228d0aa93a">
+    <name>СтатусЭтикетки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Статус этикетки</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.СтатусыПаллетныхЭтикеток</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <indexing>Index</indexing>
+  </resources>
+  <attributes uuid="d317f269-bb6e-4e0b-bfe6-d236cdd49786">
+    <name>ДокументРазмещения</name>
+    <synonym>
+      <key>ru</key>
+      <value>Документ размещения</value>
+    </synonym>
+    <type>
+      <types>DocumentRef.ПересчетСклада</types>
+      <types>DocumentRef.ВозвратПересортицы</types>
+      <types>DocumentRef.СпецификацияПрихода</types>
+      <types>DocumentRef.ОтгрузочныйЛистПоТоварам</types>
+      <types>DocumentRef.СпецификацияПеремещения</types>
+      <types>DocumentRef.ДвижениеПоСкладу</types>
+      <types>DocumentRef.АктПриема</types>
+      <types>DocumentRef.ОтгрузочныйЛист</types>
+      <types>DocumentRef.СпецификацияРасхода</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <indexing>Index</indexing>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="ad89034b-3597-443b-a023-22d4a3892cae">
+    <name>ВремяРазмещения</name>
+    <synonym>
+      <key>ru</key>
+      <value>Время размещения</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <dimensions uuid="4edfe3dc-f6c5-4878-b6aa-94809a26e4f8">
+    <name>ПаллетнаяЭтикетка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Паллетная этикетка</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ПаллетныеЭтикетки</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <denyIncompleteValues>true</denyIncompleteValues>
+    <indexing>Index</indexing>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <forms uuid="e5626170-e24a-4b59-857e-975a9e9495a1">
+    <name>ФормаЗаписи</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма записи</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="08567c12-e54e-43c8-8494-98d6cb0021cc">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:InformationRegister>

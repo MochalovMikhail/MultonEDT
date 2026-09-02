@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DefinedType xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="5eb81597-0bb3-4c22-8216-6e02d28434e3">
+  <producedTypes>
+    <containerType typeId="7d0dd83a-6c4e-488b-a959-ce640eadf8e9" valueTypeId="2e682e43-7324-43e2-aa32-6b182c65925c"/>
+  </producedTypes>
+  <name>GTIN</name>
+  <synonym>
+    <key>ru</key>
+    <value>Global Trade Item Number</value>
+  </synonym>
+  <type>
+    <types>String</types>
+    <stringQualifiers>
+      <length>14</length>
+    </stringQualifiers>
+  </type>
+</mdclass:DefinedType>

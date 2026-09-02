@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="1f0e1834-fdd4-4c46-ac57-af1bc0a943d9">
+  <producedTypes>
+    <refType typeId="75e44c49-a4f5-4338-8dc1-12180a73d8eb" valueTypeId="89692415-a934-4169-b72e-64a08e32160e"/>
+    <listType typeId="b07f39a4-3f49-439e-b9dc-0c72c619e110" valueTypeId="bde2d2c6-21ac-45aa-8d41-9ae191e8b58b"/>
+    <managerType typeId="2da3882f-404f-4f3c-906b-5be1d50bb5d1" valueTypeId="adee53aa-352c-4231-923d-5ca17cf436ef"/>
+  </producedTypes>
+  <name>СтатусыДокументовАСУ</name>
+  <synonym>
+    <key>ru</key>
+    <value>Статусы документов АСУ</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="9cdfa605-ea50-4e99-87ae-43735b60756c">
+    <name>Зарезервировано</name>
+    <synonym>
+      <key>ru</key>
+      <value>Зарезервировано</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="60768346-3ff8-4727-8ddb-c939ddead5fe">
+    <name>ЗаявкаНаСклад</name>
+    <synonym>
+      <key>ru</key>
+      <value>Заявка на склад</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="8a258537-279f-4cd5-96c2-4e5212b83816">
+    <name>ОтветМенеджеру</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ответ менеджеру</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="f7fdac8c-80a8-494e-869c-4a5184141b5e">
+    <name>ЗаявкаНаОтбор</name>
+    <synonym>
+      <key>ru</key>
+      <value>Заявка на отбор</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="bedc3902-0222-4245-9911-468c79d4a81f">
+    <name>Несоответствие</name>
+    <synonym>
+      <key>ru</key>
+      <value>Несоответствие</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="c752198b-c939-43be-8128-166730d87456">
+    <name>ТоварОтобран</name>
+    <synonym>
+      <key>ru</key>
+      <value>Товар отобран</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="60e163b7-82c8-440e-a40c-3463108f28a6">
+    <name>ТоварОтгружен</name>
+    <synonym>
+      <key>ru</key>
+      <value>Товар отгружен</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="97ef4f7d-1fda-4a54-865b-82c91e180240">
+    <name>Приостановить</name>
+    <synonym>
+      <key>ru</key>
+      <value>Приостановить</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

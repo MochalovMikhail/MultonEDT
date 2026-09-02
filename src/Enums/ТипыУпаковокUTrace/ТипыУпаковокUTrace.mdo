@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="0f6885a6-3bd9-4e24-90bd-6688a45af024">
+  <producedTypes>
+    <refType typeId="7d2e3cef-6e99-488c-ba1a-ef622b5eed72" valueTypeId="bb036df1-b676-4a1e-8358-cab787ebd4b8"/>
+    <listType typeId="0fdcf391-ff2b-4fe7-9ddf-0077935e6847" valueTypeId="4698f9c1-6872-4944-8b2f-44e5d1abe2d0"/>
+    <managerType typeId="0dc288f7-34a5-469d-9bde-2adda13bd3e0" valueTypeId="ca838383-4ca0-4b7a-a85e-5decbf419d9b"/>
+  </producedTypes>
+  <name>ТипыУпаковокUTrace</name>
+  <synonym>
+    <key>ru</key>
+    <value>Типы упаковок Utrace</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="db4316de-b09c-4f9b-b066-51318322cbd2">
+    <name>PALLET</name>
+    <synonym>
+      <key>ru</key>
+      <value>PALLET</value>
+    </synonym>
+    <comment>PALLET</comment>
+  </enumValues>
+  <enumValues uuid="b8634c4c-5b97-44eb-aee3-3dd8d7dd900b">
+    <name>CASE</name>
+    <synonym>
+      <key>ru</key>
+      <value>CASE</value>
+    </synonym>
+    <comment>CASE</comment>
+  </enumValues>
+  <enumValues uuid="80739eeb-85ef-4a93-8773-50b88592bb65">
+    <name>ITEM</name>
+    <synonym>
+      <key>ru</key>
+      <value>ITEM</value>
+    </synonym>
+    <comment>ITEM</comment>
+  </enumValues>
+  <enumValues uuid="c6f2c701-5d34-4c83-9e7d-8ecba16fc654">
+    <name>GROUP</name>
+    <synonym>
+      <key>ru</key>
+      <value>GROUP</value>
+    </synonym>
+    <comment>GROUP</comment>
+  </enumValues>
+  <enumValues uuid="30f8ffbb-9c87-4e81-9e7f-e184dce16b94">
+    <name>SET</name>
+    <synonym>
+      <key>ru</key>
+      <value>SET</value>
+    </synonym>
+    <comment>SET</comment>
+  </enumValues>
+</mdclass:Enum>

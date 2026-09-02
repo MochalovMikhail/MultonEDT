@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="62c10b3d-c11c-4495-8662-00640d1f704b">
+  <producedTypes>
+    <refType typeId="0ab17eaa-b613-45f9-a4e8-72f474dbb96c" valueTypeId="178f8667-1bcf-4c39-83af-5ae3d22b05d1"/>
+    <listType typeId="4b6e430f-9a2e-4327-b71b-d922429dcee9" valueTypeId="28312025-a0ae-4347-8957-e087917ec1ab"/>
+    <managerType typeId="793f7829-e683-4c8c-8be0-6febd0630c39" valueTypeId="b777e9da-34a7-4c48-a680-0d6e6752fda3"/>
+  </producedTypes>
+  <name>ТипСкладскогоШтрихкода</name>
+  <synonym>
+    <key>ru</key>
+    <value>Тип складского штрихкода</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="ffd3f59b-f4ed-44cb-a274-6fed8451b047">
+    <name>Ворота</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ворота</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="a7de4893-12e5-4603-9c59-1d6637f0ac7e">
+    <name>КодРазмещения</name>
+    <synonym>
+      <key>ru</key>
+      <value>Код размещения</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="87e86367-115e-4e05-ab69-315ff9c37ec6">
+    <name>Контейнеры</name>
+    <synonym>
+      <key>ru</key>
+      <value>Контейнеры</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="bc0605c7-93c2-405f-a3de-b4a3430484dc">
+    <name>Погрузчики</name>
+    <synonym>
+      <key>ru</key>
+      <value>Погрузчики</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="c8035e0b-efef-44c0-9306-873d39110ff6">
+    <name>Сотрудники</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сотрудники</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="45434559-01a9-48fc-9733-be866d4b47b3">
+    <name>Товар</name>
+    <synonym>
+      <key>ru</key>
+      <value>Товар</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

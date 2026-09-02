@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DocumentJournal xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="7c47fa61-2057-46d8-8388-d259852027ca">
+  <producedTypes>
+    <selectionType typeId="795fa74e-1977-45e2-b8fb-eb17213e3f08" valueTypeId="cbc2ffa6-b940-4e37-be25-e66bbe8a3f66"/>
+    <listType typeId="30c4dc98-566b-4717-b519-14acfae111ac" valueTypeId="5dc9a527-4c94-44ae-902f-b5a641e51830"/>
+    <managerType typeId="d5d7132e-2767-4704-b692-0618849d5416" valueTypeId="3dda20ff-0300-42c7-b84e-fafe422ee958"/>
+  </producedTypes>
+  <name>СпецификацииРасход</name>
+  <synonym>
+    <key>ru</key>
+    <value>Спецификации расход</value>
+  </synonym>
+  <defaultForm>DocumentJournal.СпецификацииРасход.Form.ФормаСписка</defaultForm>
+  <useStandardCommands>true</useStandardCommands>
+  <registeredDocuments>Document.СпецификацияРасхода</registeredDocuments>
+  <registeredDocuments>Document.ВозвратТоваровПоставщику</registeredDocuments>
+  <registeredDocuments>Document.ЗаявкаПокупателя</registeredDocuments>
+  <registeredDocuments>Document.ПроверкаЗаказа</registeredDocuments>
+  <registeredDocuments>Document.АктНесоответствия</registeredDocuments>
+  <registeredDocuments>Document.ВозвратПересортицы</registeredDocuments>
+  <registeredDocuments>Document.ОтгрузочныйЛистПоТоварам</registeredDocuments>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Type</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Date</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Posted</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>DeletionMark</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Number</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <listPresentation>
+    <key>ru</key>
+    <value>Расходные документы</value>
+  </listPresentation>
+  <extendedListPresentation>
+    <key>ru</key>
+    <value>Расходные документы</value>
+  </extendedListPresentation>
+  <columns uuid="9880bec9-01d2-4d6e-8e0d-2c248c26a787">
+    <name>Отправитель</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отправитель</value>
+    </synonym>
+    <references>Document.ВозвратТоваровПоставщику.Attribute.Склад</references>
+    <references>Document.ЗаявкаПокупателя.Attribute.Склад</references>
+    <references>Document.СпецификацияРасхода.Attribute.КладоваяОтправитель</references>
+    <references>Document.ОтгрузочныйЛистПоТоварам.Attribute.КладоваяОтправитель</references>
+  </columns>
+  <columns uuid="028a4127-8c1b-436c-9077-f5c50536fc4a">
+    <name>Получатель</name>
+    <synonym>
+      <key>ru</key>
+      <value>Получатель</value>
+    </synonym>
+    <references>Document.АктНесоответствия.Attribute.ПризнакДокумента</references>
+    <references>Document.ЗаявкаПокупателя.Attribute.Контрагент</references>
+    <references>Document.ВозвратПересортицы.Attribute.КладоваяПолучатель</references>
+    <references>Document.ВозвратТоваровПоставщику.Attribute.Контрагент</references>
+  </columns>
+  <columns uuid="0aef8f34-c198-4d34-9cf3-680bb496ff53">
+    <name>Количество</name>
+    <synonym>
+      <key>ru</key>
+      <value>Количество</value>
+    </synonym>
+    <references>Document.СпецификацияРасхода.Attribute.ИтогоКоличество</references>
+    <references>Document.ВозвратТоваровПоставщику.Attribute.ИтогоКоличество</references>
+    <references>Document.ЗаявкаПокупателя.Attribute.ИтогоКоличество</references>
+    <references>Document.АктНесоответствия.Attribute.ИтогоКоличество</references>
+    <references>Document.ПроверкаЗаказа.Attribute.ИтогоКоличество</references>
+    <references>Document.ВозвратПересортицы.Attribute.ИтогоКоличество</references>
+    <references>Document.ОтгрузочныйЛистПоТоварам.Attribute.ИтогоКоличество</references>
+  </columns>
+  <columns uuid="7f3ac42e-867d-4012-9b62-320c82b6199c">
+    <name>ДокументОснование</name>
+    <synonym>
+      <key>ru</key>
+      <value>Документ основание</value>
+    </synonym>
+    <references>Document.СпецификацияРасхода.Attribute.ДокументОснование</references>
+    <references>Document.ВозвратТоваровПоставщику.Attribute.ДокументОснование</references>
+    <references>Document.ЗаявкаПокупателя.Attribute.ДокументОснование</references>
+    <references>Document.ПроверкаЗаказа.Attribute.ДокументОснование</references>
+    <references>Document.ВозвратПересортицы.Attribute.ДокументОснование</references>
+    <references>Document.АктНесоответствия.Attribute.ДокументОснование</references>
+    <references>Document.ОтгрузочныйЛистПоТоварам.Attribute.ДокументОснование</references>
+  </columns>
+  <columns uuid="3e9fa8d1-1d80-44b6-aeb3-02bfea99a279">
+    <name>Комментарий</name>
+    <synonym>
+      <key>ru</key>
+      <value>Комментарий</value>
+    </synonym>
+    <references>Document.ВозвратТоваровПоставщику.Attribute.Комментарий</references>
+    <references>Document.ЗаявкаПокупателя.Attribute.Комментарий</references>
+    <references>Document.СпецификацияРасхода.Attribute.Комментарий</references>
+    <references>Document.АктНесоответствия.Attribute.Комментарий</references>
+    <references>Document.ПроверкаЗаказа.Attribute.Комментарий</references>
+    <references>Document.ВозвратПересортицы.Attribute.Комментарий</references>
+    <references>Document.ОтгрузочныйЛистПоТоварам.Attribute.Комментарий</references>
+  </columns>
+  <columns uuid="4c95984e-ac00-474d-9102-68b83c7acdd2">
+    <name>ВариантДействия</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вариант действия</value>
+    </synonym>
+    <references>Document.СпецификацияРасхода.Attribute.ВариантДействия</references>
+    <references>Document.ВозвратТоваровПоставщику.Attribute.ВидОтправки</references>
+  </columns>
+  <columns uuid="ca1ce644-fd11-495d-9899-c4e932b9eb8d">
+    <name>ДатаОтгрузки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата отгрузки</value>
+    </synonym>
+    <references>Document.ЗаявкаПокупателя.Attribute.ДатаИсполнения</references>
+    <references>Document.ОтгрузочныйЛистПоТоварам.Attribute.ДатаОтгрузкиФакт</references>
+  </columns>
+  <columns uuid="59963a8c-915c-42ef-a253-8c6eaae150c5">
+    <name>Организация</name>
+    <synonym>
+      <key>ru</key>
+      <value>Организация</value>
+    </synonym>
+    <references>Document.АктНесоответствия.Attribute.Организация</references>
+    <references>Document.ВозвратПересортицы.Attribute.Организация</references>
+    <references>Document.ВозвратТоваровПоставщику.Attribute.Организация</references>
+    <references>Document.ЗаявкаПокупателя.Attribute.Организация</references>
+    <references>Document.ПроверкаЗаказа.Attribute.Организация</references>
+    <references>Document.СпецификацияРасхода.Attribute.Организация</references>
+    <references>Document.ОтгрузочныйЛистПоТоварам.Attribute.Организация</references>
+  </columns>
+  <columns uuid="293df7c3-9c84-4829-955e-7ef31c064f78">
+    <name>ТипТранспортногоСредства</name>
+    <synonym>
+      <key>ru</key>
+      <value>Тип ТС</value>
+    </synonym>
+    <references>Document.ЗаявкаПокупателя.Attribute.ТипТранспортногоСредства</references>
+  </columns>
+  <columns uuid="8c458556-6d7a-4a89-83ff-b04cce090784">
+    <name>ВидОтгрузки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вид отгрузки</value>
+    </synonym>
+    <references>Document.ЗаявкаПокупателя.Attribute.ВидОтгрузки</references>
+  </columns>
+  <columns uuid="0a9b29c5-45cf-4ac2-b7f0-de010f8096df">
+    <name>ПечататьКартуЗагрузкиМашины</name>
+    <synonym>
+      <key>ru</key>
+      <value>Печатать карту загрузки машины</value>
+    </synonym>
+    <references>Document.ЗаявкаПокупателя.Attribute.ПечататьКартуЗагрузкиМашины</references>
+  </columns>
+  <columns uuid="8f9482eb-6611-4fe4-bb85-a8f318653c70">
+    <name>ОтборУголками</name>
+    <synonym>
+      <key>ru</key>
+      <value>Уголок</value>
+    </synonym>
+    <references>Document.ЗаявкаПокупателя.Attribute.ОтборУголки</references>
+  </columns>
+  <columns uuid="486863d3-2ba5-4448-805c-79a797e32bd2">
+    <name>НомерПаллетаСАП</name>
+    <synonym>
+      <key>ru</key>
+      <value>№ паллета САП</value>
+    </synonym>
+    <references>Document.СпецификацияРасхода.Attribute.НомерПаллетаСАП</references>
+  </columns>
+  <forms uuid="379a4996-d303-4bca-bf02-92b6f04523c3">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:DocumentJournal>

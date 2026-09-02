@@ -1,0 +1,653 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DataCompositionSchema xmlns="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcscom="http://v8.1c.ru/8.1/data-composition-system/common" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<dataSource>
+		<name>ИсточникДанных1</name>
+		<dataSourceType>Local</dataSourceType>
+	</dataSource>
+	<dataSet xsi:type="DataSetQuery">
+		<name>НаборДанных1</name>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>SSCC</dataPath>
+			<field>SSCC</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>SSCC</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>number_of_cases</dataPath>
+			<field>number_of_cases</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Number of cases</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>document</dataPath>
+			<field>document</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Document</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ДокументОснование</dataPath>
+			<field>ДокументОснование</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>НоменклатураАртикул</dataPath>
+			<field>НоменклатураАртикул</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>item_code</dataPath>
+			<field>item_code</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Item code</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>КоличествоКор</dataPath>
+			<field>КоличествоКор</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>safe_corners</dataPath>
+			<field>safe_corners</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Safe corners</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>write_date_time</dataPath>
+			<field>write_date_time</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Write date time</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>pallet_status</dataPath>
+			<field>pallet_status</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Pallet status</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ПоложитьВКладовая</dataPath>
+			<field>ПоложитьВКладовая</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ПоложитьВСтеллаж</dataPath>
+			<field>ПоложитьВСтеллаж</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>НЕполныйПАГИТ</dataPath>
+			<field>НЕполныйПАГИТ</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Н еполный ПАГИТ</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>НЕполныйСУТЗ</dataPath>
+			<field>НЕполныйСУТЗ</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Н еполный СУТЗ</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>pallet_return_status</dataPath>
+			<field>pallet_return_status</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Pallet return status</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<dataSource>ИсточникДанных1</dataSource>
+		<query>ВЫБРАТЬ
+	ДвижениеПоСкладу.ПаллетнаяЭтикетка КАК ПаллетнаяЭтикетка,
+	ПаллетныеЭтикетки.Наименование КАК SSCC,
+	ДвижениеПоСкладу.ПоложитьВ КАК ПоложитьВ,
+	ДвижениеПоСкладу.ПоложитьВ.Стеллаж КАК ПоложитьВСтеллаж,
+	ДвижениеПоСкладу.ДокументОснование КАК ДокументОснование
+ПОМЕСТИТЬ ПриходСУТЗ
+ИЗ
+	Документ.ДвижениеПоСкладу КАК ДвижениеПоСкладу
+		ЛЕВОЕ СОЕДИНЕНИЕ Справочник.ПаллетныеЭтикетки КАК ПаллетныеЭтикетки
+		ПО ДвижениеПоСкладу.ПаллетнаяЭтикетка = ПаллетныеЭтикетки.Ссылка
+ГДЕ
+	ВЫРАЗИТЬ(ДвижениеПоСкладу.ДокументОснование КАК Документ.СпецификацияПрихода).ВидПрихода = &amp;ВидПрихода
+	И ДвижениеПоСкладу.Дата МЕЖДУ &amp;НачДатаПериода И &amp;КонДатаПериода
+	И ДвижениеПоСкладу.ЧП_ПоложитьВ
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	WMSTables2.document КАК document
+ПОМЕСТИТЬ wms_documents
+ИЗ
+	WMSTables2 КАК WMSTables2
+ГДЕ
+	WMSTables2.pallet_number В
+			(ВЫБРАТЬ
+				ПриходСУТЗ.SSCC
+			ИЗ
+				ПриходСУТЗ)
+
+СГРУППИРОВАТЬ ПО
+	WMSTables2.document
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	WMSTables2.id КАК idd,
+	WMSTables2.message_type КАК message_type,
+	WMSTables2.plant КАК plant,
+	WMSTables2.sequence_number КАК sequence_number,
+	WMSTables2.wh_number КАК wh_number,
+	WMSTables2.origin КАК origin,
+	WMSTables2.document КАК document,
+	WMSTables2.ean_code КАК ean_code,
+	WMSTables2.item_code КАК item_code,
+	WMSTables2.su_type КАК su_type,
+	WMSTables2.number_of_cases КАК number_of_cases,
+	WMSTables2.pallet_number КАК pallet_number,
+	WMSTables2.best_before_date КАК best_before_date,
+	WMSTables2.production_date КАК production_date,
+	WMSTables2.production_line КАК production_line,
+	WMSTables2.production_time КАК production_time,
+	WMSTables2.pallet_status КАК pallet_status,
+	WMSTables2.verification_status КАК verification_status,
+	WMSTables2.write_date_time КАК write_date_time,
+	WMSTables2.read_status КАК read_status,
+	WMSTables2.read_date_time КАК read_date_time,
+	WMSTables2.day_night КАК day_night,
+	WMSTables2.pallet_return_status КАК pallet_return_status,
+	WMSTables2.safe_corners КАК safe_corners
+ПОМЕСТИТЬ wms_tables_all
+ИЗ
+	WMSTables2 КАК WMSTables2
+ГДЕ
+	WMSTables2.document В
+			(ВЫБРАТЬ
+				wms_documents.document
+			ИЗ
+				wms_documents)
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	ДвижениеПоСкладу.ПаллетнаяЭтикетка КАК ПаллетнаяЭтикетка,
+	ПаллетныеЭтикетки.Наименование КАК SSCC,
+	ДвижениеПоСкладу.ПоложитьВ КАК ПоложитьВ,
+	ДвижениеПоСкладу.ПоложитьВ.Стеллаж КАК ПоложитьВСтеллаж,
+	ДвижениеПоСкладу.ДокументОснование КАК ДокументОснование,
+	ДвижениеПоСкладу.Номенклатура КАК Номенклатура,
+	ДвижениеПоСкладу.Количество КАК Количество,
+	ВЫРАЗИТЬ(ВЫБОР
+			КОГДА ДвижениеПоСкладу.Номенклатура.КоличествоВУпаковке &gt; 0
+				ТОГДА ЦЕЛ(ДвижениеПоСкладу.Количество / ДвижениеПоСкладу.Номенклатура.КоличествоВУпаковке)
+			ИНАЧЕ 0
+		КОНЕЦ КАК ЧИСЛО(15, 0)) КАК КоличествоКоробок,
+	ДвижениеПоСкладу.ПоложитьВ.Кладовая КАК ПоложитьВКладовая
+ПОМЕСТИТЬ ПриходСУТЗСФильтромПоНомеруЗаказа
+ИЗ
+	Документ.ДвижениеПоСкладу КАК ДвижениеПоСкладу
+		ЛЕВОЕ СОЕДИНЕНИЕ Справочник.ПаллетныеЭтикетки КАК ПаллетныеЭтикетки
+		ПО ДвижениеПоСкладу.ПаллетнаяЭтикетка = ПаллетныеЭтикетки.Ссылка
+ГДЕ
+	ВЫРАЗИТЬ(ДвижениеПоСкладу.ДокументОснование КАК Документ.СпецификацияПрихода).ВидПрихода = &amp;ВидПрихода
+	И ДвижениеПоСкладу.Дата &gt; ДОБАВИТЬКДАТЕ(&amp;НачДатаПериода, ДЕНЬ, -30)
+	И ПаллетныеЭтикетки.Наименование В
+			(ВЫБРАТЬ
+				wms_tables_all.pallet_number
+			ИЗ
+				wms_tables_all)
+	И ДвижениеПоСкладу.ЧП_ПоложитьВ
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	ВложТаблица.SSCC КАК SSCC
+ПОМЕСТИТЬ all_sscc
+ИЗ
+	(ВЫБРАТЬ
+		ПриходСУТЗСФильтромПоНомеруЗаказа.SSCC КАК SSCC
+	ИЗ
+		ПриходСУТЗСФильтромПоНомеруЗаказа КАК ПриходСУТЗСФильтромПоНомеруЗаказа
+	
+	ОБЪЕДИНИТЬ ВСЕ
+	
+	ВЫБРАТЬ
+		wms_tables_all.pallet_number
+	ИЗ
+		wms_tables_all КАК wms_tables_all) КАК ВложТаблица
+
+СГРУППИРОВАТЬ ПО
+	ВложТаблица.SSCC
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	all_sscc.SSCC КАК SSCC,
+	wms_tables_all.document КАК document,
+	wms_tables_all.item_code КАК item_code,
+	wms_tables_all.write_date_time КАК write_date_time,
+	wms_tables_all.pallet_status КАК pallet_status,
+	wms_tables_all.number_of_cases КАК number_of_cases,
+	wms_tables_all.safe_corners КАК safe_corners,
+	ВЫБОР
+		КОГДА НоменклатураПагит.КоличествоУпаковокВПаллете &lt;&gt; wms_tables_all.number_of_cases
+			ТОГДА ИСТИНА
+		ИНАЧЕ ЛОЖЬ
+	КОНЕЦ КАК НЕполныйПАГИТ,
+	ПриходСУТЗСФильтромПоНомеруЗаказа.Номенклатура.Артикул КАК НоменклатураАртикул,
+	ПриходСУТЗСФильтромПоНомеруЗаказа.КоличествоКоробок КАК КоличествоКор,
+	ПриходСУТЗСФильтромПоНомеруЗаказа.ДокументОснование КАК ДокументОснование,
+	ПриходСУТЗСФильтромПоНомеруЗаказа.ПоложитьВКладовая КАК ПоложитьВКладовая,
+	ПриходСУТЗСФильтромПоНомеруЗаказа.ПоложитьВСтеллаж КАК ПоложитьВСтеллаж,
+	ВЫБОР
+		КОГДА ПриходСУТЗСФильтромПоНомеруЗаказа.Номенклатура.КоличествоУпаковокВПаллете &lt;&gt; ПриходСУТЗСФильтромПоНомеруЗаказа.КоличествоКоробок
+			ТОГДА ИСТИНА
+		ИНАЧЕ ЛОЖЬ
+	КОНЕЦ КАК НЕполныйСУТЗ,
+	wms_tables_all.pallet_return_status КАК pallet_return_status
+ИЗ
+	all_sscc КАК all_sscc
+		ЛЕВОЕ СОЕДИНЕНИЕ wms_tables_all КАК wms_tables_all
+		ПО all_sscc.SSCC = wms_tables_all.pallet_number
+		ЛЕВОЕ СОЕДИНЕНИЕ Справочник.Номенклатура КАК НоменклатураПагит
+		ПО (wms_tables_all.item_code = НоменклатураПагит.Артикул)
+		ЛЕВОЕ СОЕДИНЕНИЕ ПриходСУТЗСФильтромПоНомеруЗаказа КАК ПриходСУТЗСФильтромПоНомеруЗаказа
+		ПО all_sscc.SSCC = ПриходСУТЗСФильтромПоНомеруЗаказа.SSCC</query>
+	</dataSet>
+	<parameter>
+		<name>НачПериодаПагит</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Нач периода пагит</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:dateTime</v8:Type>
+			<v8:DateQualifiers>
+				<v8:DateFractions>DateTime</v8:DateFractions>
+			</v8:DateQualifiers>
+		</valueType>
+		<value xsi:type="xs:dateTime">0001-01-01T00:00:00</value>
+		<useRestriction>false</useRestriction>
+		<expression>НАЧАЛОПЕРИОДА(ДОБАВИТЬКДАТЕ(&amp;НачДатаПериода,"ДЕНЬ",-7),"ДЕНЬ")</expression>
+		<availableAsField>false</availableAsField>
+	</parameter>
+	<parameter>
+		<name>КонПериодаПагит</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Кон периода пагит</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:dateTime</v8:Type>
+			<v8:DateQualifiers>
+				<v8:DateFractions>DateTime</v8:DateFractions>
+			</v8:DateQualifiers>
+		</valueType>
+		<value xsi:type="xs:dateTime">0001-01-01T00:00:00</value>
+		<useRestriction>false</useRestriction>
+		<expression>КОНЕЦПЕРИОДА(ДОБАВИТЬКДАТЕ(&amp;НачДатаПериода,"ДЕНЬ",7),"ДЕНЬ")</expression>
+		<availableAsField>false</availableAsField>
+	</parameter>
+	<parameter>
+		<name>ВидПрихода</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Вид прихода</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type xmlns:d4p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d4p1:CatalogRef.ВариантыПриходаНаСклад</v8:Type>
+		</valueType>
+		<value xsi:nil="true"/>
+		<useRestriction>false</useRestriction>
+	</parameter>
+	<parameter>
+		<name>НачДатаПериода</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Нач дата периода</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:dateTime</v8:Type>
+			<v8:DateQualifiers>
+				<v8:DateFractions>DateTime</v8:DateFractions>
+			</v8:DateQualifiers>
+		</valueType>
+		<value xsi:type="xs:dateTime">0001-01-01T00:00:00</value>
+		<useRestriction>false</useRestriction>
+		<denyIncompleteValues>true</denyIncompleteValues>
+	</parameter>
+	<parameter>
+		<name>КонДатаПериода</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Кон дата периода</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:dateTime</v8:Type>
+			<v8:DateQualifiers>
+				<v8:DateFractions>DateTime</v8:DateFractions>
+			</v8:DateQualifiers>
+		</valueType>
+		<value xsi:type="xs:dateTime">0001-01-01T00:00:00</value>
+		<useRestriction>false</useRestriction>
+		<denyIncompleteValues>true</denyIncompleteValues>
+	</parameter>
+	<parameter>
+		<name>docfilter</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Фильтр по заказу на производство</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:string</v8:Type>
+			<v8:StringQualifiers>
+				<v8:Length>20</v8:Length>
+				<v8:AllowedLength>Variable</v8:AllowedLength>
+			</v8:StringQualifiers>
+		</valueType>
+		<useRestriction>false</useRestriction>
+		<valueListAllowed>true</valueListAllowed>
+	</parameter>
+	<parameter>
+		<name>item_code</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Фильтр по item code</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:string</v8:Type>
+			<v8:StringQualifiers>
+				<v8:Length>20</v8:Length>
+				<v8:AllowedLength>Variable</v8:AllowedLength>
+			</v8:StringQualifiers>
+		</valueType>
+		<value xsi:type="xs:string"/>
+		<useRestriction>false</useRestriction>
+	</parameter>
+	<settingsVariant>
+		<dcsset:name>Основной</dcsset:name>
+		<dcsset:presentation xsi:type="xs:string">Основной</dcsset:presentation>
+		<dcsset:settings xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows">
+			<dcsset:selection>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>document</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>item_code</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>number_of_cases</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>pallet_status</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>pallet_return_status</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>safe_corners</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>SSCC</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>write_date_time</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ДокументОснование</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>КоличествоКор</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>НоменклатураАртикул</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ПоложитьВКладовая</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ПоложитьВСтеллаж</dcsset:field>
+				</dcsset:item>
+			</dcsset:selection>
+			<dcsset:dataParameters>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>ВидПрихода</dcscor:parameter>
+					<dcscor:value xsi:nil="true"/>
+					<dcsset:userSettingID>98da9a1a-2eaa-416e-b64a-9fcdaab9b9fa</dcsset:userSettingID>
+					<dcsset:userSettingPresentation xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Вид прихода</v8:content>
+						</v8:item>
+					</dcsset:userSettingPresentation>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>НачДатаПериода</dcscor:parameter>
+					<dcscor:value xsi:type="xs:dateTime">0001-01-01T00:00:00</dcscor:value>
+					<dcsset:userSettingID>10698a10-3adf-485f-8dc7-3bbad015c778</dcsset:userSettingID>
+					<dcsset:userSettingPresentation xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Период выборки с</v8:content>
+						</v8:item>
+					</dcsset:userSettingPresentation>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>КонДатаПериода</dcscor:parameter>
+					<dcscor:value xsi:type="xs:dateTime">0001-01-01T00:00:00</dcscor:value>
+					<dcsset:userSettingID>c3070f6e-7520-4a62-ae86-da44bf51059c</dcsset:userSettingID>
+					<dcsset:userSettingPresentation xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>по</v8:content>
+						</v8:item>
+					</dcsset:userSettingPresentation>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:use>false</dcscor:use>
+					<dcscor:parameter>docfilter</dcscor:parameter>
+					<dcscor:value xsi:nil="true"/>
+					<dcsset:userSettingID>72e8f812-484e-4a63-b259-26d1047ee421</dcsset:userSettingID>
+					<dcsset:userSettingPresentation xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Фильтр по номеру производственного заказа</v8:content>
+						</v8:item>
+					</dcsset:userSettingPresentation>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:use>false</dcscor:use>
+					<dcscor:parameter>item_code</dcscor:parameter>
+					<dcscor:value xsi:type="xs:string"/>
+					<dcsset:userSettingID>cdd50c0c-2334-4c3e-bd6a-981d1722cc48</dcsset:userSettingID>
+				</dcscor:item>
+			</dcsset:dataParameters>
+			<dcsset:order>
+				<dcsset:item xsi:type="dcsset:OrderItemField">
+					<dcsset:field>SSCC</dcsset:field>
+					<dcsset:orderType>Asc</dcsset:orderType>
+				</dcsset:item>
+			</dcsset:order>
+			<dcsset:item xsi:type="dcsset:StructureItemGroup">
+				<dcsset:order>
+					<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+				</dcsset:order>
+				<dcsset:selection>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>SSCC</dcsset:field>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>document</dcsset:field>
+						<dcsset:lwsTitle>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Произв.заказ</v8:content>
+							</v8:item>
+						</dcsset:lwsTitle>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>item_code</dcsset:field>
+						<dcsset:lwsTitle>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>SCU</v8:content>
+							</v8:item>
+						</dcsset:lwsTitle>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>write_date_time</dcsset:field>
+						<dcsset:lwsTitle>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Дата/время</v8:content>
+							</v8:item>
+						</dcsset:lwsTitle>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>pallet_status</dcsset:field>
+						<dcsset:lwsTitle>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Статус</v8:content>
+							</v8:item>
+						</dcsset:lwsTitle>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>pallet_return_status</dcsset:field>
+						<dcsset:lwsTitle>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Статус возврата</v8:content>
+							</v8:item>
+						</dcsset:lwsTitle>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>number_of_cases</dcsset:field>
+						<dcsset:lwsTitle>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Кол-во коробок</v8:content>
+							</v8:item>
+						</dcsset:lwsTitle>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>safe_corners</dcsset:field>
+						<dcsset:lwsTitle>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Уголок</v8:content>
+							</v8:item>
+						</dcsset:lwsTitle>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>НЕполныйПАГИТ</dcsset:field>
+						<dcsset:lwsTitle>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Неполн.</v8:content>
+							</v8:item>
+						</dcsset:lwsTitle>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>НоменклатураАртикул</dcsset:field>
+						<dcsset:lwsTitle>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>SCU СУТЗ</v8:content>
+							</v8:item>
+						</dcsset:lwsTitle>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>КоличествоКор</dcsset:field>
+						<dcsset:lwsTitle>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Кол.кор СУТЗ</v8:content>
+							</v8:item>
+						</dcsset:lwsTitle>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>ДокументОснование</dcsset:field>
+						<dcsset:lwsTitle>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Спецификация</v8:content>
+							</v8:item>
+						</dcsset:lwsTitle>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>ПоложитьВКладовая</dcsset:field>
+						<dcsset:lwsTitle>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Кладовая</v8:content>
+							</v8:item>
+						</dcsset:lwsTitle>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>ПоложитьВСтеллаж</dcsset:field>
+						<dcsset:lwsTitle>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Стеллаж</v8:content>
+							</v8:item>
+						</dcsset:lwsTitle>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>НЕполныйСУТЗ</dcsset:field>
+						<dcsset:lwsTitle>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Неполн. СУТЗ</v8:content>
+							</v8:item>
+						</dcsset:lwsTitle>
+					</dcsset:item>
+				</dcsset:selection>
+			</dcsset:item>
+		</dcsset:settings>
+	</settingsVariant>
+</DataCompositionSchema>

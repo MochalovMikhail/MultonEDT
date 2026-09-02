@@ -1,0 +1,394 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="9cd613f0-7a6b-42fc-b0bf-f21a49bde6c4">
+  <producedTypes>
+    <selectionType typeId="c0184a33-bfa7-4dd9-bc10-0743f4cc3ca9" valueTypeId="1b42fea9-6bf8-41d4-b4b2-a9d42463b574"/>
+    <listType typeId="402d2863-3726-47fe-9fbb-6c3a78c8c26a" valueTypeId="a4692d20-46a9-415d-abe9-9f30ae2fca1f"/>
+    <managerType typeId="d44500a9-024a-4956-86f8-9c4913c80af9" valueTypeId="ea0abc28-a713-4c35-8b05-9697c7c7db24"/>
+    <recordSetType typeId="b63d26cb-6240-46b5-9618-b9e0090ade94" valueTypeId="ac0a78b9-ea8a-4dad-a3b1-636c59973fe3"/>
+    <recordKeyType typeId="b6651679-e70b-409c-9ec4-ef952a5905d7" valueTypeId="5860d8da-87b6-495e-b275-98712ee34544"/>
+    <recordType typeId="cd955543-34c6-447c-852f-441e17080a99" valueTypeId="48f28026-12d0-40bc-a2e3-185dc2154850"/>
+    <recordManagerType typeId="ed68de4b-9f64-4a05-9adc-3b98ab42c69d" valueTypeId="d00fa2a5-73c2-48de-9456-6eb8a43cc8e8"/>
+  </producedTypes>
+  <name>ОчередьВыгрузкиСообщенийUTrace</name>
+  <synonym>
+    <key>ru</key>
+    <value>Очередь выгрузки сообщений Utrace</value>
+  </synonym>
+  <dataHistory>Use</dataHistory>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <defaultRecordForm>InformationRegister.ОчередьВыгрузкиСообщенийUTrace.Form.ФормаЗаписи</defaultRecordForm>
+  <defaultListForm>InformationRegister.ОчередьВыгрузкиСообщенийUTrace.Form.ФормаСписка</defaultListForm>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <enableTotalsSliceLast>true</enableTotalsSliceLast>
+  <recordPresentation>
+    <key>ru</key>
+    <value>Очередь выгрузки сообщений Utrace</value>
+  </recordPresentation>
+  <extendedRecordPresentation>
+    <key>ru</key>
+    <value>Очередь выгрузки сообщений Utrace</value>
+  </extendedRecordPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>Очередь выгрузки сообщений Utrace</value>
+  </listPresentation>
+  <extendedListPresentation>
+    <key>ru</key>
+    <value>Очередь выгрузки сообщений Utrace</value>
+  </extendedListPresentation>
+  <resources uuid="27b22a19-a938-4ae7-8782-64ba60f026b3">
+    <name>OperationType</name>
+    <synonym>
+      <key>ru</key>
+      <value>Тип операции</value>
+    </synonym>
+    <comment>Список допустимых значений</comment>
+    <type>
+      <types>EnumRef.ТипыОперацийUTrace</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <indexing>Index</indexing>
+  </resources>
+  <resources uuid="e19ffea5-963e-40d2-89d4-7e955798b4a1">
+    <name>АвторВыгрузки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Автор выгрузки</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Пользователи</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="f30f7cd3-5567-4ccc-84c6-5463f002869b">
+    <name>ВремяДобавленияЗадания</name>
+    <synonym>
+      <key>ru</key>
+      <value>Время добавления задания</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="a83ccce8-6346-44a3-945a-25222b0e4e26">
+    <name>ВремяВыгрузкиЗадания</name>
+    <synonym>
+      <key>ru</key>
+      <value>Время выгрузки задания</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="4fb8f3be-1744-4b35-add4-3c89d17055b6">
+    <name>ЗависитОтЗадания</name>
+    <synonym>
+      <key>ru</key>
+      <value>Зависит от задания</value>
+    </synonym>
+    <comment>Задание может быть выполнено после выполнения задания-владельца</comment>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>36</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <attributes uuid="e7704830-fec9-4c49-85b5-0e6bff555af6">
+    <name>operationBody</name>
+    <synonym>
+      <key>ru</key>
+      <value>Operation body</value>
+    </synonym>
+    <comment>Структурированное тело сообщения </comment>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+  </attributes>
+  <attributes uuid="e9dba3ab-0eb5-4d48-bc5d-c8e49edb5e56">
+    <name>ResponseStatus</name>
+    <synonym>
+      <key>ru</key>
+      <value>Response status</value>
+    </synonym>
+    <comment>Статус ответа сервера UTrace</comment>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>5</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="922cb9e9-7913-4cde-b1ac-4a73a1304a6d">
+    <name>Error</name>
+    <synonym>
+      <key>ru</key>
+      <value>Error</value>
+    </synonym>
+    <comment>Наименование ошибки</comment>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>50</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="09059610-4c8b-476a-a755-42d2d44951c8">
+    <name>Message</name>
+    <synonym>
+      <key>ru</key>
+      <value>Message</value>
+    </synonym>
+    <comment>Описание ошибки</comment>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="94ae37b1-d20b-46b0-bdc3-8500d8f71c61">
+    <name>Timestamp</name>
+    <synonym>
+      <key>ru</key>
+      <value>Timestamp</value>
+    </synonym>
+    <comment>Timestamp</comment>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>27</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="c21ba657-0df3-47c8-9e65-38c2335dcd11">
+    <name>НомерПаллетаСАП</name>
+    <synonym>
+      <key>ru</key>
+      <value>Номер паллета САП</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="3f0c66a8-3816-4017-b31e-947e92ecd4e6">
+    <name>ДокументВыгрузкиРеквизит</name>
+    <synonym>
+      <key>ru</key>
+      <value>Документ выгрузки реквизит</value>
+    </synonym>
+    <comment>Идентификатор сообщения в системе Utrace HUB</comment>
+    <type>
+      <types>DocumentRef.ЗаказПоставщику</types>
+      <types>DocumentRef.ВозвратТоваровОтПокупателя</types>
+      <types>DocumentRef.ЗаявкаПокупателя</types>
+      <types>String</types>
+      <types>DocumentRef.СпецификацияРасхода</types>
+      <stringQualifiers>
+        <length>36</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="8bf7591c-5a14-44c2-b1d8-c2c41596bc86">
+    <name>СтатусОбменаUTrace</name>
+    <synonym>
+      <key>ru</key>
+      <value>Статус обмена Utrace</value>
+    </synonym>
+    <type>
+      <types>EnumRef.СтатусОбменаUTrace</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <indexing>Index</indexing>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="2847c2de-3913-4e97-b0cd-ed286d8eb02f">
+    <name>ExternalID</name>
+    <synonym>
+      <key>ru</key>
+      <value>External ID</value>
+    </synonym>
+    <comment>External ID</comment>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>36</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="9c0d9853-7014-482f-af69-5ccc44781d5a">
+    <name>operationBodyValueStorage</name>
+    <synonym>
+      <key>ru</key>
+      <value>Operation body value storage</value>
+    </synonym>
+    <comment>Operation body value storage</comment>
+    <type>
+      <types>ValueStorage</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <dimensions uuid="9224294e-4d61-47f7-a813-50742b4f9382">
+    <name>ДокументВыгрузки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Документ выгрузки</value>
+    </synonym>
+    <comment>Документ выгрузки</comment>
+    <type>
+      <types>DocumentRef.ЗаказПоставщику</types>
+      <types>DocumentRef.ВозвратТоваровОтПокупателя</types>
+      <types>DocumentRef.ЗаявкаПокупателя</types>
+      <types>String</types>
+      <stringQualifiers>
+        <length>36</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <denyIncompleteValues>true</denyIncompleteValues>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="2fe85021-c40f-41c0-b3c5-d219d6da0a7f">
+    <name>ИдентификаторЗапроса</name>
+    <synonym>
+      <key>ru</key>
+      <value>Идентификатор запроса</value>
+    </synonym>
+    <comment>Идентификатор сообщения в СУТЗ</comment>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>36</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <indexing>Index</indexing>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="bc1fde33-fca6-48bd-816a-6855691db140">
+    <name>ЗаданиеВыполнено</name>
+    <synonym>
+      <key>ru</key>
+      <value>Задание выполнено</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <indexing>Index</indexing>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <forms uuid="ef94d36b-83ae-4262-8917-9355982d6094">
+    <name>ФормаЗаписи</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма записи</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="87c6bcd5-6e21-4c05-a76e-1b39f5f82106">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:InformationRegister>

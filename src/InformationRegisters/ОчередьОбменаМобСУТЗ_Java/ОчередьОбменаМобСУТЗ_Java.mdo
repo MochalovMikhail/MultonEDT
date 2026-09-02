@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="89b1c4dd-0141-404b-9de8-8fdd9391c137">
+  <producedTypes>
+    <selectionType typeId="64c144d7-6637-4295-b7eb-a058d1abdda4" valueTypeId="86a4ecfb-7ece-4c37-913b-086dd37fdc8e"/>
+    <listType typeId="3d999c1f-dc22-443d-b478-b5c035e2789e" valueTypeId="245b4cb3-2660-4f2a-adb3-b1848d33e810"/>
+    <managerType typeId="32c1178e-7d33-487f-aa04-5488bdf093cd" valueTypeId="654f153c-e819-4729-b1df-6467166b4869"/>
+    <recordSetType typeId="4ed8e8e7-1443-4f03-aa33-aaf73cd1513e" valueTypeId="650414d2-7e32-45e9-a178-25d187afcb71"/>
+    <recordKeyType typeId="9edde920-19b9-4a02-b018-87189ade5f88" valueTypeId="fc9f514d-2b3b-4c88-9686-bb06fdac3c04"/>
+    <recordType typeId="65cfb6a7-e7f0-4503-a228-6e115a8f81c6" valueTypeId="97ca69bf-1db0-49b6-8f2c-ed05eac68b0e"/>
+    <recordManagerType typeId="e71401ed-7243-4c0a-af35-3070b16fa353" valueTypeId="9cf26a4c-a971-4ca3-9ab1-af8ea4c251f7"/>
+  </producedTypes>
+  <name>ОчередьОбменаМобСУТЗ_Java</name>
+  <synonym>
+    <key>ru</key>
+    <value>Очередь обмена моб СУТЗ java</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <defaultRecordForm>InformationRegister.ОчередьОбменаМобСУТЗ_Java.Form.ФормаЗаписи</defaultRecordForm>
+  <defaultListForm>InformationRegister.ОчередьОбменаМобСУТЗ_Java.Form.ФормаСписка</defaultListForm>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <informationRegisterPeriodicity>Second</informationRegisterPeriodicity>
+  <mainFilterOnPeriod>true</mainFilterOnPeriod>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <enableTotalsSliceLast>true</enableTotalsSliceLast>
+  <recordPresentation>
+    <key>ru</key>
+    <value>Очередь обмена моб СУТЗ java</value>
+  </recordPresentation>
+  <extendedRecordPresentation>
+    <key>ru</key>
+    <value>Очередь обмена моб СУТЗ java</value>
+  </extendedRecordPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>Очередь обмена моб СУТЗ java</value>
+  </listPresentation>
+  <extendedListPresentation>
+    <key>ru</key>
+    <value>Очередь обмена моб СУТЗ java</value>
+  </extendedListPresentation>
+  <resources uuid="f131340f-025e-43ee-8351-0e19f34ac683">
+    <name>СтатусОтправкиJava</name>
+    <synonym>
+      <key>ru</key>
+      <value>Статус отправки документа в JAVA</value>
+    </synonym>
+    <type>
+      <types>EnumRef.СтатусОперацииМобСУТЗ</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="a0ae92a0-4ad9-4439-959b-6d59ac278e5c">
+    <name>ПриоритетВыполнения</name>
+    <synonym>
+      <key>ru</key>
+      <value>Приоритет выполнения</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="8b38ea54-ba03-46ca-91f3-a2572661397f">
+    <name>АвторОтправки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Автор отправки</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Пользователи</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="2aae4c47-1400-40e6-a03e-effbef323bec">
+    <name>НазначеноСотруднику</name>
+    <synonym>
+      <key>ru</key>
+      <value>Назначено сотруднику</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Пользователи</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="55c0bfb7-107e-45d5-8437-358b5da3796a">
+    <name>Документ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Документ</value>
+    </synonym>
+    <type>
+      <types>DocumentRef</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <denyIncompleteValues>true</denyIncompleteValues>
+    <indexing>Index</indexing>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <forms uuid="d8929e1a-ba97-4df3-9c8b-bede11dbd0bb">
+    <name>ФормаЗаписи</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма записи</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="7d8a47ee-3bb1-49b9-bc8c-09fdecf793a8">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:InformationRegister>

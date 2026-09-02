@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="02054bba-8408-46c2-a46e-74fd5ba14555">
+  <producedTypes>
+    <refType typeId="8fd61d86-18ae-4a21-be20-e3a22039ea90" valueTypeId="068da292-4361-4949-b82c-11be60e9f6c4"/>
+    <listType typeId="0d0af341-9b36-4007-b5be-deb1c75c504a" valueTypeId="1cd06f64-af92-4f79-a356-3bfb125eda09"/>
+    <managerType typeId="edd948d1-6799-4d37-b7e3-c4a033cb418d" valueTypeId="d6bfc594-7d79-47f1-b981-d9bdae5e6a75"/>
+  </producedTypes>
+  <name>ВидыОперацийКомплектацияНоменклатуры</name>
+  <synonym>
+    <key>ru</key>
+    <value>Виды операций документа &quot;Комплектация нменклатуры&quot;</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>QuickChoice</choiceMode>
+  <enumValues uuid="dc445bbf-960d-4615-9947-3534087fd231">
+    <name>Комплектация</name>
+    <synonym>
+      <key>ru</key>
+      <value>комплектация</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="23911265-f692-4c52-b9ad-757d21f3e4ec">
+    <name>Разукомплектация</name>
+    <synonym>
+      <key>ru</key>
+      <value>разукомплектация</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

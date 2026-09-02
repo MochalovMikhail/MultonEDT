@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="6f500a4f-6549-4f89-98bf-0e13ca838a43">
+  <producedTypes>
+    <refType typeId="d343e4c4-e239-4674-b6bd-8b7004860d63" valueTypeId="75611041-1c66-4072-8564-34ac6f77f96c"/>
+    <listType typeId="1adbf706-04d4-4ef6-b990-7173d20814b3" valueTypeId="8b298595-d3fa-4423-91e7-c20e38aac06f"/>
+    <managerType typeId="088b8d10-aea7-4f91-8bd4-08fba37bfa92" valueTypeId="c9e4ccf9-b917-4c7d-8ba8-1efa75878c6b"/>
+  </producedTypes>
+  <name>ДопПризнакиСерий</name>
+  <synonym>
+    <key>ru</key>
+    <value>Доп признаки серий</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <defaultListForm>Enum.ДопПризнакиСерий.Form.ФормаСписка</defaultListForm>
+  <defaultChoiceForm>Enum.ДопПризнакиСерий.Form.ФормаВыбора</defaultChoiceForm>
+  <listPresentation>
+    <key>ru</key>
+    <value>Дополнительные признаки серий</value>
+  </listPresentation>
+  <enumValues uuid="d265ec35-bd64-4032-9115-38619107ba47">
+    <name>Брак</name>
+    <synonym>
+      <key>ru</key>
+      <value>Брак</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="37148238-5601-4ca5-95db-f64fe9a26ee7">
+    <name>Стоп</name>
+    <synonym>
+      <key>ru</key>
+      <value>Стоп</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="9e751498-86ed-4f82-b812-d51004a8f2a5">
+    <name>Возвр</name>
+    <synonym>
+      <key>ru</key>
+      <value>Возвр</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="a1f81c2d-9b28-4e1a-ae5f-3ea35e1709c1">
+    <name>Фальсификат</name>
+    <synonym>
+      <key>ru</key>
+      <value>Фальсификат</value>
+    </synonym>
+  </enumValues>
+  <forms uuid="4d576f36-b3a7-4796-a190-7f9555b027d5">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="0fe33eac-e3b4-46fe-93b3-567429b684f3">
+    <name>ФормаВыбора</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма выбора</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:Enum>

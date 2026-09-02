@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4822348d-0871-47aa-970f-722a9f4544f3">
+  <name>Пагит</name>
+  <synonym>
+    <key>ru</key>
+    <value>Пагит</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>ExternalDataSource.Pagit_Exchange.Table.dbo_WmsTables</content>
+  <parentSubsystem>Subsystem.МобильнаяСУТЗ.Subsystem.ВнешниеИсточники</parentSubsystem>
+</mdclass:Subsystem>

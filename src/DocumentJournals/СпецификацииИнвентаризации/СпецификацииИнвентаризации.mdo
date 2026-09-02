@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DocumentJournal xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="30b89982-0a56-468a-a035-cec17f46b242">
+  <producedTypes>
+    <selectionType typeId="de67da77-3073-49fa-9e7a-1557d839fab1" valueTypeId="1e63cd84-a017-4584-af56-3647d31e318f"/>
+    <listType typeId="005373e1-b900-486a-8067-c062194737bc" valueTypeId="c40334e4-c116-4b42-915a-858d83557299"/>
+    <managerType typeId="ffb78a69-234d-4e87-aa38-b74e16558826" valueTypeId="dbb3a9bf-f794-456b-92f4-bf36d404b5fa"/>
+  </producedTypes>
+  <name>СпецификацииИнвентаризации</name>
+  <synonym>
+    <key>ru</key>
+    <value>Спецификации инвентаризации</value>
+  </synonym>
+  <defaultForm>DocumentJournal.СпецификацииИнвентаризации.Form.ФормаСписка</defaultForm>
+  <useStandardCommands>true</useStandardCommands>
+  <registeredDocuments>Document.ПересчетСклада</registeredDocuments>
+  <registeredDocuments>Document.БлокировкаДвиженийСУТЗ</registeredDocuments>
+  <registeredDocuments>Document.УправленческийОстаток</registeredDocuments>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Type</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Date</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Posted</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>DeletionMark</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Number</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <listPresentation>
+    <key>ru</key>
+    <value>Инвентаризации</value>
+  </listPresentation>
+  <extendedListPresentation>
+    <key>ru</key>
+    <value>Инвентаризации</value>
+  </extendedListPresentation>
+  <columns uuid="9f32c25e-54ec-4c3d-80e4-dca6b694d422">
+    <name>Получатель</name>
+    <synonym>
+      <key>ru</key>
+      <value>Получатель</value>
+    </synonym>
+    <references>Document.ПересчетСклада.Attribute.КладоваяПолучатель</references>
+  </columns>
+  <columns uuid="11209c09-cf9b-4bd4-8f07-5d969edae259">
+    <name>КоличествоПлан</name>
+    <synonym>
+      <key>ru</key>
+      <value>Количество план</value>
+    </synonym>
+    <references>Document.ПересчетСклада.Attribute.ИтогоКоличествоПлан</references>
+    <references>Document.УправленческийОстаток.Attribute.ИтогоКоличество</references>
+  </columns>
+  <columns uuid="316fce20-392f-40d0-a682-1f7b2ba28c6f">
+    <name>КоличествоФакт</name>
+    <synonym>
+      <key>ru</key>
+      <value>Количество факт</value>
+    </synonym>
+    <references>Document.ПересчетСклада.Attribute.ИтогоКоличествоФакт</references>
+  </columns>
+  <columns uuid="88d86112-978f-450e-a0b5-1e9cd2e92554">
+    <name>ДокументОснование</name>
+    <synonym>
+      <key>ru</key>
+      <value>Документ основание</value>
+    </synonym>
+    <references>Document.ПересчетСклада.Attribute.ДокументОснование</references>
+    <references>Document.УправленческийОстаток.Attribute.ДокументОснование</references>
+  </columns>
+  <columns uuid="676f2f8a-4edc-44cf-96d2-0e9349b18941">
+    <name>Комментарий</name>
+    <synonym>
+      <key>ru</key>
+      <value>Комментарий</value>
+    </synonym>
+    <references>Document.ПересчетСклада.Attribute.Комментарий</references>
+    <references>Document.БлокировкаДвиженийСУТЗ.Attribute.Комментарий</references>
+    <references>Document.УправленческийОстаток.Attribute.Комментарий</references>
+  </columns>
+  <columns uuid="014b9983-99d3-498a-aabc-fa62c0ceef5d">
+    <name>Организация</name>
+    <synonym>
+      <key>ru</key>
+      <value>Организация</value>
+    </synonym>
+    <references>Document.ПересчетСклада.Attribute.Организация</references>
+  </columns>
+  <forms uuid="5960f3e8-f50b-41d0-872f-fbc6a54b9d0b">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:DocumentJournal>

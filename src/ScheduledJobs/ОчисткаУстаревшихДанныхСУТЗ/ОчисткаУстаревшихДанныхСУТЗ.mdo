@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:ScheduledJob xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b321d3af-a6f1-42dc-98e7-96f8941c6580">
+  <name>ОчисткаУстаревшихДанныхСУТЗ</name>
+  <synonym>
+    <key>ru</key>
+    <value>Очистка устаревших данных СУТЗ</value>
+  </synonym>
+  <methodName>CommonModule.омОчисткаУстаревшихДанныхСУТЗ.ДиспетчерВызова_600</methodName>
+  <description>Очистка устаревших данных СУТЗ</description>
+  <key>Очистка устаревших данных СУТЗ</key>
+  <restartCountOnFailure>3</restartCountOnFailure>
+  <restartIntervalOnFailure>120</restartIntervalOnFailure>
+</mdclass:ScheduledJob>

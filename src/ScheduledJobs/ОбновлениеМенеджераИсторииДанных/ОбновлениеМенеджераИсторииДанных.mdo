@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:ScheduledJob xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="cf9aea03-7f6a-47c9-aea0-3e27b7604044">
+  <name>ОбновлениеМенеджераИсторииДанных</name>
+  <synonym>
+    <key>ru</key>
+    <value>Обновление менеджера истории данных</value>
+  </synonym>
+  <methodName>CommonModule.омВызовРегламентногоЗадания.ВыполнитьОбновлениеМенеджераИсторииДанных</methodName>
+  <description>Обновление менеджера истории данных</description>
+  <key>Обновление менеджера истории данных</key>
+  <use>true</use>
+  <restartCountOnFailure>3</restartCountOnFailure>
+  <restartIntervalOnFailure>10</restartIntervalOnFailure>
+</mdclass:ScheduledJob>

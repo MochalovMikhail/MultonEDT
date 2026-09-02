@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ed0f6491-9bd9-44dc-9a8c-f512caf8f692">
+  <producedTypes>
+    <selectionType typeId="d8fba57e-0799-48aa-82b7-a7b8851b530d" valueTypeId="2c07be5a-ffd2-4d09-ba91-91ec09c4cb8d"/>
+    <listType typeId="9f575184-07a6-49b0-9e05-8e3531b534f7" valueTypeId="9685a3ec-b180-454b-96d1-bfe047f9a7fa"/>
+    <managerType typeId="3d8069f0-41ee-4d0b-b763-db6f1338d088" valueTypeId="47de5d0e-834a-49a4-b009-2f062b0c119e"/>
+    <recordSetType typeId="06eda9d1-a4d3-46c3-b85e-161f94dbd992" valueTypeId="1c3e2a3b-bc49-4e81-9286-fdc15c7c5fb8"/>
+    <recordKeyType typeId="c821377e-3ff5-43b6-9dfe-56a3e64f1f12" valueTypeId="41dfa3e9-1023-4232-b450-91648123ad12"/>
+    <recordType typeId="7cdc6a75-8a41-497e-ab00-f173e6986578" valueTypeId="c186cc91-84a9-41ca-b502-8a6766f52b16"/>
+    <recordManagerType typeId="682deb12-ea5e-4ce8-ae06-ecf713825917" valueTypeId="e29ebc05-961a-4f34-81e5-b65d5d0a185e"/>
+  </producedTypes>
+  <name>СтатусыОтбораСборки</name>
+  <synonym>
+    <key>ru</key>
+    <value>Статусы отбора сборки</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <defaultRecordForm>InformationRegister.СтатусыОтбораСборки.Form.ФормаЗаписи</defaultRecordForm>
+  <defaultListForm>InformationRegister.СтатусыОтбораСборки.Form.ФормаСписка</defaultListForm>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <enableTotalsSliceLast>true</enableTotalsSliceLast>
+  <recordPresentation>
+    <key>ru</key>
+    <value>Статус отбора сборки</value>
+  </recordPresentation>
+  <extendedRecordPresentation>
+    <key>ru</key>
+    <value>Статус отбора сборки</value>
+  </extendedRecordPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>Статусы отбора сборки</value>
+  </listPresentation>
+  <extendedListPresentation>
+    <key>ru</key>
+    <value>Статусы отбора сборки</value>
+  </extendedListPresentation>
+  <resources uuid="f5b13151-f47c-4672-b8d9-1cedce40f229">
+    <name>СтатусОтбораСборки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Статус отбора сборки</value>
+    </synonym>
+    <type>
+      <types>EnumRef.СтатусыОтбораСборки</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="477cd98e-82cf-4f81-8303-e9cbcf0d1775">
+    <name>РасходныйДокумент</name>
+    <synonym>
+      <key>ru</key>
+      <value>Расходный документ</value>
+    </synonym>
+    <type>
+      <types>DocumentRef.ЗаявкаПокупателя</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <denyIncompleteValues>true</denyIncompleteValues>
+    <indexing>Index</indexing>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <forms uuid="cd5271cd-d0f0-43f5-9ad1-aede1c32c61d">
+    <name>ФормаЗаписи</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма записи</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="d2d1ce77-a9a8-4988-a0cd-7b1a870a29dd">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:InformationRegister>

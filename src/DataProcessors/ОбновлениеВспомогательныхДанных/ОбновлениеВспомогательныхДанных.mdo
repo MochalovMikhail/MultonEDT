@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a174b26a-2c82-4ff4-b12d-55aa41cb9292">
+  <producedTypes>
+    <objectType typeId="d9003491-b3ac-4c8a-9b0e-f734e403fb8f" valueTypeId="daa99f02-7335-4619-937e-eb2e1522bda5"/>
+    <managerType typeId="7b4a9d66-e825-4e86-adbd-7168d867914c" valueTypeId="29fe4e5b-44ba-44b7-b83e-1ff59b5426f6"/>
+  </producedTypes>
+  <name>ОбновлениеВспомогательныхДанных</name>
+  <synonym>
+    <key>ru</key>
+    <value>Обновление вспомогательных данных</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>DataProcessor.ОбновлениеВспомогательныхДанных.Form.Форма</defaultForm>
+  <help>
+    <pages>
+      <lang>ru</lang>
+    </pages>
+  </help>
+  <forms uuid="1f455420-95dd-490e-8483-fbff942d7a6d">
+    <name>Форма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <commands uuid="e4a2194d-ff8a-4e8c-9c6a-8affc2d78c01">
+    <name>ОбновлениеВспомогательныхДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Обновление вспомогательных данных</value>
+    </synonym>
+    <group>NavigationPanelOrdinary</group>
+    <representation>Auto</representation>
+  </commands>
+</mdclass:DataProcessor>

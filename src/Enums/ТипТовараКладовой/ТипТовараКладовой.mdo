@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d1cc947a-2287-4134-acc5-275fab2a1e5d">
+  <producedTypes>
+    <refType typeId="af9efe8f-e191-4596-917c-78c898a4c445" valueTypeId="120ca416-1efb-426e-8979-52b956fe6f66"/>
+    <listType typeId="b9e4e2da-4b93-4dbc-a6fc-67bb6a65532d" valueTypeId="04302471-d710-425c-bdba-bfedee9abbf1"/>
+    <managerType typeId="323a57b9-a8df-48e8-8984-bf656afc089e" valueTypeId="c14fffe7-6e88-48e4-be36-79419589a9c8"/>
+  </producedTypes>
+  <name>ТипТовараКладовой</name>
+  <synonym>
+    <key>ru</key>
+    <value>Тип товара кладовой</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="e78beb2f-a197-4306-ab62-71d0a4c2ed6f">
+    <name>КондиционныйТовар</name>
+    <synonym>
+      <key>ru</key>
+      <value>Кондиционный товар</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="769a501e-f53f-472d-8121-4cf92f2b48f3">
+    <name>БракованныйТовар</name>
+    <synonym>
+      <key>ru</key>
+      <value>Бракованный товар</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="18424e1d-c571-40d1-b045-2123a36d180c">
+    <name>КарантинныйТовар</name>
+    <synonym>
+      <key>ru</key>
+      <value>Карантинный товар</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d4311fcf-dea2-4156-8bca-9fa7c37c03d3">
+  <producedTypes>
+    <refType typeId="edf0869b-1f19-4209-aa4c-86eba17b09ff" valueTypeId="75fdde32-14b5-4a5f-bc88-fbb1e4743140"/>
+    <listType typeId="f73ce0e5-ed15-445f-95bd-8eab731b2698" valueTypeId="e7556b7b-9e5e-487f-a507-19695d513b28"/>
+    <managerType typeId="6c1da932-d830-4bdc-94a1-4e0b50a7ac56" valueTypeId="5c18688f-b7ae-414a-be25-a22dd53b1281"/>
+  </producedTypes>
+  <name>ТребованияПоСертификатам</name>
+  <synonym>
+    <key>ru</key>
+    <value>Требования по сертификатам</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <defaultListForm>Enum.ТребованияПоСертификатам.Form.ФормаСписка</defaultListForm>
+  <defaultChoiceForm>Enum.ТребованияПоСертификатам.Form.ФормаВыбора</defaultChoiceForm>
+  <enumValues uuid="07052146-50d1-4fcb-b375-2a3519056e0b">
+    <name>ТребованиеОригинала</name>
+    <synonym>
+      <key>ru</key>
+      <value>Требование оригинала</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="e1de1b17-e96f-4254-bff6-b5bf780602ba">
+    <name>ТребованияКопии</name>
+    <synonym>
+      <key>ru</key>
+      <value>Требования копии</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="0ed4968a-c431-4c95-8b5d-4e14e677b391">
+    <name>СертификатНеТребуется</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сертификат не требуется</value>
+    </synonym>
+  </enumValues>
+  <forms uuid="7465f576-04a5-4945-a0e0-538cdf442a57">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="f0876543-0459-4663-945a-ff8286122ca6">
+    <name>ФормаВыбора</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма выбора</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:Enum>

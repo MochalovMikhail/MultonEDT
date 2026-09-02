@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a6b9602f-059e-4bdd-810b-8270e43b688f">
+  <producedTypes>
+    <managerType typeId="490008a3-fa41-4a1f-917d-a6c59882e9e6" valueTypeId="d2504d48-2b2c-416d-ba10-56983f35e6b1"/>
+    <valueManagerType typeId="cf33a3f6-0a32-45e4-931f-0e4054df125e" valueTypeId="25758cb2-45e0-4bd1-a909-3377627f1946"/>
+    <valueKeyType typeId="070a2c1f-6840-4fec-97e7-a39820276997" valueTypeId="7bd5eab6-9c12-43c7-8a69-9838696c1223"/>
+  </producedTypes>
+  <name>КаталогВыгрузкиСУТЗ</name>
+  <synonym>
+    <key>ru</key>
+    <value>Каталог выгрузки из СУТЗ</value>
+  </synonym>
+  <type>
+    <types>String</types>
+    <stringQualifiers>
+      <length>100</length>
+    </stringQualifiers>
+  </type>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+</mdclass:Constant>

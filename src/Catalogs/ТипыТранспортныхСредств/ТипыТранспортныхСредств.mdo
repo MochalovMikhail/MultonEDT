@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="212b7f25-5a5d-43c7-89d8-13a9955a31ed">
+  <producedTypes>
+    <objectType typeId="5035edd6-264b-4ac8-b935-03a1b192b1ac" valueTypeId="c9b2fd84-eee7-4b32-8dc6-b2de89fe07b8"/>
+    <refType typeId="d00c1e02-e1a4-4f6f-b455-5915715dd6ce" valueTypeId="3aa3ae2a-5596-4473-9f12-585ac1f0c7b9"/>
+    <selectionType typeId="29b189ed-c478-4545-9c8c-347d3c2a0675" valueTypeId="5172d941-0e28-48f6-816d-8a3f6edc6b1d"/>
+    <listType typeId="1c26c411-094d-486f-9bed-888c2e572c83" valueTypeId="9dd8e1f5-0f7b-4c01-9f84-d20d5748ac6e"/>
+    <managerType typeId="a7715c2c-0a79-43b2-ace2-75bc1ab9ea46" valueTypeId="a01fced8-9e59-4718-ae0b-d0a1c8080ce4"/>
+  </producedTypes>
+  <name>ТипыТранспортныхСредств</name>
+  <synonym>
+    <key>ru</key>
+    <value>Типы транспортных средств</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.ТипыТранспортныхСредств.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.ТипыТранспортныхСредств.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>10</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <predefined>
+    <items id="24632715-69b3-456b-bd83-1a0297ca8ae8">
+      <name>BAY0000001</name>
+      <description>DSD (BAY01)</description>
+      <code xsi:type="core:StringValue">
+        <value>BAY0000001</value>
+      </code>
+    </items>
+    <items id="e11de4be-70c4-4b4e-b0ef-548023e03aef">
+      <name>FLAT000001</name>
+      <description>DSD (FLAT01)</description>
+      <code xsi:type="core:StringValue">
+        <value>FLAT000001</value>
+      </code>
+    </items>
+    <items id="bf1e181c-1810-4042-a47e-8ad19dacbad6">
+      <name>FLAT000002</name>
+      <description>DSD (FLAT02)</description>
+      <code xsi:type="core:StringValue">
+        <value>FLAT000002</value>
+      </code>
+    </items>
+    <items id="04a110b1-a400-4110-ad6a-3e9261770eaf">
+      <name>FLAT000003</name>
+      <description>DSD (FLAT03)</description>
+      <code xsi:type="core:StringValue">
+        <value>FLAT000003</value>
+      </code>
+    </items>
+    <items id="f3d4251b-b531-4d27-bfc3-d06a51066894">
+      <name>VAN0000001</name>
+      <description>DSD (VAN01)</description>
+      <code xsi:type="core:StringValue">
+        <value>VAN0000001</value>
+      </code>
+    </items>
+    <items id="e9244b2e-1422-4f1a-baca-cb4b58c828f7">
+      <name>VAN0000004</name>
+      <description>DSD (VAN04)</description>
+      <code xsi:type="core:StringValue">
+        <value>VAN0000004</value>
+      </code>
+    </items>
+    <items id="b90527cc-1401-4a10-a9ac-bac7fb36d7ca">
+      <name>TRACTOR</name>
+      <description>Авто</description>
+      <code xsi:type="core:StringValue">
+        <value>TRACTOR</value>
+      </code>
+    </items>
+    <items id="30ed2525-2bdc-4600-9864-53a3fadea4cb">
+      <name>TRAIL00003</name>
+      <description>АвтоTrail03</description>
+      <code xsi:type="core:StringValue">
+        <value>TRAIL00003</value>
+      </code>
+    </items>
+    <items id="5d52d9ba-e76f-4c80-8cc3-8e01f72e97c9">
+      <name>WAGON00001</name>
+      <description>Вагон</description>
+      <code xsi:type="core:StringValue">
+        <value>WAGON00001</value>
+      </code>
+    </items>
+    <items id="8cd30356-49c4-4975-8b03-7f314747dd18">
+      <name>CONT000002</name>
+      <description>Контейнер</description>
+      <code xsi:type="core:StringValue">
+        <value>CONT000002</value>
+      </code>
+    </items>
+    <items id="1b2f9f80-ee3b-4a28-b0ea-5796ec61b7ca">
+      <name>GATE</name>
+      <description>Самовывоз</description>
+      <code xsi:type="core:StringValue">
+        <value>GATE</value>
+      </code>
+    </items>
+  </predefined>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <defaultObjectForm>Catalog.ТипыТранспортныхСредств.Form.ФормаЭлемента</defaultObjectForm>
+  <defaultListForm>Catalog.ТипыТранспортныхСредств.Form.ФормаСписка</defaultListForm>
+  <defaultChoiceForm>Catalog.ТипыТранспортныхСредств.Form.ФормаВыбора</defaultChoiceForm>
+  <attributes uuid="63e52e4e-e2cc-431d-ba1b-4106a0edf2e4">
+    <name>ОперацияСклада</name>
+    <synonym>
+      <key>ru</key>
+      <value>Операция склада (моб.СУТЗ)</value>
+    </synonym>
+    <comment>Операция склада для отправки в работу моб.приложения</comment>
+    <type>
+      <types>CatalogRef.ОперацииСклада</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <forms uuid="703d3c6c-ca6f-4d50-9f27-ab5bba909127">
+    <name>ФормаЭлемента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма элемента</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="6a2ff50c-8811-4496-9642-1b134e6cef5a">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="918f213d-6f96-431d-a977-043c4da5682f">
+    <name>ФормаВыбора</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма выбора</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:Catalog>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ade52bb1-9e5a-4524-a194-736831e93190">
+  <name>Транспорт</name>
+  <synonym>
+    <key>ru</key>
+    <value>Транспорт</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>Catalog.МоделиТранспортныхСредств</content>
+  <content>Catalog.ТранспортныеКомпании</content>
+  <content>Role.МенеджерСУТЗ</content>
+  <content>Role.АдминистраторСУТЗ</content>
+  <content>Catalog.ТранспортныеСредства</content>
+  <content>Catalog.ТипыТранспортныхСредств</content>
+  <content>Catalog.ВидыОтгрузки</content>
+  <parentSubsystem>Subsystem.СправочнаяИнформация</parentSubsystem>
+</mdclass:Subsystem>

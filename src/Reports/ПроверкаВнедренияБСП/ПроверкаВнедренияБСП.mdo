@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="7ef73d9b-8040-4b72-98f1-0a89918f6f1a">
+  <producedTypes>
+    <objectType typeId="af77d0d8-2e85-4c4d-bf89-aac491f40c70" valueTypeId="d95d89e4-8734-4942-9ba1-31e12b1abbbf"/>
+    <managerType typeId="ffc2cb39-96d5-45f9-ba7a-5d3f4f3569ac" valueTypeId="44e691e0-5974-45b0-bce3-f1161b8c9cd1"/>
+  </producedTypes>
+  <name>ПроверкаВнедренияБСП</name>
+  <synonym>
+    <key>ru</key>
+    <value>Проверка внедрения БСП</value>
+  </synonym>
+  <defaultForm>CommonForm.ФормаОтчета</defaultForm>
+  <mainDataCompositionSchema>Report.ПроверкаВнедренияБСП.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <defaultSettingsForm>CommonForm.ФормаНастроекОтчета</defaultSettingsForm>
+  <defaultVariantForm>CommonForm.ФормаВариантаОтчета</defaultVariantForm>
+  <variantsStorage>SettingsStorage.ХранилищеВариантовОтчетов</variantsStorage>
+  <help>
+    <pages>
+      <lang>ru</lang>
+    </pages>
+  </help>
+  <tabularSections uuid="430bfa47-1542-4fb0-b0bf-534476aa4623">
+    <producedTypes>
+      <objectType typeId="425a3b28-6b66-4f1a-b99e-ab9127eb8837" valueTypeId="cb1bab42-9b42-487e-aed5-91ff26137e86"/>
+      <rowType typeId="e2bf5cd9-d73c-42d3-8bc3-262e51e4ce7d" valueTypeId="2eca418f-f576-451e-b761-a18a9ee3f2de"/>
+    </producedTypes>
+    <name>ТаблицаПроверки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Таблица проверки</value>
+    </synonym>
+    <standardAttributes>
+      <dataHistory>Use</dataHistory>
+      <name>LineNumber</name>
+      <fillValue xsi:type="core:UndefinedValue"/>
+      <fullTextSearch>Use</fullTextSearch>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+    </standardAttributes>
+    <attributes uuid="9c08b8a6-e6c2-40b3-bcb5-107d95ddcaae">
+      <name>ПодсистемаБСП</name>
+      <synonym>
+        <key>ru</key>
+        <value>Подсистема БСП</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers/>
+      </type>
+      <toolTip>
+        <key>ru</key>
+        <value>Подсистема, содержащая ошибку внедрения</value>
+      </toolTip>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:StringValue"/>
+    </attributes>
+    <attributes uuid="6be0087e-8398-49ef-853d-f975cb388f3d">
+      <name>ПодсистемаКонфигурации</name>
+      <synonym>
+        <key>ru</key>
+        <value>Подсистема конфигурации</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers/>
+      </type>
+      <toolTip>
+        <key>ru</key>
+        <value>Подсистема, к которой относится прикладной объект</value>
+      </toolTip>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:StringValue"/>
+    </attributes>
+    <attributes uuid="a58e5290-7ea4-4c23-a012-0e63eba22746">
+      <name>ОбъектМетаданных</name>
+      <synonym>
+        <key>ru</key>
+        <value>Объект метаданных</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers/>
+      </type>
+      <toolTip>
+        <key>ru</key>
+        <value>Объект с ошибкой</value>
+      </toolTip>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:StringValue"/>
+    </attributes>
+    <attributes uuid="5cb46aa4-3308-4954-8a85-ba410810f5ce">
+      <name>КраткоеОписаниеОшибки</name>
+      <synonym>
+        <key>ru</key>
+        <value>Краткое описание ошибки</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers/>
+      </type>
+      <toolTip>
+        <key>ru</key>
+        <value>Наименование выполняемой проверки</value>
+      </toolTip>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:StringValue"/>
+    </attributes>
+    <attributes uuid="ea6af1e2-9962-4a0c-9d25-60f4a5831b1b">
+      <name>ПодробноеОписаниеОшибки</name>
+      <synonym>
+        <key>ru</key>
+        <value>Подробное описание ошибки</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers/>
+      </type>
+      <toolTip>
+        <key>ru</key>
+        <value>Подробное описание ошибки проверки внедрения</value>
+      </toolTip>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:StringValue"/>
+    </attributes>
+    <attributes uuid="2ce11fd1-b005-4a03-8c3b-de288f35ecca">
+      <name>ИмяПодсистемыКонфигурации</name>
+      <synonym>
+        <key>ru</key>
+        <value>Имя подсистемы конфигурации</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers/>
+      </type>
+      <toolTip>
+        <key>ru</key>
+        <value>Имя подсистемы, к которой относится прикладной объект</value>
+      </toolTip>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:StringValue"/>
+    </attributes>
+  </tabularSections>
+  <templates uuid="a42879a3-d429-4365-9325-d5058a652363">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+  <templates uuid="ac554ad5-8571-4003-8181-a1201aebdd05">
+    <name>ОбластьДанныхОсновныеДанные</name>
+    <synonym>
+      <key>ru</key>
+      <value>Область данных основные данные</value>
+    </synonym>
+    <comment>Здесь перечислены все неразделенные объекты</comment>
+    <templateType>TextDocument</templateType>
+  </templates>
+  <templates uuid="de92c6c4-ed4f-40fa-8560-33e9b9cb80b5">
+    <name>ОбластьДанныхВспомогательныеДанные</name>
+    <synonym>
+      <key>ru</key>
+      <value>Область данных вспомогательные данные</value>
+    </synonym>
+    <templateType>TextDocument</templateType>
+  </templates>
+  <templates uuid="966376e2-02b7-4082-a10e-8c0b3127698f">
+    <name>РаботаСФайламиСоставРеквизитов</name>
+    <synonym>
+      <key>ru</key>
+      <value>Работа с файлами состав реквизитов</value>
+    </synonym>
+  </templates>
+  <templates uuid="0f5329dc-a410-4e66-815a-4d39f4e55dd2">
+    <name>РаботаСФайламиОписаниеВнедрения</name>
+    <synonym>
+      <key>ru</key>
+      <value>Работа с файлами описание внедрения</value>
+    </synonym>
+  </templates>
+</mdclass:Report>

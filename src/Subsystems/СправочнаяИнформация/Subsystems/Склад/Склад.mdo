@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="979e3767-5a66-4fe1-91e1-e2856d44624c">
+  <name>Склад</name>
+  <synonym>
+    <key>ru</key>
+    <value>Склад</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>Catalog.ПаллетныеЭтикетки</content>
+  <content>Catalog.ПринтерыСклада</content>
+  <content>Catalog.СтатусыПаллетныхЭтикеток</content>
+  <content>Role.МенеджерСУТЗ</content>
+  <content>Role.АдминистраторСУТЗ</content>
+  <content>Catalog.ОтгрузочныеОкна</content>
+  <content>Catalog.СНКонтейнеров</content>
+  <content>Catalog.СерииНоменклатуры</content>
+  <content>Catalog.ТипПаллета</content>
+  <content>Catalog.НастройкиМодуляОтбора</content>
+  <subsystems>ТопологияСклада</subsystems>
+  <parentSubsystem>Subsystem.СправочнаяИнформация</parentSubsystem>
+</mdclass:Subsystem>

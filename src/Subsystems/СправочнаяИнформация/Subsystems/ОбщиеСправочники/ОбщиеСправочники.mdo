@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="505f62ee-a02f-4acb-859e-6776543e9c51">
+  <name>ОбщиеСправочники</name>
+  <synonym>
+    <key>ru</key>
+    <value>Общие справочники</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>Catalog.Города</content>
+  <content>Catalog.КлассификаторСтранМира</content>
+  <content>Catalog.Пользователи</content>
+  <content>Catalog.ФизическиеЛица</content>
+  <content>Role.МенеджерСУТЗ</content>
+  <content>Role.АдминистраторСУТЗ</content>
+  <content>Catalog.Файлы</content>
+  <parentSubsystem>Subsystem.СправочнаяИнформация</parentSubsystem>
+</mdclass:Subsystem>

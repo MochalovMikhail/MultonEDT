@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="8632b62a-66fc-43c6-9c64-21527b62b3ca">
+  <producedTypes>
+    <objectType typeId="078f89b3-0fbe-4fdb-b07b-461440bdc43a" valueTypeId="1b81785e-c805-461a-ab12-c0e660a39476"/>
+    <refType typeId="7512cfd4-a218-4c5f-9157-94ca465c1c7f" valueTypeId="1c1e0374-90a0-422d-a007-fe19e22269bf"/>
+    <selectionType typeId="ef35dff9-d106-4a05-9391-6e5db06efe10" valueTypeId="b3bd0bbc-b1f7-4707-9681-9346539ba5e5"/>
+    <listType typeId="fff4b441-c2f9-462f-ac5e-bd660567eb20" valueTypeId="d6338f78-4f23-43ef-a3dc-cdc1abb21fa6"/>
+    <managerType typeId="7a558e0f-59e7-4734-b441-754998f00828" valueTypeId="ec4fb06b-ca7f-41c2-850a-3adc0bf60e0c"/>
+  </producedTypes>
+  <name>ТипМатериала</name>
+  <synonym>
+    <key>ru</key>
+    <value>Тип материала</value>
+  </synonym>
+  <comment>Типы материалов</comment>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.ТипМатериала.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.ТипМатериала.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>PredefinedDataName</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Predefined</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>DeletionMark</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>IsFolder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Owner</name>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Parent</name>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Description</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Code</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>4</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <predefined>
+    <items id="621b7a74-ded6-4674-ba15-e415cdd32022">
+      <name>ZFGC</name>
+      <description>ZFGC</description>
+      <code xsi:type="core:StringValue">
+        <value>ZFGC</value>
+      </code>
+    </items>
+    <items id="18079668-7d53-4fce-a0a3-a3bede5e3c09">
+      <name>ZFGS</name>
+      <description>Карантин</description>
+      <code xsi:type="core:StringValue">
+        <value>ZFGS</value>
+      </code>
+    </items>
+    <items id="c79256b6-13ca-485c-84d4-e0f1ea318ee7">
+      <name>ZFG</name>
+      <description>Обычный</description>
+      <code xsi:type="core:StringValue">
+        <value>ZFG</value>
+      </code>
+    </items>
+  </predefined>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <defaultObjectForm>Catalog.ТипМатериала.Form.ФормаЭлемента</defaultObjectForm>
+  <defaultListForm>Catalog.ТипМатериала.Form.ФормаСписка</defaultListForm>
+  <defaultChoiceForm>Catalog.ТипМатериала.Form.ФормаВыбора</defaultChoiceForm>
+  <forms uuid="3edfe842-2fa1-4ed2-bd03-6e71bb3a74bf">
+    <name>ФормаЭлемента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма элемента</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="c836cc25-b5dd-4220-8280-40b537cba6c8">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="c03092ab-9c8d-4a9c-b329-df216ec646e4">
+    <name>ФормаВыбора</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма выбора</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:Catalog>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="1bee6461-1f30-47f0-a518-e6af57358742">
+  <name>Отчеты</name>
+  <synonym>
+    <key>ru</key>
+    <value>Отчеты</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>Report.ОстаткиТовараНаСкладе</content>
+  <content>Report.РезервыИОжидаемыйПриход</content>
+  <content>Report.ДвижениеПоЯчейке</content>
+  <content>Report.МатериальнаяВедомость</content>
+  <parentSubsystem>Subsystem.СкладскиеДвижения</parentSubsystem>
+</mdclass:Subsystem>

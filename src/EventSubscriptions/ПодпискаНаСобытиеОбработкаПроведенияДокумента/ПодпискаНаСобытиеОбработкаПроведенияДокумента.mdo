@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:EventSubscription xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="741d33e5-a59b-4d01-9fb0-058f9a0fb184">
+  <name>ПодпискаНаСобытиеОбработкаПроведенияДокумента</name>
+  <synonym>
+    <key>ru</key>
+    <value>Подписка на событие обработка проведения документа</value>
+  </synonym>
+  <source>
+    <types>DocumentObject</types>
+  </source>
+  <event>Posting</event>
+  <handler>CommonModule.омПодпискаНаСобытияДокументов.ОбработчикСобытияПриПроведенииДокумента</handler>
+</mdclass:EventSubscription>

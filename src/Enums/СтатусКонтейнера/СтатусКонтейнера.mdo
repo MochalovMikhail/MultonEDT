@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="cca05cb8-c9e8-43e5-95d4-d43d7b0bff11">
+  <producedTypes>
+    <refType typeId="55baa433-d4f6-47b8-bc9e-46245a2e442c" valueTypeId="8afd578d-3569-4e86-8d86-436027534c32"/>
+    <listType typeId="a6b359ac-e7bc-4eab-a600-b5640ae7cdc0" valueTypeId="26efa34d-3457-4758-9f0d-563c083f600b"/>
+    <managerType typeId="c5e40c0d-4ea8-459f-82da-f1f50ae73a3b" valueTypeId="04aca376-5b60-47fb-a1e8-eafb22a8b363"/>
+  </producedTypes>
+  <name>СтатусКонтейнера</name>
+  <synonym>
+    <key>ru</key>
+    <value>Статус контейнера</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="f67bd1c2-9043-4d5c-a264-c233c5303d69">
+    <name>Предварительная</name>
+    <synonym>
+      <key>ru</key>
+      <value>Предварительная</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="4544dcc9-eb09-41f0-8eca-e2f5f275e765">
+    <name>НаОстатке</name>
+    <synonym>
+      <key>ru</key>
+      <value>На остатке</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="e77cc412-b126-4d67-b863-2f4dd7baedd7">
+    <name>Отгружена</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отгружена</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="f9410c48-eba8-4d15-b373-986d45090b5d">
+    <name>НеНайдена</name>
+    <synonym>
+      <key>ru</key>
+      <value>Не найдена</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

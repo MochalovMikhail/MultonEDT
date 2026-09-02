@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="54d28e72-a65d-4def-8400-f721af9bdd60">
+  <name>АРМЫ</name>
+  <synonym>
+    <key>ru</key>
+    <value>АРМЫ</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <subsystems>АРМ_Проверка</subsystems>
+  <subsystems>АРМ_Упаковка</subsystems>
+  <subsystems>Арм_ПривязкаСканированиеОЛ</subsystems>
+</mdclass:Subsystem>

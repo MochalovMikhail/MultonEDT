@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="93dd1ea6-bddc-463b-a8c2-b5d56b0d5e5e">
+  <name>МобильнаяСУТЗNet</name>
+  <synonym>
+    <key>ru</key>
+    <value>Мобильная СУТЗ:Net</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>ExternalDataSource.SAP_Exchange.Table.dbo_SSCC_storage</content>
+  <content>ExternalDataSource.SAP_Exchange.Table.dbo_SSCC_storage_history</content>
+  <parentSubsystem>Subsystem.МобильнаяСУТЗ.Subsystem.ВнешниеИсточники</parentSubsystem>
+</mdclass:Subsystem>

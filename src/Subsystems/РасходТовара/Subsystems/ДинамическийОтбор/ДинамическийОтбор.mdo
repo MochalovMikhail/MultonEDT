@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="5d437030-5462-4353-92fe-74b21d8d3471">
+  <name>ДинамическийОтбор</name>
+  <synonym>
+    <key>ru</key>
+    <value>Динамический отбор</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>InformationRegister.СтатусыДинамикиБронирования</content>
+  <content>Enum.СтатусыОтбораСборки</content>
+  <content>InformationRegister.СтатусыОтбораСборки</content>
+  <content>Enum.СтатусПополненияДинамики</content>
+  <content>Document.КорректировкаДинамики</content>
+  <content>DataProcessor.АРМДинамика</content>
+  <parentSubsystem>Subsystem.РасходТовара</parentSubsystem>
+</mdclass:Subsystem>

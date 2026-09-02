@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:ScheduledJob xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="3822e9d9-16ea-4964-80b3-e33906b0b484">
+  <name>ОтправкаСерверныхОповещенийКлиентам</name>
+  <synonym>
+    <key>ru</key>
+    <value>Отправка серверных оповещений клиентам</value>
+  </synonym>
+  <methodName>CommonModule.СерверныеОповещения.ОтправкаСерверныхОповещенийКлиентам</methodName>
+  <restartIntervalOnFailure>60</restartIntervalOnFailure>
+</mdclass:ScheduledJob>

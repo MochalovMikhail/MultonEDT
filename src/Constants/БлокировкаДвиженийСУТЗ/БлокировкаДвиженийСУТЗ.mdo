@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c4fc1b6e-b97f-4feb-b490-16d166a013de">
+  <producedTypes>
+    <managerType typeId="1a3084bf-5a3c-4969-b2d0-c30b834bcb27" valueTypeId="28e6f0c3-9f4f-45f6-9afe-4951bc4a3043"/>
+    <valueManagerType typeId="7e240716-ad0b-4938-b755-cf51b3c06b25" valueTypeId="44519521-67c8-460e-8909-1853262546b1"/>
+    <valueKeyType typeId="74cd488d-62f0-4d74-b790-24edf93ebf66" valueTypeId="d7b56b16-ffac-43b0-bcd0-360966df56e3"/>
+  </producedTypes>
+  <name>БлокировкаДвиженийСУТЗ</name>
+  <synonym>
+    <key>ru</key>
+    <value>Блокировка движений СУТЗ</value>
+  </synonym>
+  <dataHistory>Use</dataHistory>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

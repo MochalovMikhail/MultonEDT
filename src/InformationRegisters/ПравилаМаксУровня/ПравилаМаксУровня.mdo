@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="886a3334-57ac-4b53-9ed7-e82e96bf77bd">
+  <producedTypes>
+    <selectionType typeId="0cd7b392-64ce-46b9-8238-123106b7dc7c" valueTypeId="6d2a49d6-246d-4e9f-9bcb-22a5e4cbdbee"/>
+    <listType typeId="b96e18c3-8537-4dc7-9c45-6d7fce27960a" valueTypeId="5b44fd0c-5efc-41dd-bcfe-ebc241764be1"/>
+    <managerType typeId="b182219b-bbf3-4c59-9bde-d14ca9724eae" valueTypeId="ae053484-7368-4b29-8df1-9e6409e861b0"/>
+    <recordSetType typeId="0a289dd2-dc1d-4926-a59f-2650b0617088" valueTypeId="4daf1f49-06ba-44ed-8fd9-ad3de056aeb6"/>
+    <recordKeyType typeId="d8309965-52c8-44a5-b10d-10746fb8cebe" valueTypeId="f0640b0a-c102-487b-a5ae-676f2054ec5d"/>
+    <recordType typeId="079d1a36-e832-46c0-aa68-303603b5f4c9" valueTypeId="6b1dc65c-1f17-45f2-b0fc-5f71f08d71c7"/>
+    <recordManagerType typeId="771eaa86-6a2f-4d16-8871-082b4e1cb275" valueTypeId="6fdf50a1-1a74-43d6-8117-0b0e0e69e411"/>
+  </producedTypes>
+  <name>ПравилаМаксУровня</name>
+  <synonym>
+    <key>ru</key>
+    <value>Правила макс. уровня</value>
+  </synonym>
+  <comment>Правила максимально возможного уровня хранения</comment>
+  <dataHistory>Use</dataHistory>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <defaultRecordForm>InformationRegister.ПравилаМаксУровня.Form.ФормаЗаписи</defaultRecordForm>
+  <defaultListForm>InformationRegister.ПравилаМаксУровня.Form.ФормаСписка</defaultListForm>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <recordPresentation>
+    <key>ru</key>
+    <value>Правило максимального уровня</value>
+  </recordPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>Правила максимального уровня</value>
+  </listPresentation>
+  <resources uuid="8621cbab-332b-445b-aaca-afba4ebbf8b3">
+    <name>Максимум</name>
+    <synonym>
+      <key>ru</key>
+      <value>Максимум</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <attributes uuid="32d696ed-bfe4-40d5-ae49-fda4d43a8203">
+    <name>Row_id</name>
+    <synonym>
+      <key>ru</key>
+      <value>Row id</value>
+    </synonym>
+    <type>
+      <types>UUID</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <dimensions uuid="19bd9364-b84d-4570-892b-260d932b02db">
+    <name>Товар</name>
+    <synonym>
+      <key>ru</key>
+      <value>Товар</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Номенклатура</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <quickChoice>DontUse</quickChoice>
+    <denyIncompleteValues>true</denyIncompleteValues>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="edfcf883-089f-45a9-bb4f-53bab7cec389">
+    <name>ЕдиницаИзмерения</name>
+    <synonym>
+      <key>ru</key>
+      <value>Единица измерения</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ЕдиницыИзмерения</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <choiceParameterLinks>
+      <name>Отбор.Владелец</name>
+      <field>InformationRegister.ПравилаМаксУровня.Dimension.Товар</field>
+    </choiceParameterLinks>
+    <quickChoice>DontUse</quickChoice>
+    <linkByType>
+      <field>InformationRegister.ПравилаМаксУровня.Dimension.Товар</field>
+    </linkByType>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="79212f21-bf36-4e7b-b42b-eebdd2262d8b">
+    <name>ТипКонтейнера</name>
+    <synonym>
+      <key>ru</key>
+      <value>Тип контейнера</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ТипыКонтейнеров</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <quickChoice>DontUse</quickChoice>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <forms uuid="d00b88b6-4fc7-44e3-9614-797e21778ef5">
+    <name>ФормаЗаписи</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма записи</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="93b387b7-df36-4457-a49f-6383d1df1f89">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:InformationRegister>

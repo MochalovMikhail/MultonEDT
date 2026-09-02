@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="432b0cbf-c3b9-439c-9089-e87a29c2f693">
+  <producedTypes>
+    <refType typeId="873dd662-7327-494d-95a6-1b7dfbcc2289" valueTypeId="9239f27b-b26a-4760-89a8-492831d72024"/>
+    <listType typeId="80269f07-7654-404c-adef-8cc0081dcd17" valueTypeId="76b02f5e-d0db-465e-ab31-0d158a6d33de"/>
+    <managerType typeId="8af92061-6cc2-4798-98fc-8ca7d3a9924f" valueTypeId="71502561-1114-48c1-acf4-61d49d996229"/>
+  </producedTypes>
+  <name>ТипыОперацийUTrace</name>
+  <synonym>
+    <key>ru</key>
+    <value>Типы операций Utrace</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="aaf29522-1b9d-4376-9d08-89d2d7a350ca">
+    <name>codesBlock</name>
+    <synonym>
+      <key>ru</key>
+      <value>Codes block</value>
+    </synonym>
+    <comment>Блокировка кода для совершения операций</comment>
+  </enumValues>
+  <enumValues uuid="2bad4d07-0119-4bee-ba01-ee29b6215227">
+    <name>codesInfoUpdate</name>
+    <synonym>
+      <key>ru</key>
+      <value>Codes info update</value>
+    </synonym>
+    <comment>Обновление информации по КИ, связанные с изменением статуса или владельца кода </comment>
+  </enumValues>
+  <enumValues uuid="c5b62af0-5659-437a-bfe3-1313b9a3f3e6">
+    <name>inboundDeliveryCheckingResult</name>
+    <synonym>
+      <key>ru</key>
+      <value>ID Cheking result</value>
+    </synonym>
+    <comment>Результат сверки приемки внешних поставок</comment>
+  </enumValues>
+  <enumValues uuid="5a0a335d-d73b-445f-95f7-2bc23c3a5326">
+    <name>inboundDeliveryPlan</name>
+    <synonym>
+      <key>ru</key>
+      <value>inboundDeliveryPlan</value>
+    </synonym>
+    <comment>INBOUND_DELIVERY_PLAN</comment>
+  </enumValues>
+  <enumValues uuid="146f600b-e4a8-4eb5-b6a5-49b2f03b8142">
+    <name>INVENTORY_REPORT</name>
+    <synonym>
+      <key>ru</key>
+      <value>INVENTORY REPORT</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="429a76f7-96d1-4b1a-ba40-4ee52531d568">
+    <name>inventoryReportCheckingResult</name>
+    <synonym>
+      <key>ru</key>
+      <value>Inventory report checking result</value>
+    </synonym>
+    <comment>Результат валидации инвентаризации</comment>
+  </enumValues>
+  <enumValues uuid="88620acf-c4e2-4f9f-b55c-fc3e68a01f44">
+    <name>outboundDeliveryCheckingResult</name>
+    <synonym>
+      <key>ru</key>
+      <value>OD Checking Result</value>
+    </synonym>
+    <comment>OUTBOUND_DELIVERY_CHECKING_RESULT</comment>
+  </enumValues>
+  <enumValues uuid="a7df941d-3632-4563-8f97-fb5796bdb147">
+    <name>outboundDeliveryPickingResult</name>
+    <synonym>
+      <key>ru</key>
+      <value>OD Picking result</value>
+    </synonym>
+    <comment>outboundDeliveryPickingResult</comment>
+  </enumValues>
+  <enumValues uuid="904aae1b-d51a-4a68-a011-394ee3cdf5c0">
+    <name>outboundDeliveryShipmentResult</name>
+    <synonym>
+      <key>ru</key>
+      <value>OD Shipment result</value>
+    </synonym>
+    <comment>OUTBOUND_DELIVERY_SHIPMENT_RESULT</comment>
+  </enumValues>
+  <enumValues uuid="e41540c8-1cfc-4710-b3aa-1f723ab9653e">
+    <name>TRANSFORMATION</name>
+    <synonym>
+      <key>ru</key>
+      <value>TRANSFORMATION</value>
+    </synonym>
+    <comment>TRANSFORMATION</comment>
+  </enumValues>
+  <enumValues uuid="29800517-0b6b-44ed-a4b8-b1880586989a">
+    <name>TRANSFORMATION_CHECKING_RESULT</name>
+    <synonym>
+      <key>ru</key>
+      <value>TRANSFORMATION CHECKING RESULT</value>
+    </synonym>
+    <comment>TRANSFORMATION_CHECKING_RESULT</comment>
+  </enumValues>
+</mdclass:Enum>

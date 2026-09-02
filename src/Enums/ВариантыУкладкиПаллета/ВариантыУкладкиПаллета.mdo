@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="fe06ba69-e40d-4a46-b42f-85cfd1d5b58b">
+  <producedTypes>
+    <refType typeId="ef2bd559-63b8-4052-be32-718684553947" valueTypeId="88d03c24-d386-46dc-8c5b-2c4279cdf4bd"/>
+    <listType typeId="4517c144-ac65-422e-a140-e3beeb9d8806" valueTypeId="645ae08a-591c-4bbe-a12c-6b6592936788"/>
+    <managerType typeId="cca90d08-d33c-4bb4-b845-692bf24c861a" valueTypeId="61d72a4f-9382-4512-b27e-da9bf3615f14"/>
+  </producedTypes>
+  <name>ВариантыУкладкиПаллета</name>
+  <synonym>
+    <key>ru</key>
+    <value>Варианты укладки паллета</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="f28bd696-7205-41ef-8482-5e87a756c92e">
+    <name>Монопаллет</name>
+    <synonym>
+      <key>ru</key>
+      <value>Монопаллет</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="822f4c77-5383-4b90-8d7a-51804f6c50ec">
+    <name>МиксПаллет</name>
+    <synonym>
+      <key>ru</key>
+      <value>Микс паллет</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="b5bace5b-94ff-47a0-b8e5-d4be252b6f78">
+    <name>Длинномер</name>
+    <synonym>
+      <key>ru</key>
+      <value>Длинномер</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

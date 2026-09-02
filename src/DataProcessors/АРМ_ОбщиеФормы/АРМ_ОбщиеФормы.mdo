@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4f499f39-fa82-42bc-aef5-1bc0792cf8ba">
+  <producedTypes>
+    <objectType typeId="12ef32aa-b0d0-4e66-ab19-8971919d7f15" valueTypeId="1bffda54-be5c-407a-ab21-1ba07c2d23fe"/>
+    <managerType typeId="f7a573e6-4b2b-479d-9e92-871bd826b0cb" valueTypeId="f63c6422-8bf8-41d3-89bb-c9718b0b8bb3"/>
+  </producedTypes>
+  <name>АРМ_ОбщиеФормы</name>
+  <synonym>
+    <key>ru</key>
+    <value>АРМ общие формы</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>DataProcessor.АРМ_ОбщиеФормы.Form.ФормаНачальныйРабочийСтол</defaultForm>
+  <forms uuid="12cf0dff-8db2-41c0-866b-1d289f19ac1e">
+    <name>ФормаВводаЧисла</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма ввода числа</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="492f66ff-ceeb-40c9-87e7-f81a7367de35">
+    <name>ФормаВопросИнформацияСтар</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма вопрос-информация</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="56720589-4188-447d-b549-4a08082d5bae">
+    <name>ФормаВопросИнформация</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма вопрос-информация</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="643e6c07-4f4f-44f9-a477-71232e492f24">
+    <name>ФормаВводаСерийныхНомеров</name>
+    <synonym>
+      <key>ru</key>
+      <value>Выберите серийный номер для номенклатуры</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="25ec4a3a-c3e4-492a-8851-96cf43960444">
+    <name>ФормаНачальныйРабочийСтол</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма начальный рабочий стол</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:DataProcessor>

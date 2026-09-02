@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="7c80bb0f-e325-463b-a6c7-5bee3babbe8a">
+  <producedTypes>
+    <managerType typeId="c379a0a6-ab72-460c-b5c6-1b7aa0556831" valueTypeId="038a186f-6e0d-428c-92f5-e919ef031f18"/>
+    <valueManagerType typeId="db385431-79a4-453c-bbd6-89c75aaabdb0" valueTypeId="dca80acb-3b61-4b51-99d4-23c300722540"/>
+    <valueKeyType typeId="a0d91bdd-c4db-565f-9843-1e5072762790" valueTypeId="1b38d202-d113-5a62-a7ee-02264df477ce"/>
+  </producedTypes>
+  <name>УникальныйНомерПаллета</name>
+  <synonym>
+    <key>ru</key>
+    <value>Уникальный номер паллета</value>
+  </synonym>
+  <type>
+    <types>Number</types>
+    <numberQualifiers>
+      <precision>6</precision>
+      <nonNegative>true</nonNegative>
+    </numberQualifiers>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

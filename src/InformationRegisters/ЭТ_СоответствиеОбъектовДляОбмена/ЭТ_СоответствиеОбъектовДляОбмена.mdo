@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="425e90d6-c320-4292-9af0-e4524ad19591">
+  <producedTypes>
+    <selectionType typeId="9efdb06e-1129-4aed-bc6e-2f18bee84e9d" valueTypeId="bb370852-6e11-43ae-8a03-08755d2f5c11"/>
+    <listType typeId="6b527df8-803d-4d29-b605-e6346c697b69" valueTypeId="3c5538b9-b5c1-44e8-bf7a-adbe819082f4"/>
+    <managerType typeId="dd9e7e27-d24a-4154-88e5-f30011b9c61c" valueTypeId="99ad07c8-2859-4f13-868b-873aef4539dc"/>
+    <recordSetType typeId="438f6935-14df-46f0-9a20-dfe99fe9b8e4" valueTypeId="98b75d3c-bcc2-4e5d-a783-280020090ba1"/>
+    <recordKeyType typeId="8f646de8-0ac2-4a49-bd4b-8ca061872312" valueTypeId="c306be37-4ebb-4e0b-a12e-5cb400bc076a"/>
+    <recordType typeId="8afc790e-4db2-4a8e-8f76-74c3ad2814e7" valueTypeId="0919bfa8-d66f-46b6-a64b-093f545c74bc"/>
+    <recordManagerType typeId="9ded2794-4df1-493e-b1bd-a4cc9c188a84" valueTypeId="8f67f783-c35b-4179-8f3a-d703f37e3573"/>
+  </producedTypes>
+  <name>ЭТ_СоответствиеОбъектовДляОбмена</name>
+  <synonym>
+    <key>ru</key>
+    <value>Соответствие объектов для обмена (xml)</value>
+  </synonym>
+  <defaultRecordForm>InformationRegister.ЭТ_СоответствиеОбъектовДляОбмена.Form.ФормаЗаписи</defaultRecordForm>
+  <defaultListForm>InformationRegister.ЭТ_СоответствиеОбъектовДляОбмена.Form.ФормаСписка</defaultListForm>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <resources uuid="3a63b1e5-fd54-4c66-86f8-404839a166a0">
+    <name>ИмяТипаПриемника</name>
+    <synonym>
+      <key>ru</key>
+      <value>Имя типа приемника</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>50</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <indexing>Index</indexing>
+  </resources>
+  <dimensions uuid="f1881b5a-d55c-412b-ba81-fe900539e3eb">
+    <name>УзелОбмена</name>
+    <synonym>
+      <key>ru</key>
+      <value>Узел обмена</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Контрагенты</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="bfdd83bd-f2bb-44a5-b60b-b461fdb94ce9">
+    <name>СобственнаяСсылка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Собственная ссылка</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <types>Number</types>
+      <types>AnyRef</types>
+      <numberQualifiers>
+        <precision>10</precision>
+        <scale>3</scale>
+      </numberQualifiers>
+      <stringQualifiers>
+        <length>10</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="b6106368-d5a7-49d0-96b7-9931cdc131df">
+    <name>СсылкаВДругойИБ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ссылка в другой ИБ</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>36</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <indexing>Index</indexing>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="f31ce173-3f67-4351-8d67-fbea42373d04">
+    <name>УзелИСсылка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Узел и ссылка</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>36</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <indexing>Index</indexing>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <forms uuid="4c7fa34e-ba74-4bd2-9e68-6b9ef9fff2ec">
+    <name>ФормаЗаписи</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма записи</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="18f12d1d-797b-4964-a261-02cdb9e08ce3">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <commands uuid="3e7742a1-fbe5-4f86-a5b9-664746488e10">
+    <name>СоответствиеОбъектовДляОбмена</name>
+    <synonym>
+      <key>ru</key>
+      <value>Соответствие объектов для обмена</value>
+    </synonym>
+    <group>CommandGroup.Информация</group>
+    <representation>Auto</representation>
+  </commands>
+</mdclass:InformationRegister>

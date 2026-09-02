@@ -1,0 +1,338 @@
+<package xmlns="http://v8.1c.ru/8.1/xdto" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" targetNamespace="http://www.skladinfo.ru/1C/MobileWMS">
+	<valueType name="ВидыДокументов" base="xs:string">
+		<enumeration xsi:type="xs:string">АктНесоответствия</enumeration>
+		<enumeration xsi:type="xs:string">АктПриема</enumeration>
+		<enumeration xsi:type="xs:string">БуферИзменений</enumeration>
+		<enumeration xsi:type="xs:string">ВозвратПересортицы</enumeration>
+		<enumeration xsi:type="xs:string">ВнутреннийЗаказ</enumeration>
+		<enumeration xsi:type="xs:string">ВозвратТоваровОтПокупателя</enumeration>
+		<enumeration xsi:type="xs:string">ВозвратТоваровПоставщику</enumeration>
+		<enumeration xsi:type="xs:string">ВыводИзКарантина</enumeration>
+		<enumeration xsi:type="xs:string">ЗаказПоставщику</enumeration>
+		<enumeration xsi:type="xs:string">ЗаявкаНаФасовку</enumeration>
+		<enumeration xsi:type="xs:string">ЗаявкаПокупателя</enumeration>
+		<enumeration xsi:type="xs:string">КомплектацияНоменклатуры</enumeration>
+		<enumeration xsi:type="xs:string">МаршрутныйЛист</enumeration>
+		<enumeration xsi:type="xs:string">ПриходнаяНакладная</enumeration>
+		<enumeration xsi:type="xs:string">ПереводВБрак</enumeration>
+		<enumeration xsi:type="xs:string">ПереводВКарантин</enumeration>
+		<enumeration xsi:type="xs:string">ПересчетСклада</enumeration>
+		<enumeration xsi:type="xs:string">ПроверкаЗаказа</enumeration>
+		<enumeration xsi:type="xs:string">СозданиеКомплекта</enumeration>
+		<enumeration xsi:type="xs:string">СпецификацияПрихода</enumeration>
+		<enumeration xsi:type="xs:string">СписаниеТМЦ</enumeration>
+		<enumeration xsi:type="xs:string">СпецификацияПеремещения</enumeration>
+		<enumeration xsi:type="xs:string">СпецификацияРасхода</enumeration>
+		<enumeration xsi:type="xs:string">ТребованиеНаРазгрузку</enumeration>
+		<enumeration xsi:type="xs:string">ТранспортныйЛист</enumeration>
+		<enumeration xsi:type="xs:string">УпаковкаЗаказа</enumeration>
+		<enumeration xsi:type="xs:string">УпаковкаМастерКороба</enumeration>
+	</valueType>
+	<valueType name="ТипНомераДокумента" base="xs:string" maxLength="256"/>
+	<valueType name="ТипНомерСтроки" base="xs:int" totalDigits="10"/>
+	<valueType name="ТипКоличество" base="xs:decimal" totalDigits="15" fractionDigits="3"/>
+	<valueType name="ТипыСкладскихОпераций" base="xs:string" variety="Atomic">
+		<enumeration xsi:type="xs:string">ПриемРазгрузка</enumeration>
+		<enumeration xsi:type="xs:string">ПриемПеремещение</enumeration>
+		<enumeration xsi:type="xs:string">ПриемСортировка</enumeration>
+		<enumeration xsi:type="xs:string">ПриемМаркировка</enumeration>
+		<enumeration xsi:type="xs:string">ПриемСканирование</enumeration>
+		<enumeration xsi:type="xs:string">РазмещениеНаСклад</enumeration>
+		<enumeration xsi:type="xs:string">ПеремещениеПоСкладу</enumeration>
+		<enumeration xsi:type="xs:string">ОтборТовара</enumeration>
+		<enumeration xsi:type="xs:string">ОтгрузкаПроверка</enumeration>
+		<enumeration xsi:type="xs:string">ОтгрузкаУпаковка</enumeration>
+		<enumeration xsi:type="xs:string">ОтгрузкаСканирование</enumeration>
+		<enumeration xsi:type="xs:string">ОтгрузкаПеремещение</enumeration>
+		<enumeration xsi:type="xs:string">ОтгрузкаЗагрузка</enumeration>
+		<enumeration xsi:type="xs:string">Вспомогательная</enumeration>
+		<enumeration xsi:type="xs:string">Дополнительная</enumeration>
+		<enumeration xsi:type="xs:string">ПроверкаСканированияСН</enumeration>
+		<enumeration xsi:type="xs:string">ОтборВТочкуПередачи</enumeration>
+		<enumeration xsi:type="xs:string">ОтборИзТочкиПередачи</enumeration>
+		<enumeration xsi:type="xs:string">ПриходСМаркировкой</enumeration>
+		<enumeration xsi:type="xs:string">ОтборОтгрузкаПоПаллетнойЭтикетке</enumeration>
+		<enumeration xsi:type="xs:string">Инвентаризация</enumeration>
+	</valueType>
+	<valueType name="sscc_type" base="xs:string" variety="Atomic">
+		<pattern>[0-9]{18}</pattern>
+	</valueType>
+	<valueType name="СтатусКонтейнера" base="xs:string" variety="Atomic">
+		<enumeration xsi:type="xs:string">Предварительная</enumeration>
+		<enumeration xsi:type="xs:string">НаОстатке</enumeration>
+		<enumeration xsi:type="xs:string">Отгружена</enumeration>
+		<enumeration xsi:type="xs:string">НеНайдена</enumeration>
+	</valueType>
+	<valueType name="ВидРаботыМобСУТЗ" base="xs:string" variety="Atomic">
+		<enumeration xsi:type="xs:string">Возврат</enumeration>
+		<enumeration xsi:type="xs:string">ДопУслугаОХ</enumeration>
+		<enumeration xsi:type="xs:string">ИнвентаризацияПоЗаданию</enumeration>
+		<enumeration xsi:type="xs:string">ИнвентаризацияПоФакту</enumeration>
+		<enumeration xsi:type="xs:string">ИнвентаризацияПоСписку</enumeration>
+		<enumeration xsi:type="xs:string">КомплексноеПеремещение</enumeration>
+		<enumeration xsi:type="xs:string">КомплексныйОтбор</enumeration>
+		<enumeration xsi:type="xs:string">МаркировкаПриПриеме</enumeration>
+		<enumeration xsi:type="xs:string">МаркировкаИРазмещениеПриПриеме</enumeration>
+		<enumeration xsi:type="xs:string">Оптимизация</enumeration>
+		<enumeration xsi:type="xs:string">ОтборИзТочкиПередачи</enumeration>
+		<enumeration xsi:type="xs:string">ОтборКоробочный</enumeration>
+		<enumeration xsi:type="xs:string">ОтборСборки</enumeration>
+		<enumeration xsi:type="xs:string">Отгрузка</enumeration>
+		<enumeration xsi:type="xs:string">ОтгрузкаПриОтборе</enumeration>
+		<enumeration xsi:type="xs:string">ОтгрузкаСТочкиПередачи</enumeration>
+		<enumeration xsi:type="xs:string">Перерыв</enumeration>
+		<enumeration xsi:type="xs:string">ПоискПаллета</enumeration>
+		<enumeration xsi:type="xs:string">Пополнение</enumeration>
+		<enumeration xsi:type="xs:string">Прием</enumeration>
+		<enumeration xsi:type="xs:string">ПриходИзЗПР</enumeration>
+		<enumeration xsi:type="xs:string">ПриходСМашины</enumeration>
+		<enumeration xsi:type="xs:string">ПриходСПроизводства</enumeration>
+		<enumeration xsi:type="xs:string">ПриходСПроизводстваПоЗаданию</enumeration>
+		<enumeration xsi:type="xs:string">ПроверкаЗаказаEAN</enumeration>
+		<enumeration xsi:type="xs:string">ПроверкаЗаказаSSCC</enumeration>
+		<enumeration xsi:type="xs:string">ПроверкаЦелыхПаллет</enumeration>
+		<enumeration xsi:type="xs:string">ПТВ</enumeration>
+		<enumeration xsi:type="xs:string">РазмещениеВОтгрузку</enumeration>
+		<enumeration xsi:type="xs:string">РазмещениеВТочкуПередачи</enumeration>
+		<enumeration xsi:type="xs:string">РазмещениеИзТочкиПередачи</enumeration>
+		<enumeration xsi:type="xs:string">РазмещениеИПеремаркировкаПаллета</enumeration>
+		<enumeration xsi:type="xs:string">СканированиеДокументов</enumeration>
+		<enumeration xsi:type="xs:string">Упаковка</enumeration>
+		<enumeration xsi:type="xs:string">УправлениеВременемМашин</enumeration>
+		<enumeration xsi:type="xs:string">ПриходСМашиныПоЗаданию</enumeration>
+		<enumeration xsi:type="xs:string">ПолучениеСтатусаКМ</enumeration>
+		<enumeration xsi:type="xs:string">ПолучениеСтатусаSSCC</enumeration>
+		<enumeration xsi:type="xs:string">КомплектацияУпаковкиКМ</enumeration>
+		<enumeration xsi:type="xs:string">КомплектацияПаллетаКМ</enumeration>
+	</valueType>
+	<objectType name="ArrayOfGoods">
+		<property xmlns:d3p1="http://www.skladinfo.ru/1C/MobileWMS" name="Items" type="d3p1:Справочник.Номенклатура" lowerBound="0" upperBound="-1" nillable="false" form="Element"/>
+	</objectType>
+	<objectType name="ArrayOfMaxRules">
+		<property xmlns:d3p1="http://www.skladinfo.ru/1C/MobileWMS" name="Items" type="d3p1:Справочник.ПравилаМаксУровня" lowerBound="0" upperBound="-1" nillable="false"/>
+	</objectType>
+	<objectType name="ArrayOfProperty">
+		<property xmlns:d3p1="http://www.skladinfo.ru/1C/MobileWMS" name="Property" type="d3p1:Property" lowerBound="0" upperBound="-1" nillable="true"/>
+	</objectType>
+	<objectType name="ArrayOfPalletLabels">
+		<property xmlns:d3p1="http://www.skladinfo.ru/1C/MobileWMS" name="Items" type="d3p1:Справочник.ПаллетныеЭтикетки" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="ArrayOfSerialNumbers">
+		<property xmlns:d3p1="http://www.skladinfo.ru/1C/MobileWMS" name="Items" type="d3p1:Справочник.СерииНоменклатуры" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="ArrayOfUnits">
+		<property xmlns:d3p1="http://www.skladinfo.ru/1C/MobileWMS" name="Items" type="d3p1:Справочник.ЕдиницыИзмерения" lowerBound="0" upperBound="-1" nillable="false"/>
+	</objectType>
+	<objectType name="ArrayOfWarehouseOperations">
+		<property xmlns:d3p1="http://www.skladinfo.ru/1C/MobileWMS" name="Items" type="d3p1:Справочник.ОперацииСклада" lowerBound="0" upperBound="-1" nillable="false"/>
+	</objectType>
+	<objectType name="Документ.ОбщегоВида">
+		<property xmlns:d3p1="http://www.skladinfo.ru/1C/MobileWMS" name="КлючевыеСвойства" type="d3p1:КлючевыеСвойстваДокументаОбщегоВида" lowerBound="0" form="Element"/>
+		<property name="Контрагент" type="xs:string"/>
+		<property name="НомерТС" type="xs:string"/>
+		<property name="НомерОтгрузочныхВорот" type="xs:string"/>
+		<property xmlns:d3p1="http://www.skladinfo.ru/1C/MobileWMS" name="Товары" type="d3p1:Документ.ОбщегоВида.Товары" lowerBound="0"/>
+		<property xmlns:d3p1="http://www.skladinfo.ru/1C/MobileWMS" name="Услуги" type="d3p1:Документ.ОбщегоВида.Услуги" lowerBound="0"/>
+	</objectType>
+	<objectType name="Документ.ОбщегоВида.Услуги">
+		<property xmlns:d3p1="http://www.skladinfo.ru/1C/MobileWMS" name="Строка" type="d3p1:Документ.ОбщегоВида.Услуги.Строка" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="Документ.ОбщегоВида.Товары">
+		<property xmlns:d3p1="http://www.skladinfo.ru/1C/MobileWMS" name="Строка" type="d3p1:Документ.ОбщегоВида.Товары.Строка" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="Документ.ОбщегоВида.Товары.Строка" open="true" sequenced="true">
+		<property name="uuid" type="xs:string" form="Element"/>
+		<property name="НомерСтрокиДокумента" type="xs:int"/>
+		<property xmlns:d3p1="http://www.skladinfo.ru/1C/MobileWMS" name="Номенклатура" type="d3p1:Справочник.Номенклатура" nillable="true"/>
+		<property xmlns:d3p1="http://www.skladinfo.ru/1C/MobileWMS" name="ЕдИзмерения" type="d3p1:Справочник.ЕдиницыИзмерения" nillable="true"/>
+		<property name="Количество" type="xs:decimal"/>
+		<property name="КоличествоКор" type="xs:decimal"/>
+		<property name="КоличествоШт" type="xs:decimal"/>
+		<property name="КоличествоФакт" type="xs:decimal"/>
+		<property xmlns:d3p1="http://www.skladinfo.ru/1C/MobileWMS" name="СерийныйНомер" type="d3p1:Справочник.СерииНоменклатуры" nillable="true"/>
+		<property name="СрокГодности" type="xs:dateTime" nillable="true"/>
+		<property name="КоличествоРазница" type="xs:decimal"/>
+		<property name="КоличествоВес" type="xs:decimal"/>
+		<property xmlns:d3p1="http://www.skladinfo.ru/1C/MobileWMS" name="ПаллетнаяЭтикетка" type="d3p1:Справочник.ПаллетныеЭтикетки" lowerBound="1" nillable="true"/>
+		<property xmlns:d3p1="http://www.skladinfo.ru/1C/MobileWMS" name="КодРазмещения" type="d3p1:Справочник.КодыРазмещения" lowerBound="1" nillable="true"/>
+	</objectType>
+	<objectType name="Документ.ОбщегоВида.Услуги.Строка" open="true" sequenced="true">
+		<property name="НомерСтрокиДокумента" type="xs:int"/>
+		<property xmlns:d3p1="http://www.skladinfo.ru/1C/MobileWMS" name="ОперацияСклада" type="d3p1:Справочник.ОперацииСклада"/>
+		<property xmlns:d3p1="http://www.skladinfo.ru/1C/MobileWMS" name="НоменклатураУслуга" type="d3p1:Справочник.Номенклатура"/>
+		<property xmlns:d3p1="http://www.skladinfo.ru/1C/MobileWMS" name="Количество" type="d3p1:ТипКоличество"/>
+		<property name="uuid" type="xs:string" form="Element"/>
+	</objectType>
+	<objectType name="Справочник.ЕдиницыИзмерения">
+		<property name="uuid" type="xs:string" lowerBound="0" form="Element"/>
+		<property name="Код" type="xs:string"/>
+		<property name="Наименование" type="xs:string"/>
+		<property xmlns:d3p1="http://www.skladinfo.ru/1C/MobileWMS" name="ТоварВладелец" type="d3p1:Справочник.Номенклатура" lowerBound="0" form="Element"/>
+		<property name="ВесоваяЕдиница" type="xs:boolean" lowerBound="0" form="Element"/>
+		<property name="Высота" type="xs:decimal"/>
+		<property name="Ширина" type="xs:decimal"/>
+		<property name="Глубина" type="xs:decimal"/>
+		<property name="Коэффициент" type="xs:decimal"/>
+		<property name="Штрихкод" type="xs:string"/>
+	</objectType>
+	<objectType name="Справочник.КодыРазмещения">
+		<property name="uuid" type="xs:string" lowerBound="0" form="Element"/>
+		<property name="Код" type="xs:string" lowerBound="0" form="Element"/>
+		<property name="Наименование" type="xs:string" lowerBound="0" form="Element"/>
+	</objectType>
+	<objectType name="Справочник.ТипыКонтейнеров">
+		<property name="uuid" type="xs:string" lowerBound="0" form="Element"/>
+		<property name="Код" type="xs:int" lowerBound="0" form="Element"/>
+		<property name="Наименование" type="xs:string" lowerBound="0" form="Element"/>
+		<property name="Высота" type="xs:decimal" lowerBound="0" form="Element"/>
+		<property name="Глубина" type="xs:decimal" lowerBound="0" form="Element"/>
+		<property name="Ширина" type="xs:decimal" lowerBound="0" form="Element"/>
+		<property name="Объем" type="xs:decimal" lowerBound="0" form="Element"/>
+		<property name="ОтключитьКонтрольВеса" type="xs:boolean"/>
+		<property name="ОтключитьКонтрольОбъема" type="xs:boolean"/>
+		<property xmlns:d3p1="http://www.skladinfo.ru/1C/MobileWMS" name="РодительскийКонтейнер" type="d3p1:Справочник.ТипыКонтейнеров" nillable="true"/>
+	</objectType>
+	<objectType name="Справочник.Номенклатура">
+		<property name="uuid" type="xs:string" lowerBound="0" form="Element"/>
+		<property name="Код" type="xs:string" lowerBound="0" form="Element"/>
+		<property name="Артикул" type="xs:string" lowerBound="0" form="Element"/>
+		<property name="Наименование" type="xs:string" lowerBound="0" form="Element"/>
+		<property name="НаименованиеПолное" type="xs:string" lowerBound="0" form="Element"/>
+		<property name="НаименованиеСокращенное" type="xs:string" lowerBound="0" form="Element"/>
+		<property name="ВключитьСканированиеSGTIN" type="xs:boolean"/>
+		<property name="ВключитьВводТемпературы" type="xs:boolean"/>
+		<property name="ВключитьВводВлажности" type="xs:boolean"/>
+		<property name="ВключитьВводВеса" type="xs:boolean"/>
+		<property name="ВключитьУчетСерийныхНомеров" type="xs:boolean"/>
+		<property name="ВключитьУчетСрокаГодности" type="xs:boolean"/>
+		<property name="КоличествоВПаллете" type="xs:decimal" lowerBound="0"/>
+		<property name="КоличествоВУпаковке" type="xs:decimal" lowerBound="0"/>
+		<property name="КоличествоУпаковокВПаллете" type="xs:decimal" lowerBound="0"/>
+		<property name="КоличествоУпаковокВРяде" type="xs:decimal" lowerBound="0"/>
+		<property name="ШтрихкодEAN13" type="xs:string" lowerBound="0" form="Element"/>
+		<property name="ОбщийСрокГодности" type="xs:decimal" lowerBound="0"/>
+	</objectType>
+	<objectType name="Справочник.Организации">
+		<property name="uuid" type="xs:string" form="Element"/>
+		<property name="Код" type="xs:string"/>
+		<property name="Наименование" type="xs:string"/>
+	</objectType>
+	<objectType name="Справочник.ОперацииСклада" open="true" sequenced="true">
+		<property name="uuid" type="xs:string" lowerBound="0" form="Element"/>
+		<property name="Код" type="xs:string"/>
+		<property name="Наименование" type="xs:string" form="Element"/>
+		<property xmlns:d3p1="http://www.skladinfo.ru/1C/MobileWMS" name="Количество" type="d3p1:ТипКоличество"/>
+		<property xmlns:d3p1="http://www.skladinfo.ru/1C/MobileWMS" name="ТипОперации" type="d3p1:ТипыСкладскихОпераций" nillable="true"/>
+		<property xmlns:d3p1="http://www.skladinfo.ru/1C/MobileWMS" name="ВидРаботыМобСУТЗ" type="d3p1:ВидРаботыМобСУТЗ" nillable="true"/>
+		<property name="ВыводитьСостояниеОчередиЗаданий" type="xs:boolean"/>
+	</objectType>
+	<objectType name="Справочник.ПаллетныеЭтикетки">
+		<property name="uuid" type="xs:string" lowerBound="0" form="Element"/>
+		<property name="Код" type="xs:string" lowerBound="0" form="Element"/>
+		<property name="Наименование" type="xs:string" lowerBound="0" form="Element"/>
+		<property name="GTIN14" type="xs:string" form="Element"/>
+		<property name="ВесПаллета" type="xs:decimal" form="Element"/>
+		<property name="ДатаПроизводства" type="xs:dateTime" nillable="true"/>
+		<property xmlns:d3p1="http://www.skladinfo.ru/1C/MobileWMS" name="ЕдиницаИзмерения" type="d3p1:Справочник.ЕдиницыИзмерения" nillable="true"/>
+		<property name="КодПаллета" type="xs:string" form="Element"/>
+		<property xmlns:d3p1="http://www.skladinfo.ru/1C/MobileWMS" name="Количество" type="d3p1:ТипКоличество"/>
+		<property xmlns:d3p1="http://www.skladinfo.ru/1C/MobileWMS" name="МастерКороб" type="d3p1:Справочник.ПаллетныеЭтикетки" nillable="true"/>
+		<property xmlns:d3p1="http://www.skladinfo.ru/1C/MobileWMS" name="Номенклатура" type="d3p1:Справочник.Номенклатура" nillable="true"/>
+		<property xmlns:d3p1="http://www.skladinfo.ru/1C/MobileWMS" name="Организация" type="d3p1:Справочник.Организации" nillable="true"/>
+		<property xmlns:d3p1="http://www.skladinfo.ru/1C/MobileWMS" name="СерияНоменклатуры" type="d3p1:Справочник.СерииНоменклатуры" nillable="true"/>
+		<property name="СрокГодности" type="xs:dateTime"/>
+		<property xmlns:d3p1="http://www.skladinfo.ru/1C/MobileWMS" name="СтатусЭтикетки" type="d3p1:СтатусКонтейнера" nillable="true"/>
+		<property name="Штрихкод" type="xs:string" form="Element"/>
+		<property xmlns:d3p1="http://www.skladinfo.ru/1C/MobileWMS" name="Товары" type="d3p1:Справочник.ПаллетныеЭтикетки.Товары"/>
+		<property xmlns:d3p1="http://www.skladinfo.ru/1C/MobileWMS" name="ПаллетныеЭтикетки" type="d3p1:Справочник.ПаллетныеЭтикетки.ПаллетныеЭтикетки"/>
+		<property name="ДатаСоздания" type="xs:dateTime"/>
+		<property name="ДатаСканирования" type="xs:dateTime"/>
+	</objectType>
+	<objectType name="Справочник.ПаллетныеЭтикетки.ПаллетныеЭтикетки">
+		<property xmlns:d3p1="http://www.skladinfo.ru/1C/MobileWMS" name="Строка" type="d3p1:Справочник.ПаллетныеЭтикетки.ПаллетныеЭтикетки.Строка" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="Справочник.ПаллетныеЭтикетки.ПаллетныеЭтикетки.Строка" open="true" sequenced="true">
+		<property xmlns:d3p1="http://www.skladinfo.ru/1C/MobileWMS" name="ПаллетнаяЭтикетка" type="d3p1:Справочник.ПаллетныеЭтикетки"/>
+	</objectType>
+	<objectType name="Справочник.ПаллетныеЭтикетки.Товары">
+		<property xmlns:d3p1="http://www.skladinfo.ru/1C/MobileWMS" name="Строка" type="d3p1:Справочник.ПаллетныеЭтикетки.Товары.Строка" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="Справочник.ПаллетныеЭтикетки.Товары.Строка" open="true" sequenced="true">
+		<property name="uuid" type="xs:string" form="Element"/>
+		<property name="НомерСтрокиДокумента" type="xs:int"/>
+		<property name="ДатаПроизводства" type="xs:dateTime" nillable="true"/>
+		<property xmlns:d3p1="http://www.skladinfo.ru/1C/MobileWMS" name="ЕдиницаИзмерения" type="d3p1:Справочник.ЕдиницыИзмерения" nillable="true"/>
+		<property name="Количество" type="xs:decimal"/>
+		<property xmlns:d3p1="http://www.skladinfo.ru/1C/MobileWMS" name="СерияНоменклатуры" type="d3p1:Справочник.СерииНоменклатуры" nillable="true"/>
+		<property name="СрокГодности" type="xs:dateTime" nillable="true"/>
+		<property xmlns:d3p1="http://www.skladinfo.ru/1C/MobileWMS" name="Номенклатура" type="d3p1:Справочник.Номенклатура"/>
+		<property name="ВесТовара" type="xs:decimal"/>
+	</objectType>
+	<objectType name="Справочник.ПравилаМаксУровня">
+		<property name="uuid" type="xs:string" lowerBound="0" form="Element"/>
+		<property xmlns:d3p1="http://www.skladinfo.ru/1C/MobileWMS" name="Товар" type="d3p1:Справочник.Номенклатура" lowerBound="0" form="Element"/>
+		<property xmlns:d3p1="http://www.skladinfo.ru/1C/MobileWMS" name="ЕдиницаИзмерения" type="d3p1:Справочник.ЕдиницыИзмерения" lowerBound="0" form="Element"/>
+		<property xmlns:d3p1="http://www.skladinfo.ru/1C/MobileWMS" name="ТипКонтейнера" type="d3p1:Справочник.ТипыКонтейнеров"/>
+		<property name="Максимум" type="xs:decimal"/>
+		<property name="МаксимумШтук" type="xs:decimal"/>
+	</objectType>
+	<objectType name="Справочник.СерииНоменклатуры">
+		<property name="uuid" type="xs:string" lowerBound="0" form="Element"/>
+		<property name="Код" type="xs:string" lowerBound="0" form="Element"/>
+		<property name="Наименование" type="xs:string" lowerBound="0" form="Element"/>
+		<property name="ВключитьСканированиеSGTIN" type="xs:boolean"/>
+		<property name="ДатаПроизводства" type="xs:dateTime"/>
+		<property name="СрокГодности" type="xs:dateTime"/>
+	</objectType>
+	<objectType name="КлючевыеСвойстваДокументаОбщегоВида">
+		<property name="uuid" type="xs:string" lowerBound="0" form="Element"/>
+		<property name="Номер" type="xs:string" lowerBound="0" form="Element"/>
+		<property name="Дата" type="xs:dateTime"/>
+		<property xmlns:d3p1="http://www.skladinfo.ru/1C/MobileWMS" name="ВидДокумента" type="d3p1:ВидыДокументов" nillable="true"/>
+		<property xmlns:d3p1="http://www.skladinfo.ru/1C/MobileWMS" name="Организация" type="d3p1:Справочник.Организации" nillable="true"/>
+		<property name="Проведен" type="xs:boolean"/>
+		<property name="ПометкаУдаления" type="xs:boolean"/>
+		<property name="РазрешитьДвижение" type="xs:boolean" nillable="true"/>
+	</objectType>
+	<objectType name="КлючевыеСвойстваСправочников">
+		<property name="uuid" type="xs:string" lowerBound="0" form="Element"/>
+		<property xmlns:d3p1="http://www.skladinfo.ru/1C/MobileWMS" name="Организация" type="d3p1:Справочник.Организации"/>
+		<property name="ПометкаУдаления" type="xs:boolean"/>
+	</objectType>
+	<objectType name="ReturnMessage">
+		<property name="ReturnCode" type="xs:decimal"/>
+		<property name="ReturnTextFullMessage" type="xs:string"/>
+		<property name="ReturnTextShortMessage" type="xs:string"/>
+		<property name="ReturnObject" type="xs:base64Binary" nillable="true"/>
+		<property name="ReturnTextUserMessage" type="xs:string"/>
+		<property xmlns:d3p1="http://www.skladinfo.ru/1C/MobileWMS" name="GeneralDocument" type="d3p1:Документ.ОбщегоВида" nillable="true"/>
+	</objectType>
+	<objectType name="SendMessage">
+		<property name="OperationCode" type="xs:decimal"/>
+		<property name="BarcodeScan" type="xs:string"/>
+		<property name="UserGuid" type="xs:string"/>
+		<property name="DeviceId" type="xs:string"/>
+		<property name="DocumentScan" type="xs:string" nillable="true"/>
+		<property name="OperationId" type="xs:string" nillable="true"/>
+	</objectType>
+	<objectType name="Property">
+		<property name="Code" type="xs:string"/>
+		<property name="Value" type="xs:string"/>
+	</objectType>
+	<objectType name="AnyRefs">
+		<property name="Items" lowerBound="0" upperBound="-1">
+			<typeDef xsi:type="ObjectType">
+				<property xmlns:d5p1="http://www.skladinfo.ru/1C/MobileWMS" name="СправочникПаллетныеЭтикеткиПоле" type="d5p1:Справочник.ПаллетныеЭтикетки" nillable="true"/>
+				<property xmlns:d5p1="http://www.skladinfo.ru/1C/MobileWMS" name="ArrayOfPalletsLabelsПоле" type="d5p1:ArrayOfPalletLabels" nillable="true"/>
+			</typeDef>
+		</property>
+	</objectType>
+	<objectType name="AnyRefs2">
+		<property name="Items" lowerBound="0" upperBound="-1">
+			<typeDef xsi:type="ObjectType">
+				<property xmlns:d5p1="http://www.skladinfo.ru/1C/MobileWMS" name="СправочникПаллетныеЭтикетки" type="d5p1:Справочник.ПаллетныеЭтикетки"/>
+				<property xmlns:d5p1="http://www.skladinfo.ru/1C/MobileWMS" name="ArrayOfPalletsLabels" type="d5p1:ArrayOfPalletLabels"/>
+			</typeDef>
+		</property>
+	</objectType>
+</package>

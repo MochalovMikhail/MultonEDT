@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Table xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f389306a-b465-4616-b0da-1a98b27f362e">
+  <producedTypes>
+    <refType typeId="00ead1ad-679e-49ff-9a3c-9fe48be938de" valueTypeId="16443a93-9a3e-404c-9d40-62298a6da82a"/>
+    <listType typeId="75222c74-325a-43c9-a3fb-cae8d53ead93" valueTypeId="0b48bb3d-2ba6-4653-95b5-26077c1f060d"/>
+    <objectType typeId="4061ced0-92bf-4698-8e56-a6586eac96fe" valueTypeId="5851a896-9f77-46cf-91d5-92231c1866af"/>
+    <managerType typeId="655465fe-1407-4c72-b832-f45c1f5aab75" valueTypeId="1cc86ea5-bdbe-4c22-b5c6-18efbece8316"/>
+    <recordManagerType typeId="c4e7b326-6f52-4212-9f9c-187c912b5194" valueTypeId="f1d37093-c8a5-4ee7-b4ef-8630e64ea9be"/>
+    <recordSetType typeId="e093f730-f56c-46b8-91a4-72a9445b0e07" valueTypeId="1defb4b1-94d5-4f3c-a3c8-60df0acefdf9"/>
+    <recordType typeId="66aaeeba-4d33-40e1-bc5a-29b385aa473b" valueTypeId="cb97a1e8-772e-44b7-9fb8-fa11b9210944"/>
+    <recordKeyType typeId="32619d77-4e1d-41bb-a797-abf03f5b5863" valueTypeId="e125dcb9-97aa-4324-a35a-26d85caccb95"/>
+  </producedTypes>
+  <name>dbo_OutGoingPalletHeaderSet</name>
+  <synonym>
+    <key>ru</key>
+    <value>OutGoingPalletHeaderSet</value>
+  </synonym>
+  <parentDataSource>ExternalDataSource.SAP_Exchange</parentDataSource>
+  <nameInDataSource>dbo.OutGoingPalletHeaderSet</nameInDataSource>
+  <keyFields>ExternalDataSource.SAP_Exchange.Table.dbo_OutGoingPalletHeaderSet.Field.Id</keyFields>
+  <unfilledParentValue xsi:type="core:UndefinedValue"/>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>ExternalDataSource.SAP_Exchange.Table.dbo_OutGoingPalletHeaderSet.Field.Id</inputByString>
+  <defaultObjectForm>ExternalDataSource.SAP_Exchange.Table.dbo_OutGoingPalletHeaderSet.Form.ФормаОбъекта</defaultObjectForm>
+  <defaultListForm>ExternalDataSource.SAP_Exchange.Table.dbo_OutGoingPalletHeaderSet.Form.ФормаСписка</defaultListForm>
+  <editType>InDialog</editType>
+  <tableFields uuid="34fb1819-f77e-4fa8-a7aa-3d0b79449146">
+    <name>Id</name>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>19</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:NumberValue">
+      <value>0</value>
+    </fillValue>
+    <nameInDataSource>Id</nameInDataSource>
+    <readOnly>true</readOnly>
+  </tableFields>
+  <tableFields uuid="3ad9129f-b0bc-4b4e-ae30-e68a2f47ee9b">
+    <name>Id_SUTZ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Исходящий трансфер</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>16</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <nameInDataSource>Id_SUTZ</nameInDataSource>
+  </tableFields>
+  <tableFields uuid="db29b586-cbdc-4a3c-a81b-d94459637ca1">
+    <name>ITEMTYPE</name>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>2</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <nameInDataSource>ITEMTYPE</nameInDataSource>
+  </tableFields>
+  <tableFields uuid="7809aea7-709b-49b1-a3b5-8b6b2cefda13">
+    <name>PACKID</name>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>16</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <nameInDataSource>PACKID</nameInDataSource>
+  </tableFields>
+  <tableFields uuid="79d5789d-56ac-4cb8-b74d-8ddc83f13374">
+    <name>EXIDV</name>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>20</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <nameInDataSource>EXIDV</nameInDataSource>
+  </tableFields>
+  <forms uuid="3ca51656-7f8a-463a-8870-da2d2d0bbdd0">
+    <name>ФормаОбъекта</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма объекта</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="7ea9d264-53cf-431a-ac0d-fa9850783251">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:Table>

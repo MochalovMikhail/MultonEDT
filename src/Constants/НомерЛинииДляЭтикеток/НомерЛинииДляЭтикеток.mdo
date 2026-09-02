@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="813e6639-d507-4553-b7b2-c5285d3356d3">
+  <producedTypes>
+    <managerType typeId="2c54d2b1-e58c-4179-a8d7-9bf5f2766dfa" valueTypeId="4da5ee54-fc70-4e11-a21b-a540cabac3e1"/>
+    <valueManagerType typeId="4d353399-acb4-4159-b687-4cc262dde141" valueTypeId="7e307781-a794-46f7-9f4b-101d32149b6d"/>
+    <valueKeyType typeId="0376944f-df42-5905-ad8d-18bde6eadbde" valueTypeId="add972b1-2066-59dd-977b-516b06fa4873"/>
+  </producedTypes>
+  <name>НомерЛинииДляЭтикеток</name>
+  <synonym>
+    <key>ru</key>
+    <value>Номер линии для этикеток</value>
+  </synonym>
+  <type>
+    <types>CatalogRef.НомераЛиний</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:EventSubscription xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="0ab14118-a15c-4c2a-9bad-c251ea5f03d3">
+  <name>ПриУстановкеНовогоНомераДокумента</name>
+  <synonym>
+    <key>ru</key>
+    <value>При установке нового номера документа</value>
+  </synonym>
+  <source>
+    <types>DocumentObject.БуферИзменений</types>
+    <types>DocumentObject.ПереводВБрак</types>
+    <types>DocumentObject.ВозвратТоваровПоставщику</types>
+    <types>DocumentObject.ВнутреннийЗаказ</types>
+    <types>DocumentObject.КомплектацияНоменклатуры</types>
+    <types>DocumentObject.СозданиеКомплекта</types>
+    <types>DocumentObject.ВыводИзКарантина</types>
+    <types>DocumentObject.ПриходнаяНакладная</types>
+    <types>DocumentObject.ТребованиеНаРазгрузку</types>
+    <types>DocumentObject.ТранспортныйЛист</types>
+    <types>DocumentObject.УпаковкаЗаказа</types>
+    <types>DocumentObject.ПроверкаЗаказа</types>
+    <types>DocumentObject.ЗаявкаНаФасовку</types>
+    <types>DocumentObject.СпецификацияРасхода</types>
+    <types>DocumentObject.АктПриема</types>
+    <types>DocumentObject.ВозвратТоваровОтПокупателя</types>
+    <types>DocumentObject.МаршрутныйЛист</types>
+    <types>DocumentObject.УпаковкаМастерКороба</types>
+    <types>DocumentObject.УправленческийОстаток</types>
+    <types>DocumentObject.БлокировкаДвиженийСУТЗ</types>
+    <types>DocumentObject.СпецификацияПеремещения</types>
+    <types>DocumentObject.ЗаказПоставщику</types>
+    <types>DocumentObject.ПересчетСклада</types>
+    <types>DocumentObject.ДвижениеПоСкладу</types>
+    <types>DocumentObject.ВозвратПересортицы</types>
+    <types>DocumentObject.ПереводВКарантин</types>
+    <types>DocumentObject.ЗаявкаПокупателя</types>
+    <types>DocumentObject.АктНесоответствия</types>
+    <types>DocumentObject.СпецификацияПрихода</types>
+    <types>DocumentObject.ОтгрузочныйЛистПоТоварам</types>
+    <types>DocumentObject.ОтгрузочныйЛист</types>
+  </source>
+  <event>OnSetNewNumber</event>
+  <handler>CommonModule.ОбщиеПроцедурыДокументовСервер.ПриУстановкеНовогоНомераДокумента</handler>
+</mdclass:EventSubscription>

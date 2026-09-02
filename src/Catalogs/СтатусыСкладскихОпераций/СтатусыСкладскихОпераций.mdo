@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="429ba817-8cc0-40d2-becb-410e3f778115">
+  <producedTypes>
+    <objectType typeId="8c466a38-eccf-4a88-a986-63aab1daf422" valueTypeId="b2c0523d-5d61-48f9-a4dc-2a6c88da6833"/>
+    <refType typeId="8321fa25-02c8-4073-bdf5-8a566b356085" valueTypeId="08d6d654-fdc5-4f7f-a6e3-a4c0fffb8f62"/>
+    <selectionType typeId="81d2b197-a7a8-492f-b38a-5d5eec80768d" valueTypeId="7aa0518a-bae6-4d0e-bfaa-f44660a7c880"/>
+    <listType typeId="1757b2e1-37f3-4877-85f6-e39dee4eccb8" valueTypeId="5e50e626-2a54-46ed-9fc7-36d31237f321"/>
+    <managerType typeId="6fe1e495-c00d-48cd-8a1e-306aef854388" valueTypeId="46fd4c1e-3dca-4721-83ef-88b8b4f06428"/>
+  </producedTypes>
+  <name>СтатусыСкладскихОпераций</name>
+  <synonym>
+    <key>ru</key>
+    <value>Статусы складских операций</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.СтатусыСкладскихОпераций.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.СтатусыСкладскихОпераций.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <hierarchical>true</hierarchical>
+  <limitLevelCount>true</limitLevelCount>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>3</codeLength>
+  <descriptionLength>40</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <predefined>
+    <items id="13f9479b-1021-4391-b71d-4c3cc91ef9a6">
+      <name>СтатусОперацииВПроцессеОтзыва</name>
+      <description>В процессе отзыва</description>
+      <code xsi:type="core:StringValue">
+        <value>006</value>
+      </code>
+    </items>
+    <items id="f41f9088-ae5b-448c-9a7b-cdb14269028d">
+      <name>СтатусОперацииВРаботе</name>
+      <description>В работе</description>
+      <code xsi:type="core:StringValue">
+        <value>002</value>
+      </code>
+    </items>
+    <items id="b1fe837b-a8fc-437c-9a4c-8ff8da97110a">
+      <name>СтатусОперацииВыполнен</name>
+      <description>Выполнен</description>
+      <code xsi:type="core:StringValue">
+        <value>003</value>
+      </code>
+    </items>
+    <items id="bf6f0ea5-9ac8-4c76-b097-856263362dc1">
+      <name>СтатусОперацииВыполненСОшибками</name>
+      <description>Выполнен с ошибками</description>
+      <code xsi:type="core:StringValue">
+        <value>005</value>
+      </code>
+    </items>
+    <items id="1f499676-1d5c-455c-b97f-6e7b99d6cdcc">
+      <name>СтатусОперацииДоступенДляРаботы</name>
+      <description>Доступен для работы</description>
+      <code xsi:type="core:StringValue">
+        <value>001</value>
+      </code>
+    </items>
+    <items id="f06a7f47-b095-4420-b738-7d1c91f47f36">
+      <name>СтатусОперацииНеХватаетТовараПриОтборе</name>
+      <description>Не хватает товара</description>
+      <code xsi:type="core:StringValue">
+        <value>008</value>
+      </code>
+    </items>
+    <items id="e5082825-79e6-4a13-b26b-97e73fb18bf8">
+      <name>СтатусОперацииНетМестаДляРазмещения</name>
+      <description>Нет места для размещения</description>
+      <code xsi:type="core:StringValue">
+        <value>009</value>
+      </code>
+    </items>
+    <items id="909b8680-fefa-4f29-b285-117ca24c63dd">
+      <name>СтатусОперацииОтозванИзРаботы</name>
+      <description>Отозван из работы</description>
+      <code xsi:type="core:StringValue">
+        <value>007</value>
+      </code>
+    </items>
+    <items id="1db95640-1d19-4a96-b7f6-98589ef14ef8">
+      <name>СтатусОперацииОшибкаПроведения</name>
+      <description>Ошибка проведения</description>
+      <code xsi:type="core:StringValue">
+        <value>004</value>
+      </code>
+    </items>
+    <items id="cebb4c44-fb37-48d8-a177-56e7b4c3b50f">
+      <name>СтатусОперацииПересортВОтправителе</name>
+      <description>Пересорт в отправителе</description>
+      <code xsi:type="core:StringValue">
+        <value>010</value>
+      </code>
+    </items>
+    <items id="943df17d-1dad-4d18-9719-9ebbbfebccc2">
+      <name>СтатусОперацииПТВ</name>
+      <description>ПТВ</description>
+      <code xsi:type="core:StringValue">
+        <value>011</value>
+      </code>
+    </items>
+  </predefined>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <defaultObjectForm>Catalog.СтатусыСкладскихОпераций.Form.ФормаЭлемента</defaultObjectForm>
+  <defaultListForm>Catalog.СтатусыСкладскихОпераций.Form.ФормаСписка</defaultListForm>
+  <attributes uuid="99b7d44d-0500-49a8-9400-03fa48d6483e">
+    <name>СтатусОперацииМобСУТЗ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Статус операции моб СУТЗ</value>
+    </synonym>
+    <type>
+      <types>EnumRef.СтатусОперацииМобСУТЗ</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="dd4bcea2-10d6-4979-8860-38493e04fef8">
+    <name>ДоступнаНаТерминале</name>
+    <synonym>
+      <key>ru</key>
+      <value>Доступна на терминале</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <tabularSections uuid="eb04a2ff-5177-4e35-bd30-8ce35f9f50cb">
+    <producedTypes>
+      <objectType typeId="10df2538-eddc-48f0-ba55-d7a030fa2e18" valueTypeId="c8ac075d-a5a9-4923-91d7-8365eeb30301"/>
+      <rowType typeId="37fcb6b7-32bf-46f6-984e-8c413ce55e3a" valueTypeId="90222fee-85e7-4680-b8c0-27f247951b10"/>
+    </producedTypes>
+    <name>ДоступныеОперации</name>
+    <synonym>
+      <key>ru</key>
+      <value>Доступные операции</value>
+    </synonym>
+    <standardAttributes>
+      <dataHistory>Use</dataHistory>
+      <name>LineNumber</name>
+      <fillValue xsi:type="core:UndefinedValue"/>
+      <fullTextSearch>Use</fullTextSearch>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+    </standardAttributes>
+    <attributes uuid="2927d5c8-b6d6-4da8-9244-bcd3676916a4">
+      <name>ОперацияСклада</name>
+      <synonym>
+        <key>ru</key>
+        <value>Операция склада</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.ОперацииСклада</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillChecking>ShowError</fillChecking>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="8533e359-6792-4fec-a291-9f245a3b14f8">
+      <name>СостояниеСканирования</name>
+      <synonym>
+        <key>ru</key>
+        <value>Состояние сканирования</value>
+      </synonym>
+      <type>
+        <types>EnumRef.СостоянияСканирования</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillChecking>ShowError</fillChecking>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+  </tabularSections>
+  <forms uuid="04cd2d45-8592-4c65-b638-58cbf0ddc910">
+    <name>ФормаЭлемента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма элемента</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="287e40c7-16a1-4bdd-83d6-8e472d518227">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:Catalog>

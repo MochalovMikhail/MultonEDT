@@ -1,0 +1,449 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Table xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="382275a6-6170-4294-be65-34ede812cffa">
+  <producedTypes>
+    <refType typeId="b37b4e3f-a1aa-468a-9c5c-61847fea734f" valueTypeId="88f3c6e1-f242-4c6b-a89e-2e704b86d725"/>
+    <listType typeId="ad5c7cb3-09b5-45da-8702-3b72f577a531" valueTypeId="0c0033bf-86fd-421d-aab6-8975f494a8ee"/>
+    <objectType typeId="5e701604-aeba-4bb0-878b-ffe21f305ba3" valueTypeId="8159b6bd-8e98-40a3-aecb-fb359a2191ca"/>
+    <managerType typeId="2931f460-0890-4f00-9ace-702fbfff0348" valueTypeId="e9ff727f-4aaf-4dfe-8bf9-e192718bc4cf"/>
+    <recordManagerType typeId="18ddae46-86cc-448d-85e5-72ce7542c0b2" valueTypeId="97623dc6-8dfd-4691-9abc-7ffa9a5c1d79"/>
+    <recordSetType typeId="0ff761e2-5794-408b-aeb3-050366772053" valueTypeId="085e220e-6c6e-447e-acb5-47d6abbf7b1f"/>
+    <recordType typeId="f8b53a39-31b7-40f6-bd5c-35c6e38609a6" valueTypeId="4c4b8a78-8fee-4840-b2d8-377ebe8765f6"/>
+    <recordKeyType typeId="999c7e9c-a51a-46db-a3f6-db8bf63b2677" valueTypeId="16a8549d-d9b9-45d5-a0d2-75d0ba5d468c"/>
+  </producedTypes>
+  <name>dbo_ShipmentHeaderSet</name>
+  <synonym>
+    <key>ru</key>
+    <value>ShipmentHeaderSet</value>
+  </synonym>
+  <parentDataSource>ExternalDataSource.SAP_Exchange</parentDataSource>
+  <nameInDataSource>dbo.ShipmentHeaderSet</nameInDataSource>
+  <keyFields>ExternalDataSource.SAP_Exchange.Table.dbo_ShipmentHeaderSet.Field.Header_ID</keyFields>
+  <presentationField>ExternalDataSource.SAP_Exchange.Table.dbo_ShipmentHeaderSet.Field.AWS_ORDER</presentationField>
+  <unfilledParentValue xsi:type="core:UndefinedValue"/>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>ExternalDataSource.SAP_Exchange.Table.dbo_ShipmentHeaderSet.Field.Header_ID</inputByString>
+  <inputByString>ExternalDataSource.SAP_Exchange.Table.dbo_ShipmentHeaderSet.Field.AWS_ORDER</inputByString>
+  <defaultObjectForm>ExternalDataSource.SAP_Exchange.Table.dbo_ShipmentHeaderSet.Form.ФормаОбъекта</defaultObjectForm>
+  <defaultListForm>ExternalDataSource.SAP_Exchange.Table.dbo_ShipmentHeaderSet.Form.ФормаСписка</defaultListForm>
+  <defaultChoiceForm>ExternalDataSource.SAP_Exchange.Table.dbo_ShipmentHeaderSet.Form.ФормаВыбора</defaultChoiceForm>
+  <editType>InDialog</editType>
+  <tableFields uuid="09a8b391-4c29-453d-96e9-be84928a12c5">
+    <name>Id</name>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>19</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:NumberValue">
+      <value>0</value>
+    </fillValue>
+    <nameInDataSource>Id</nameInDataSource>
+    <readOnly>true</readOnly>
+  </tableFields>
+  <tableFields uuid="073c838b-bb30-4e90-9125-87e11b90e6b5">
+    <name>Header_ID</name>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>19</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:NumberValue">
+      <value>0</value>
+    </fillValue>
+    <nameInDataSource>Header_ID</nameInDataSource>
+  </tableFields>
+  <tableFields uuid="11f34a79-e8d5-4c24-9157-5bbd49395a96">
+    <name>Message_ID</name>
+    <type>
+      <types>ExternalDataSourceTableRef.SAP_Exchange.dbo_AllIncomingMessages</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <nameInDataSource>Message_ID</nameInDataSource>
+  </tableFields>
+  <tableFields uuid="54516db3-b770-4f13-a3bd-f4ec6516650a">
+    <name>MSGTYPE</name>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>4</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <nameInDataSource>MSGTYPE</nameInDataSource>
+    <allowNull>true</allowNull>
+  </tableFields>
+  <tableFields uuid="ec5952b1-150f-4223-b63c-3020d90ff548">
+    <name>LGNUM</name>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>3</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <nameInDataSource>LGNUM</nameInDataSource>
+  </tableFields>
+  <tableFields uuid="98ca6c03-9237-4478-83cd-276c8783b8bb">
+    <name>WERKS</name>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>4</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <nameInDataSource>WERKS</nameInDataSource>
+  </tableFields>
+  <tableFields uuid="8f3ae009-670e-4607-8000-a8642dd8909d">
+    <name>SEQNUM</name>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>6</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <nameInDataSource>SEQNUM</nameInDataSource>
+  </tableFields>
+  <tableFields uuid="46fab27e-1e74-43bb-8232-679373aeb5c2">
+    <name>AWS_ORDER</name>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>20</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <nameInDataSource>AWS_ORDER</nameInDataSource>
+    <allowNull>true</allowNull>
+  </tableFields>
+  <tableFields uuid="6431d5c2-e9d9-4c56-a062-eac6da2df5b7">
+    <name>SHTYP</name>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>4</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <nameInDataSource>SHTYP</nameInDataSource>
+    <allowNull>true</allowNull>
+  </tableFields>
+  <tableFields uuid="798d43ae-b986-47b5-ac9f-e8cd134dba02">
+    <name>VSTEL</name>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>4</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <nameInDataSource>VSTEL</nameInDataSource>
+    <allowNull>true</allowNull>
+  </tableFields>
+  <tableFields uuid="f1dafc9e-1101-4136-808c-8fc266504a6c">
+    <name>NR_PALL_FULL</name>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>5</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <nameInDataSource>NR_PALL_FULL</nameInDataSource>
+    <allowNull>true</allowNull>
+  </tableFields>
+  <tableFields uuid="faac4152-f20f-4976-82de-c93e2a4106da">
+    <name>NR_PALLET_MIXED</name>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>5</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <nameInDataSource>NR_PALLET_MIXED</nameInDataSource>
+    <allowNull>true</allowNull>
+  </tableFields>
+  <tableFields uuid="a760547d-d53b-480d-b84c-015925579fed">
+    <name>DPLBG</name>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>8</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <nameInDataSource>DPLBG</nameInDataSource>
+    <allowNull>true</allowNull>
+  </tableFields>
+  <tableFields uuid="6bde4275-5d96-416e-9021-823706e3020a">
+    <name>UPLBG</name>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>4</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <nameInDataSource>UPLBG</nameInDataSource>
+    <allowNull>true</allowNull>
+  </tableFields>
+  <tableFields uuid="adbd2b2b-d7e6-4b0e-8be6-6c23edd668e2">
+    <name>DPLEND</name>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>8</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <nameInDataSource>DPLEND</nameInDataSource>
+    <allowNull>true</allowNull>
+  </tableFields>
+  <tableFields uuid="accf0994-679e-47fc-bc3f-65c010d3be92">
+    <name>UPLEND</name>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>4</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <nameInDataSource>UPLEND</nameInDataSource>
+    <allowNull>true</allowNull>
+  </tableFields>
+  <tableFields uuid="dd7c5a95-087e-4f00-8745-559f675b6385">
+    <name>DPTBG</name>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>8</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <nameInDataSource>DPTBG</nameInDataSource>
+    <allowNull>true</allowNull>
+  </tableFields>
+  <tableFields uuid="410269ff-1f47-4be1-a675-effd21e050ad">
+    <name>UPTBG</name>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>4</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <nameInDataSource>UPTBG</nameInDataSource>
+    <allowNull>true</allowNull>
+  </tableFields>
+  <tableFields uuid="3421d925-3e71-49dd-bbf6-950aaa93063f">
+    <name>ZZ_LICENSE_NUM</name>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>15</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <nameInDataSource>ZZ_LICENSE_NUM</nameInDataSource>
+    <allowNull>true</allowNull>
+  </tableFields>
+  <tableFields uuid="056a42c7-293d-4d3b-945a-4bf851f150e8">
+    <name>ZZ_TRAILER_LID</name>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>15</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <nameInDataSource>ZZ_TRAILER_LID</nameInDataSource>
+    <allowNull>true</allowNull>
+  </tableFields>
+  <tableFields uuid="0bb51e2a-f065-4fa4-a6f8-1bf854c39352">
+    <name>TDLNR</name>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>10</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <nameInDataSource>TDLNR</nameInDataSource>
+    <allowNull>true</allowNull>
+  </tableFields>
+  <tableFields uuid="d290ba8f-4ab8-4192-ba6a-4707119e09c0">
+    <name>FWDAGENT_NAME</name>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>35</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <nameInDataSource>FWDAGENT_NAME</nameInDataSource>
+    <allowNull>true</allowNull>
+  </tableFields>
+  <tableFields uuid="347d2fba-59cc-4533-a2d8-9c55e9066dea">
+    <name>DRIVER_NAME</name>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>35</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <nameInDataSource>DRIVER_NAME</nameInDataSource>
+    <allowNull>true</allowNull>
+  </tableFields>
+  <tableFields uuid="1cba2c70-504d-43ba-9634-141735425de8">
+    <name>BEV1RPFLGNR</name>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>5</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <nameInDataSource>BEV1RPFLGNR</nameInDataSource>
+    <allowNull>true</allowNull>
+  </tableFields>
+  <tableFields uuid="a6aa442f-db35-424c-8d51-82a522258263">
+    <name>is_read</name>
+    <synonym>
+      <key>ru</key>
+      <value>Is read</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>5</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:NumberValue">
+      <value>0</value>
+    </fillValue>
+    <nameInDataSource>is_read_v83</nameInDataSource>
+  </tableFields>
+  <tableFields uuid="040dde14-7390-4763-a964-42700803d071">
+    <name>dtimeread</name>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:DateValue">
+      <value>0001-01-01T00:00:00</value>
+    </fillValue>
+    <nameInDataSource>dtimeread</nameInDataSource>
+    <allowNull>true</allowNull>
+  </tableFields>
+  <tableFields uuid="1e07f6b2-01a0-4e19-b6e2-b5c42ddeae2a">
+    <name>dtimewrite</name>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:DateValue">
+      <value>0001-01-01T00:00:00</value>
+    </fillValue>
+    <nameInDataSource>dtimewrite</nameInDataSource>
+    <allowNull>true</allowNull>
+  </tableFields>
+  <tableFields uuid="7c41c54a-59b5-44d8-8791-bf56e190831e">
+    <name>LOSPT_ID</name>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>10</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <nameInDataSource>LOSPT_ID</nameInDataSource>
+  </tableFields>
+  <forms uuid="d2ce395a-dc21-4dfe-ab80-d339a9baf0ed">
+    <name>ФормаОбъекта</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма объекта</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="34e452c4-78ec-429a-aac6-281850f0c7a3">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="60aa7e48-6bee-4681-8fe6-73e096a35404">
+    <name>ФормаВыбора</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма выбора</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:Table>
