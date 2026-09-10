@@ -58,10 +58,6 @@
           <enabled>true</enabled>
           <userVisible>
             <common>true</common>
-            <for>
-              <value>true</value>
-              <role>a81795e0-0a8b-4413-b8db-dee23a5a541b</role>
-            </for>
           </userVisible>
           <dataPath xsi:type="form:DataPath">
             <segments>Объект.Date</segments>
@@ -578,11 +574,6 @@
             <incompleteChoiceMode>OnActivate</incompleteChoiceMode>
             <typeDomainEnabled>true</typeDomainEnabled>
             <textEdit>true</textEdit>
-            <typeLink>
-              <datapath xsi:type="form:DataPath">
-                <segments>13:02023637-7868-4a5f-8576-835a76e0c9ba/0:70720476-42a8-4a64-b966-dce521cd9ee2</segments>
-              </datapath>
-            </typeLink>
           </extInfo>
         </items>
         <items xsi:type="form:FormField">
@@ -1744,10 +1735,6 @@
       <enabled>true</enabled>
       <userVisible>
         <common>true</common>
-        <for>
-          <value>true</value>
-          <role>a81795e0-0a8b-4413-b8db-dee23a5a541b</role>
-        </for>
       </userVisible>
       <title>
         <key>ru</key>
@@ -5154,7 +5141,7 @@
   <commandInterface>
     <navigationPanel>
       <cmiFragmentRecord>
-        <command>3:516e6d20-4ed1-497f-9dc0-afbceb59fd88</command>
+        <command>0</command>
         <userVisible/>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
@@ -5182,7 +5169,7 @@
         </userVisible>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0:2d018096-005c-48bc-a9b9-67fde28e1498</command>
+        <command>0</command>
         <userVisible>
           <common>true</common>
         </userVisible>
@@ -5190,7 +5177,7 @@
     </navigationPanel>
     <commandBar>
       <cmiFragmentRecord>
-        <command>0:85e05b8b-860c-4bb6-9eec-655f103d8bfa</command>
+        <command>0</command>
         <group>CommandGroup.Печать</group>
         <index>0</index>
       </cmiFragmentRecord>
