@@ -583,6 +583,20 @@
       <dataHistory>Use</dataHistory>
       <fullTextSearch>Use</fullTextSearch>
     </attributes>
+    <attributes uuid="fc5c96b4-4a5c-4673-80e3-99afefd7fc43">
+      <name>ПравилоВключено</name>
+      <synonym>
+        <key>ru</key>
+        <value>Вкл</value>
+      </synonym>
+      <type>
+        <types>Boolean</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
   </tabularSections>
   <tabularSections uuid="95b96dd9-7e6e-468d-ad84-210b3a2e8fc4">
     <producedTypes>
@@ -714,6 +728,20 @@
       </synonym>
       <type>
         <types>EnumRef.ВариантыУкладкиПаллета</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="57ee45a8-7a86-41ed-b43f-3192f8dde06f">
+      <name>ПравилоВключено</name>
+      <synonym>
+        <key>ru</key>
+        <value>Вкл</value>
+      </synonym>
+      <type>
+        <types>Boolean</types>
       </type>
       <minValue xsi:type="core:UndefinedValue"/>
       <maxValue xsi:type="core:UndefinedValue"/>
@@ -898,6 +926,20 @@
       <dataHistory>Use</dataHistory>
       <fullTextSearch>Use</fullTextSearch>
     </attributes>
+    <attributes uuid="82da0c21-ab23-4652-950e-82e52af3710b">
+      <name>ПравилоВключено</name>
+      <synonym>
+        <key>ru</key>
+        <value>Вкл</value>
+      </synonym>
+      <type>
+        <types>Boolean</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
   </tabularSections>
   <tabularSections uuid="75386a31-f24b-4f8b-b4a8-e17a116caf63">
     <producedTypes>
@@ -976,6 +1018,20 @@
       </synonym>
       <type>
         <types>CatalogRef.ОперацииСклада</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="fa570386-c30a-4718-bcbc-2ac97f9595a0">
+      <name>ПравилоВключено</name>
+      <synonym>
+        <key>ru</key>
+        <value>Вкл</value>
+      </synonym>
+      <type>
+        <types>Boolean</types>
       </type>
       <minValue xsi:type="core:UndefinedValue"/>
       <maxValue xsi:type="core:UndefinedValue"/>
@@ -1197,6 +1253,20 @@
       <maxValue xsi:type="core:UndefinedValue"/>
       <dataHistory>Use</dataHistory>
     </attributes>
+    <attributes uuid="9b23452a-31a0-4123-8193-14d71b476423">
+      <name>ПравилоВключено</name>
+      <synonym>
+        <key>ru</key>
+        <value>Вкл</value>
+      </synonym>
+      <type>
+        <types>Boolean</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
   </tabularSections>
   <tabularSections uuid="a02b44e0-cbca-45bd-8467-80e19fd0abf6">
     <producedTypes>
@@ -1375,6 +1445,20 @@
       <dataHistory>Use</dataHistory>
       <fullTextSearch>Use</fullTextSearch>
     </attributes>
+    <attributes uuid="5b6e099d-6704-4b33-a553-1598e04cfcb4">
+      <name>ПравилоВключено</name>
+      <synonym>
+        <key>ru</key>
+        <value>Вкл</value>
+      </synonym>
+      <type>
+        <types>Boolean</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
   </tabularSections>
   <tabularSections uuid="f7ad9755-3220-4040-855d-548e0eca2d7a">
     <producedTypes>
@@ -1468,6 +1552,20 @@
       <maxValue xsi:type="core:UndefinedValue"/>
       <dataHistory>Use</dataHistory>
     </attributes>
+    <attributes uuid="f253e790-ab07-4874-ab66-4f52513e6339">
+      <name>ПравилоВключено</name>
+      <synonym>
+        <key>ru</key>
+        <value>Вкл</value>
+      </synonym>
+      <type>
+        <types>Boolean</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
   </tabularSections>
   <tabularSections uuid="9b6c135b-d6eb-4912-af12-e3dc2b4202e8">
     <producedTypes>
@@ -1549,6 +1647,141 @@
       <fullTextSearch>Use</fullTextSearch>
     </attributes>
     <attributes uuid="7a616734-afac-4938-9241-1bc8cf1c5981">
+      <name>row_id</name>
+      <synonym>
+        <key>ru</key>
+        <value>Row id</value>
+      </synonym>
+      <type>
+        <types>UUID</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+    </attributes>
+    <attributes uuid="e41eb728-615f-4bbc-a82a-111a14865900">
+      <name>ПравилоВключено</name>
+      <synonym>
+        <key>ru</key>
+        <value>Вкл</value>
+      </synonym>
+      <type>
+        <types>Boolean</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+  </tabularSections>
+  <tabularSections uuid="bef2427f-9cef-4f59-9bb0-403b7cbec659">
+    <producedTypes>
+      <objectType typeId="ab0fa6a3-eebb-48e9-af0d-bb300699efe3" valueTypeId="7c3426b4-dbfb-494b-a524-295b7afeafeb"/>
+      <rowType typeId="6951652f-5783-419d-bbd6-fca63162f932" valueTypeId="4b759ac5-7699-4552-be2f-355e4ba09494"/>
+    </producedTypes>
+    <name>ПравилаРазмещенияВозврата</name>
+    <synonym>
+      <key>ru</key>
+      <value>Правила размещения товара из возврата</value>
+    </synonym>
+    <standardAttributes>
+      <dataHistory>Use</dataHistory>
+      <name>LineNumber</name>
+      <fillValue xsi:type="core:UndefinedValue"/>
+      <fullTextSearch>Use</fullTextSearch>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+    </standardAttributes>
+    <attributes uuid="c31551ec-ebaf-444c-9423-a2b3411ca55b">
+      <name>ПравилоВключено</name>
+      <synonym>
+        <key>ru</key>
+        <value>Вкл</value>
+      </synonym>
+      <type>
+        <types>Boolean</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="836b535a-3f8c-4066-aecc-8a9d269874ab">
+      <name>КладоваяОтправитель</name>
+      <synonym>
+        <key>ru</key>
+        <value>Кладовая отправитель</value>
+      </synonym>
+      <comment>Кладовая отправитель</comment>
+      <type>
+        <types>CatalogRef.Кладовые</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillChecking>ShowError</fillChecking>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="5e33e695-12d6-4a7d-aa9e-5bf027c3d354">
+      <name>КладоваяПолучатель</name>
+      <synonym>
+        <key>ru</key>
+        <value>Кладовая получатель</value>
+      </synonym>
+      <comment>Кладовая получатель</comment>
+      <type>
+        <types>CatalogRef.Кладовые</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillChecking>ShowError</fillChecking>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="f6d59f8e-990f-452c-b869-f38e2065ccca">
+      <name>ВариантКачестваТовара</name>
+      <synonym>
+        <key>ru</key>
+        <value>Вариант качества товара</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.ВариантыКачестваТовара</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="f753ac5b-5049-43fd-839b-7392c889dc9b">
+      <name>ВариантРазмещенияТовара</name>
+      <synonym>
+        <key>ru</key>
+        <value>Вариант размещения товара</value>
+      </synonym>
+      <type>
+        <types>EnumRef.ВариантыПополненияТовара</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillChecking>ShowError</fillChecking>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="58275f50-3a4b-4fc4-9c6a-83d579e55964">
+      <name>ОперацияМобСУТЗ</name>
+      <synonym>
+        <key>ru</key>
+        <value>Операция моб СУТЗ</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.ОперацииСклада</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="8bc75895-ae11-4225-bcf9-ab70f160ac78">
       <name>row_id</name>
       <synonym>
         <key>ru</key>

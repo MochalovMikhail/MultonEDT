@@ -1594,6 +1594,13 @@
       <value>По местам без наименования портрет сборка1</value>
     </synonym>
   </templates>
+  <templates uuid="73cbd54f-1038-4e27-943f-4e698502e3e0">
+    <name>РазрешениеНаВозврат</name>
+    <synonym>
+      <key>ru</key>
+      <value>Разрешение на возврат</value>
+    </synonym>
+  </templates>
   <commands uuid="e559f132-b5ee-4457-b370-bedda0171220">
     <name>ПечатьСДроблениемПоОЛ</name>
     <synonym>
@@ -1756,5 +1763,17 @@
     <picture xsi:type="core:PictureRef">
       <picture>CommonPicture.QR1CMonitorERPiTunes90x90Белый</picture>
     </picture>
+  </commands>
+  <commands uuid="94eae133-1e78-43db-86ae-2348f3a665de">
+    <name>РазрешниеНаВозврат</name>
+    <synonym>
+      <key>ru</key>
+      <value>Разрешние на возврат</value>
+    </synonym>
+    <group>CommandGroup.Печать</group>
+    <commandParameterType>
+      <types>DocumentRef.ЗаявкаПокупателя</types>
+    </commandParameterType>
+    <representation>Auto</representation>
   </commands>
 </mdclass:Document>

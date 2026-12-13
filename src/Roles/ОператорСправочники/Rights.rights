@@ -72,6 +72,17 @@
 		</right>
 	</object>
 	<object>
+		<name>Document.АктПриема.Attribute.УчетДвиженийПоРегистратору</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
 		<name>Catalog.Склады</name>
 		<right>
 			<name>Read</name>
@@ -318,6 +329,10 @@
 	<object>
 		<name>Document.АктПриема.Attribute.ДокументОснование</name>
 		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
 			<name>Edit</name>
 			<value>false</value>
 		</right>
@@ -408,6 +423,17 @@
 		</right>
 	</object>
 	<object>
+		<name>Document.АктПриема.TabularSection.ДополнительныеРеквизиты.Attribute.Свойство</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
 		<name>Catalog.НаборыДополнительныхРеквизитовИСведений.TabularSection.ДополнительныеСведения.Attribute.ИмяПредопределенногоНабора</name>
 		<right>
 			<name>View</name>
@@ -461,6 +487,17 @@
 	</object>
 	<object>
 		<name>Catalog.КлючиДоступа.Attribute.ДляВнешнихПользователей</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.АктПриема.Attribute.ВариантДействия</name>
 		<right>
 			<name>View</name>
 			<value>false</value>
@@ -787,6 +824,17 @@
 		</right>
 	</object>
 	<object>
+		<name>Document.АктПриема.Attribute.КладоваяПолучатель</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
 		<name>Catalog.КлючиДоступа.Attribute.Список</name>
 		<right>
 			<name>View</name>
@@ -901,6 +949,17 @@
 		</right>
 	</object>
 	<object>
+		<name>Document.АктПриема.TabularSection.Товары.Attribute.ПаллетнаяЭтикетка</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
 		<name>Catalog.КлючиДоступа.TabularSection.ТабличнаяЧасть2</name>
 		<right>
 			<name>View</name>
@@ -938,6 +997,13 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Catalog.Кладовые.Attribute.ПроцентОстаточногоСрокаГодностиДляПополнения</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -1018,70 +1084,55 @@
 		</right>
 	</object>
 	<object>
-		<name>Document.АктПриема</name>
-		<right>
-			<name>Read</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>Insert</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>Update</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>Posting</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>UndoPosting</name>
-			<value>true</value>
-		</right>
+		<name>Document.АктПриема.StandardAttribute.Posted</name>
 		<right>
 			<name>View</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>InteractiveInsert</name>
-			<value>true</value>
+			<value>false</value>
 		</right>
 		<right>
 			<name>Edit</name>
-			<value>true</value>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.АктПриема.StandardAttribute.Ref</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
 		</right>
 		<right>
-			<name>InteractiveSetDeletionMark</name>
-			<value>true</value>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.АктПриема.StandardAttribute.DeletionMark</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
 		</right>
 		<right>
-			<name>InteractiveClearDeletionMark</name>
-			<value>true</value>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.АктПриема.StandardAttribute.Date</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
 		</right>
 		<right>
-			<name>InteractivePosting</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>InteractivePostingRegular</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>InteractiveUndoPosting</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>InteractiveChangeOfPosted</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>InputByString</name>
-			<value>true</value>
+			<name>Edit</name>
+			<value>false</value>
 		</right>
 	</object>
 	<object>
 		<name>Document.АктПриема.StandardAttribute.Number</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -1424,6 +1475,17 @@
 		</right>
 	</object>
 	<object>
+		<name>Document.АктПриема.Attribute.ВариантКачестваТовара</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
 		<name>Catalog.КонтактныеЛица.Attribute.НапоминатьОДнеРождения</name>
 		<right>
 			<name>View</name>
@@ -1495,6 +1557,17 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.АктПриема.TabularSection.Товары.Attribute.Количество</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -1895,6 +1968,17 @@
 		</right>
 	</object>
 	<object>
+		<name>Document.АктПриема.Attribute.Комментарий</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
 		<name>DataProcessor.ПодборКодовРазмещения</name>
 		<right>
 			<name>Use</name>
@@ -1907,6 +1991,17 @@
 	</object>
 	<object>
 		<name>Catalog.НаборыДополнительныхРеквизитовИСведений.TabularSection.Представления</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.АктПриема.TabularSection.Товары.Attribute.ПоложитьВ</name>
 		<right>
 			<name>View</name>
 			<value>false</value>
@@ -2218,6 +2313,17 @@
 		</right>
 	</object>
 	<object>
+		<name>Document.АктПриема.TabularSection.Товары.Attribute.row_id</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
 		<name>Constant.ЛогистическийБлок</name>
 		<right>
 			<name>Read</name>
@@ -2505,6 +2611,17 @@
 	</object>
 	<object>
 		<name>Catalog.Пользователи.Attribute.Фотография</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.АктПриема.Attribute.РазрешитьДвижение</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -2934,6 +3051,17 @@
 	</object>
 	<object>
 		<name>Catalog.НаборыДополнительныхРеквизитовИСведений.TabularSection.ДополнительныеРеквизиты.Attribute.ПометкаУдаления</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.АктПриема.TabularSection.Товары.Attribute.Номенклатура</name>
 		<right>
 			<name>View</name>
 			<value>false</value>
@@ -3612,6 +3740,17 @@
 		</right>
 	</object>
 	<object>
+		<name>Document.АктПриема.TabularSection.Товары.Attribute.КоличествоШт</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
 		<name>Catalog.КонтактныеЛица.Attribute.УдалитьРоль</name>
 		<right>
 			<name>View</name>
@@ -3660,6 +3799,17 @@
 		<right>
 			<name>InputByString</name>
 			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.АктПриема.TabularSection.Товары.Attribute.СерийныйНомер</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -3712,6 +3862,17 @@
 		<right>
 			<name>Update</name>
 			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.АктПриема.TabularSection.Товары.Attribute.ЧП_Проводить</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -4009,6 +4170,24 @@
 	</object>
 	<object>
 		<name>Document.СпецификацияПеремещения.TabularSection.УслугиХранения.Attribute.Количество</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.ЗаявкаПокупателя.Command.РазрешниеНаВозврат</name>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.АктПриема.TabularSection.Товары.Attribute.КоличествоПаллет</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -4313,7 +4492,29 @@
 		</right>
 	</object>
 	<object>
+		<name>Document.АктПриема.Attribute.КонтрольМаксУровня</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
 		<name>Catalog.КлючиДоступа.TabularSection.ТабличнаяЧасть2.Attribute.Значение2</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.АктПриема.TabularSection.Товары</name>
 		<right>
 			<name>View</name>
 			<value>false</value>
@@ -4554,6 +4755,17 @@
 		</right>
 	</object>
 	<object>
+		<name>Document.АктПриема.Attribute.Организация</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
 		<name>Constant.УчетСерийныхНомеров</name>
 		<right>
 			<name>Read</name>
@@ -4600,6 +4812,17 @@
 	</object>
 	<object>
 		<name>Catalog.Пользователи.Attribute.ИдентификаторПользователяИБ</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.АктПриема.Attribute.ИтогоКоличество</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -4800,6 +5023,17 @@
 		</right>
 	</object>
 	<object>
+		<name>Document.АктПриема.Attribute.МобильноеРазмещение</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
 		<name>Document.КомплектацияНоменклатуры</name>
 		<right>
 			<name>Read</name>
@@ -4823,6 +5057,17 @@
 	</object>
 	<object>
 		<name>Catalog.НаборыДополнительныхРеквизитовИСведений.TabularSection.ДополнительныеРеквизиты</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.АктПриема.TabularSection.Товары.Attribute.КоличествоКор</name>
 		<right>
 			<name>View</name>
 			<value>false</value>
@@ -5026,6 +5271,13 @@
 		</right>
 	</object>
 	<object>
+		<name>Document.СпецификацияПеремещения.Attribute.УчетДвиженийПоРегистратору</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
 		<name>Report.ОстаткиПоСтеллажам</name>
 		<right>
 			<name>Use</name>
@@ -5206,6 +5458,17 @@
 	</object>
 	<object>
 		<name>InformationRegister.СканированиеПаллетныхЭтикеток.StandardAttribute.Period</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.АктПриема.Attribute.ИтогоКоличествоКор</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -5430,6 +5693,17 @@
 		</right>
 	</object>
 	<object>
+		<name>Document.АктПриема.TabularSection.ДополнительныеРеквизиты.Attribute.Значение</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
 		<name>Catalog.БлокировкиФункционала</name>
 		<right>
 			<name>Read</name>
@@ -5463,10 +5737,32 @@
 		</right>
 	</object>
 	<object>
-		<name>Document.АктПриема.Command.ПечатьСвернутьПоЛП</name>
+		<name>Document.АктПриема.Command.ПечатьСводныйАктПриема</name>
 		<right>
 			<name>View</name>
 			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.АктПриема.TabularSection.ДополнительныеРеквизиты.Attribute.ТекстоваяСтрока</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.АктПриема.TabularSection.Товары.Attribute.ХарактеристикаНоменклатуры</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -5597,6 +5893,17 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.АктПриема.Attribute.СменаСквозная</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -5769,6 +6076,17 @@
 	</object>
 	<object>
 		<name>Catalog.ВариантыОтчетов.Attribute.ТолькоДляАвтора</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.АктПриема.TabularSection.ДополнительныеРеквизиты</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -6188,6 +6506,17 @@
 		<right>
 			<name>InputByString</name>
 			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.АктПриема.TabularSection.Товары.Attribute.СрокГодности</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -6761,6 +7090,17 @@
 		<right>
 			<name>InputByString</name>
 			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.АктПриема.TabularSection.Товары.Attribute.ЕдИзмерения</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
 		</right>
 	</object>
 	<object>

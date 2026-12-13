@@ -134,6 +134,7 @@
     <references>Document.ЗаявкаПокупателя.Attribute.ВидОтправки</references>
     <references>Document.ПересчетСклада.Attribute.ВариантДействия</references>
     <references>Document.БлокировкаДвиженийСУТЗ.Attribute.НаправлениеБлокировки</references>
+    <references>Document.АктПриема.Attribute.ВариантДействия</references>
   </columns>
   <columns uuid="d8e9e709-a5ef-4e3e-87d1-c03a59c832fd">
     <name>ДатаОтгрузки</name>
@@ -188,6 +189,7 @@
     <references>Document.СпецификацияРасхода.Attribute.ИтогоКоличествоКор</references>
     <references>Document.ТребованиеНаРазгрузку.Attribute.ИтогоКоличествоКор</references>
     <references>Document.ВозвратПересортицы.Attribute.ИтогоКоличествоКор</references>
+    <references>Document.АктПриема.Attribute.ИтогоКоличествоКор</references>
   </columns>
   <forms uuid="645c897a-3fb1-4064-bcb5-77ee0918f7a4">
     <name>ФормаСписка</name>

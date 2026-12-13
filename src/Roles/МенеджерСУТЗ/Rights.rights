@@ -163,6 +163,13 @@
 		</right>
 	</object>
 	<object>
+		<name>Document.АктПриема.Attribute.УчетДвиженийПоРегистратору</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
 		<name>InformationRegister.НаличиеФайлов</name>
 		<right>
 			<name>Read</name>
@@ -1062,6 +1069,20 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.АктПриема.Command.СтандартнаяФорма</name>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Catalog.Кладовые.Attribute.ПроцентОстаточногоСрокаГодностиДляПополнения</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -2748,13 +2769,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Document.ЗаявкаПокупателя.StandardAttribute.Number</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Document.СпецификацияРасхода.Command.МаркировочныйЛистПоПолучателю</name>
 		<right>
 			<name>View</name>
@@ -2763,6 +2777,17 @@
 	</object>
 	<object>
 		<name>Document.СпецификацияРасхода.Command.МаркировочнаяЭтикетка</name>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Report.СтатусыКодовМаркировкиВКладовойВозврата</name>
+		<right>
+			<name>Use</name>
+			<value>true</value>
+		</right>
 		<right>
 			<name>View</name>
 			<value>true</value>
@@ -5131,6 +5156,13 @@
 		</right>
 	</object>
 	<object>
+		<name>Document.ЗаявкаПокупателя.Command.РазрешниеНаВозврат</name>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>Document.ЗаявкаПокупателя.Command.ПечатьСДроблениемПоОЛТолькоДокументы</name>
 		<right>
 			<name>View</name>
@@ -6747,6 +6779,13 @@
 		</right>
 	</object>
 	<object>
+		<name>Document.СпецификацияПеремещения.Attribute.УчетДвиженийПоРегистратору</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
 		<name>Report.ОстаткиПоСтеллажам</name>
 		<right>
 			<name>Use</name>
@@ -7486,6 +7525,13 @@
 		<name>Catalog.ГруппыДоступа</name>
 		<right>
 			<name>Read</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.АктПриема.Command.ПечатьСводныйАктПриема</name>
+		<right>
+			<name>View</name>
 			<value>true</value>
 		</right>
 	</object>

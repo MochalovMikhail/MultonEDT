@@ -1,0 +1,23 @@
+name: Example Config
+version: 1.0.0
+schema: v1
+
+models:
+  - name: "Qwen 2.5 Coder 32B Agent"
+    provider: ollama
+    model: "qwen2.5-coder:32b"
+    apiBase: "http://192.168.11.25:11434"
+    contextLength: 128000
+    roles:
+      - chat
+      - edit
+    capabilities:
+      - tool_use
+      
+  - name: "DeepSeek Coder V2 16B Agent"
+    provider: ollama
+    model: "deepseek-coder-v2:16b"
+    apiBase: "http://192.168.11.25:11434"
+    roles:
+      - chat
+      - edit

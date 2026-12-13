@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="5791ac12-0f26-4e92-ac29-019a319405e5">
+  <producedTypes>
+    <objectType typeId="6774abed-ba9e-4284-bc06-5ceca729c3f5" valueTypeId="6b82b584-7be6-40f2-ba2d-a303691ff39a"/>
+    <managerType typeId="500c86fa-d671-40fe-b359-d49e77547e92" valueTypeId="98257593-4b80-48c6-b070-7f74b32b2c28"/>
+  </producedTypes>
+  <name>СтатусыКодовМаркировкиВКладовойВозврата</name>
+  <synonym>
+    <key>ru</key>
+    <value>Статусы кодов маркировки в кладовой возврата</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>CommonForm.ФормаОтчета</defaultForm>
+  <mainDataCompositionSchema>Report.СтатусыКодовМаркировкиВКладовойВозврата.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <defaultSettingsForm>CommonForm.ФормаНастроекОтчета</defaultSettingsForm>
+  <defaultVariantForm>CommonForm.ФормаВариантаОтчета</defaultVariantForm>
+  <templates uuid="f7cae184-c979-4a80-862a-5020a44b2f03">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

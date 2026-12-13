@@ -106,6 +106,8 @@
 		<enumeration xsi:type="xs:string">КомплектацияПаллетаКМ</enumeration>
 		<enumeration xsi:type="xs:string">ВозвратСМашиныМаркированногоТовара</enumeration>
 		<enumeration xsi:type="xs:string">РазмещениеИзВозвратаСтандарт</enumeration>
+		<enumeration>РазделениеПаллетаПоСтатусуТовара</enumeration>
+		<enumeration>ПеремещениеПоСкладуПоЗаданию</enumeration>
 	</valueType>
 	<objectType name="ArrayOfGoods">
 		<property xmlns:d3p1="http://www.skladinfo.ru/1C/MobileWMS" name="Items" type="d3p1:Справочник.Номенклатура" lowerBound="0" upperBound="-1" nillable="false" form="Element"/>

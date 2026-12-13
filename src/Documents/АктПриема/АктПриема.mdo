@@ -83,6 +83,7 @@
   <defaultObjectForm>Document.АктПриема.Form.ФормаДокумента</defaultObjectForm>
   <defaultListForm>Document.АктПриема.Form.ФормаСписка</defaultListForm>
   <defaultChoiceForm>Document.АктПриема.Form.ФормаВыбора</defaultChoiceForm>
+  <realTimePosting>Deny</realTimePosting>
   <registerRecordsDeletion>AutoDelete</registerRecordsDeletion>
   <registerRecords>AccumulationRegister.РезервРазмещения</registerRecords>
   <registerRecords>AccumulationRegister.РазмещениеТовара</registerRecords>
@@ -244,13 +245,15 @@
       <key>ru</key>
       <value>Учет движений по регистратору</value>
     </synonym>
-    <comment>Заполняется по значению одноименного реквизита справочника кладовых в момент подбора кладовой в документ.</comment>
+    <comment>Выполняет запись документа-регистратора в регистр остатков</comment>
     <type>
       <types>Boolean</types>
     </type>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
-    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:BooleanValue">
+      <value>true</value>
+    </fillValue>
     <fullTextSearch>Use</fullTextSearch>
     <dataHistory>Use</dataHistory>
   </attributes>
@@ -266,7 +269,6 @@
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
     <fillValue xsi:type="core:UndefinedValue"/>
-    <indexing>Index</indexing>
     <fullTextSearch>Use</fullTextSearch>
     <dataHistory>Use</dataHistory>
   </attributes>
@@ -293,6 +295,36 @@
     </synonym>
     <type>
       <types>CatalogRef.СменыПоПериодам</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="3600fb2f-b8df-4840-af9d-1d2453d8536a">
+    <name>ВариантКачестваТовара</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вариант качества товара</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ВариантыКачестваТовара</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="3d893dce-faeb-4e7f-b074-e6fad6e6d418">
+    <name>РазрешитьРазмещениеНаСклад</name>
+    <synonym>
+      <key>ru</key>
+      <value>Разрешить размещение на склад</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
     </type>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
@@ -478,6 +510,7 @@
       <minValue xsi:type="core:UndefinedValue"/>
       <maxValue xsi:type="core:UndefinedValue"/>
       <dataHistory>Use</dataHistory>
+      <indexing>Index</indexing>
       <fullTextSearch>Use</fullTextSearch>
     </attributes>
     <attributes uuid="4d56d567-8dd5-41e1-b97a-6f7ca6d434a6">
@@ -600,6 +633,21 @@
       <minValue xsi:type="core:UndefinedValue"/>
       <maxValue xsi:type="core:UndefinedValue"/>
       <dataHistory>Use</dataHistory>
+    </attributes>
+    <attributes uuid="9821feb2-4056-41df-8140-a4fd1e39d66c">
+      <name>ДокументДвижения</name>
+      <synonym>
+        <key>ru</key>
+        <value>Документ движения</value>
+      </synonym>
+      <type>
+        <types>DocumentRef.АктПриема</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <indexing>Index</indexing>
+      <fullTextSearch>Use</fullTextSearch>
     </attributes>
   </tabularSections>
   <tabularSections uuid="fbaa8535-f7ca-4888-900c-ea65838bbc1b">
@@ -844,10 +892,24 @@
     </attributes>
   </tabularSections>
   <templates uuid="96870337-431b-44a6-baa9-e7cc336e1a22">
-    <name>СвернутьПоЛП</name>
+    <name>СтандартнаяФорма</name>
     <synonym>
       <key>ru</key>
-      <value>Свернуть по ЛП</value>
+      <value>Стандартная форма</value>
+    </synonym>
+  </templates>
+  <templates uuid="137d1b71-4f9b-4a0b-a4cc-4095fb4fcf23">
+    <name>СводныйАктПриема</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сводный акт приема</value>
+    </synonym>
+  </templates>
+  <templates uuid="0745ae87-4e07-438e-8db0-d704a0faf898">
+    <name>МакетТест</name>
+    <synonym>
+      <key>ru</key>
+      <value>Макет тест</value>
     </synonym>
   </templates>
   <commands uuid="24d5efa5-840b-4c78-b2e8-643b31991855">
@@ -863,17 +925,16 @@
     <representation>Auto</representation>
   </commands>
   <commands uuid="d06ddcc9-8354-410e-bc05-664cf3c8a595">
-    <name>ПечатьСвернутьПоЛП</name>
+    <name>ПечатьСводныйАктПриема</name>
     <synonym>
       <key>ru</key>
-      <value>Свернуть по ЛП</value>
+      <value>Сводный Акт приема (возврат)</value>
     </synonym>
-    <comment>Стандартная форма</comment>
+    <comment>Сводный Акт приема (возврат)</comment>
     <group>CommandGroup.Печать</group>
     <commandParameterType>
-      <types>DocumentRef.АктПриема</types>
+      <types>DocumentRef.ЗаявкаПокупателя</types>
     </commandParameterType>
-    <parameterUseMode>Multiple</parameterUseMode>
     <representation>PictureAndText</representation>
   </commands>
 </mdclass:Document>

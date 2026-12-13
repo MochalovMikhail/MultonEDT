@@ -1,0 +1,1157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DataCompositionSchema xmlns="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcscom="http://v8.1c.ru/8.1/data-composition-system/common" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<dataSource>
+		<name>ИсточникДанных1</name>
+		<dataSourceType>Local</dataSourceType>
+	</dataSource>
+	<dataSet xsi:type="DataSetQuery">
+		<name>ОсновнойНаборДанных</name>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>КодРазмещения</dataPath>
+			<field>КодРазмещения</field>
+			<role>
+				<dcscom:dimension>true</dcscom:dimension>
+			</role>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Номенклатура</dataPath>
+			<field>Номенклатура</field>
+			<role>
+				<dcscom:dimension>true</dcscom:dimension>
+			</role>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>КоличествоОстаток</dataPath>
+			<field>КоличествоОстаток</field>
+			<role>
+				<dcscom:balance>true</dcscom:balance>
+				<dcscom:balanceGroupName>Остаток</dcscom:balanceGroupName>
+				<dcscom:balanceType>None</dcscom:balanceType>
+			</role>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ЕдиницаИзмерения</dataPath>
+			<field>ЕдиницаИзмерения</field>
+			<role>
+				<dcscom:dimension>true</dcscom:dimension>
+			</role>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>СерийныйНомер</dataPath>
+			<field>СерийныйНомер</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>СрокГодности</dataPath>
+			<field>СрокГодности</field>
+			<role>
+				<dcscom:dimension>true</dcscom:dimension>
+			</role>
+			<valueType>
+				<v8:Type>xs:dateTime</v8:Type>
+				<v8:DateQualifiers>
+					<v8:DateFractions>Date</v8:DateFractions>
+				</v8:DateQualifiers>
+			</valueType>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Характеристика</dataPath>
+			<field>Характеристика</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Документ</dataPath>
+			<field>Документ</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ДокументОстатков</dataPath>
+			<field>ДокументОстатков</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Документ остатков</v8:content>
+				</v8:item>
+			</title>
+			<role>
+				<dcscom:dimension>true</dcscom:dimension>
+			</role>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Кладовая</dataPath>
+			<field>Кладовая</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ТипКладовой</dataPath>
+			<field>ТипКладовой</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>КоличествоКоробок</dataPath>
+			<field>КоличествоКоробок</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Количество коробок</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>КоличествоПаллет</dataPath>
+			<field>КоличествоПаллет</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Количество паллет</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>КоличествоШтук</dataPath>
+			<field>КоличествоШтук</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Количество штук</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>КоличествоВПаллете</dataPath>
+			<field>КоличествоВПаллете</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>КоличествоВУпаковке</dataPath>
+			<field>КоличествоВУпаковке</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ПаллетнаяЭтикетка</dataPath>
+			<field>ПаллетнаяЭтикетка</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>НоменклатураАртикул</dataPath>
+			<field>НоменклатураАртикул</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Номенклатура артикул</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>НоменклатураКод</dataPath>
+			<field>НоменклатураКод</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Номенклатура код</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>SSCC</dataPath>
+			<field>SSCC</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>SSCC</v8:content>
+				</v8:item>
+			</title>
+			<valueType>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</valueType>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ВариантКачестваТовара</dataPath>
+			<field>ВариантКачестваТовара</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>РазрешитьРазмещениеНаСклад</dataPath>
+			<field>РазрешитьРазмещениеНаСклад</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ДокАктПриемаСсылка</dataPath>
+			<field>ДокАктПриемаСсылка</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Док акт приема ссылка</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ДокументОснование</dataPath>
+			<field>ДокументОснование</field>
+		</field>
+		<dataSource>ИсточникДанных1</dataSource>
+		<query>ВЫБРАТЬ
+	РазмещениеТовараОстатки.КодРазмещения КАК КодРазмещения,
+	РазмещениеТовараОстатки.Документ КАК Документ
+ПОМЕСТИТЬ ВТРегистрыОстатков
+ИЗ
+	РегистрНакопления.РазмещениеТовара.Остатки(&amp;МоментВремениПоУмолчанию {&amp;МоментВремениПользователь},) КАК
+		РазмещениеТовараОстатки
+		ЛЕВОЕ СОЕДИНЕНИЕ Справочник.КодыРазмещения КАК КодыРазмещения
+		ПО РазмещениеТовараОстатки.КодРазмещения = КодыРазмещения.Ссылка
+ГДЕ
+	РазмещениеТовараОстатки.КоличествоОстаток &lt;&gt; 0
+	И ВЫРАЗИТЬ(РазмещениеТовараОстатки.Документ КАК Документ.АктПриема) ЕСТЬ НЕ NULL
+{ГДЕ
+	КодыРазмещения.Кладовая В (&amp;Кладовая)}
+СГРУППИРОВАТЬ ПО
+	РазмещениеТовараОстатки.КодРазмещения,
+	РазмещениеТовараОстатки.Документ
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	РазмещениеТовараОстатки.КодРазмещения КАК КодРазмещения,
+	РазмещениеТовараОстатки.Номенклатура КАК Номенклатура,
+	РазмещениеТовараОстатки.ЕдиницаИзмерения КАК ЕдиницаИзмерения,
+	РазмещениеТовараОстатки.СрокГодности КАК СрокГодности,
+	РазмещениеТовараОстатки.Документ КАК ДокументОстатков,
+	СУММА(РазмещениеТовараОстатки.КоличествоОстаток) КАК КоличествоОстаток,
+	КодыРазмещения.Кладовая КАК Кладовая,
+	Кладовые.ТипКладовой КАК ТипКладовой,
+	НоменклатураСправочник.Артикул КАК НоменклатураАртикул,
+	НоменклатураСправочник.Код КАК НоменклатураКод,
+	СУММА(ВЫРАЗИТЬ(ВЫБОР
+		КОГДА НоменклатураСправочник.КоличествоВПаллете &gt; 0
+			ТОГДА ЦЕЛ(ЕСТЬNULL(РазмещениеТовараОстатки.КоличествоОстаток, 0) / НоменклатураСправочник.КоличествоВПаллете)
+		ИНАЧЕ 0
+	КОНЕЦ КАК ЧИСЛО(15, 0))) КАК КоличествоПаллет,
+	СУММА(ВЫРАЗИТЬ(ВЫБОР
+		КОГДА НоменклатураСправочник.КоличествоВУпаковке &gt; 0
+		И НоменклатураСправочник.КоличествоВПаллете &gt; 0
+			ТОГДА ЦЕЛ((ЕСТЬNULL(РазмещениеТовараОстатки.КоличествоОстаток, 0) - НоменклатураСправочник.КоличествоВПаллете *
+				ВЫРАЗИТЬ(ЕСТЬNULL(РазмещениеТовараОстатки.КоличествоОстаток, 0) / НоменклатураСправочник.КоличествоВПаллете - 0.5
+				КАК ЧИСЛО(15, 0))) / НоменклатураСправочник.КоличествоВУпаковке)
+		ИНАЧЕ 0
+	КОНЕЦ КАК ЧИСЛО(15, 0))) КАК КоличествоКоробок,
+	СУММА(ВЫРАЗИТЬ(ВЫБОР
+		КОГДА НоменклатураСправочник.КоличествоВУпаковке &gt; 0
+			ТОГДА ЕСТЬNULL(РазмещениеТовараОстатки.КоличествоОстаток, 0) - НоменклатураСправочник.КоличествоВУпаковке *
+				ВЫРАЗИТЬ(ЕСТЬNULL(РазмещениеТовараОстатки.КоличествоОстаток, 0) / НоменклатураСправочник.КоличествоВУпаковке - 0.5
+				КАК ЧИСЛО(15, 0))
+		ИНАЧЕ 0
+	КОНЕЦ КАК ЧИСЛО(15, 0))) КАК КоличествоШтук,
+	НоменклатураСправочник.КоличествоВПаллете КАК КоличествоВПаллете,
+	НоменклатураСправочник.КоличествоВУпаковке КАК КоличествоВУпаковке,
+	АктПриемаПоРазмещению.ПаллетнаяЭтикетка КАК ПаллетнаяЭтикетка,
+	ПаллетныеЭтикетки.Наименование КАК SSCC,
+	АктПриемаПоРазмещению.ВариантКачестваТовара КАК ВариантКачестваТовара,
+	АктПриемаПоРазмещению.РазрешитьРазмещениеНаСклад КАК РазрешитьРазмещениеНаСклад,
+	АктПриемаПоРазмещению.ДокументОснование КАК ДокументОснование
+ИЗ
+	РегистрНакопления.РазмещениеТовара.Остатки(&amp;МоментВремениПоУмолчанию {&amp;МоментВремениПользователь}, КодРазмещения В
+		(ВЫБРАТЬ
+			ВТРегистрыОстатков.КодРазмещения
+		ИЗ
+			ВТРегистрыОстатков)) КАК РазмещениеТовараОстатки
+		ЛЕВОЕ СОЕДИНЕНИЕ Справочник.Номенклатура КАК НоменклатураСправочник
+		ПО РазмещениеТовараОстатки.Номенклатура = НоменклатураСправочник.Ссылка
+		ЛЕВОЕ СОЕДИНЕНИЕ Справочник.КодыРазмещения КАК КодыРазмещения
+			ЛЕВОЕ СОЕДИНЕНИЕ Справочник.Кладовые КАК Кладовые
+			ПО КодыРазмещения.Кладовая = Кладовые.Ссылка
+		ПО РазмещениеТовараОстатки.КодРазмещения = КодыРазмещения.Ссылка
+		ЛЕВОЕ СОЕДИНЕНИЕ (ВЫБРАТЬ
+			АктПриемаТовары.ПаллетнаяЭтикетка КАК ПаллетнаяЭтикетка,
+			АктПриема.РазрешитьРазмещениеНаСклад КАК РазрешитьРазмещениеНаСклад,
+			АктПриема.ВариантКачестваТовара КАК ВариантКачестваТовара,
+			АктПриема.Ссылка КАК ДокАктПриемаСсылка,
+			АктПриема.ДокументОснование КАК ДокументОснование
+		ИЗ
+			Документ.АктПриема.Товары КАК АктПриемаТовары
+				ВНУТРЕННЕЕ СОЕДИНЕНИЕ Документ.АктПриема КАК АктПриема
+				ПО АктПриемаТовары.Ссылка = АктПриема.Ссылка
+		ГДЕ
+			АктПриема.Ссылка В
+				(ВЫБРАТЬ
+					ВТРегистрыОстатков.Документ
+				ИЗ
+					ВТРегистрыОстатков КАК ВТРегистрыОстатков)
+		СГРУППИРОВАТЬ ПО
+			АктПриема.Ссылка,
+			АктПриемаТовары.ПаллетнаяЭтикетка,
+			АктПриема.РазрешитьРазмещениеНаСклад,
+			АктПриема.ВариантКачестваТовара) КАК АктПриемаПоРазмещению
+			ЛЕВОЕ СОЕДИНЕНИЕ Справочник.ПаллетныеЭтикетки КАК ПаллетныеЭтикетки
+			ПО АктПриемаПоРазмещению.ПаллетнаяЭтикетка = ПаллетныеЭтикетки.Ссылка
+		ПО АктПриемаПоРазмещению.ДокАктПриемаСсылка = РазмещениеТовараОстатки.Документ
+ГДЕ
+	РазмещениеТовараОстатки.КоличествоОстаток &lt;&gt; 0
+	И ВЫРАЗИТЬ(РазмещениеТовараОстатки.Документ КАК Документ.АктПриема) ЕСТЬ НЕ NULL
+{ГДЕ
+	РазмещениеТовараОстатки.Номенклатура В (&amp;ФильтрНоменклатура),
+	КодыРазмещения.Кладовая В (&amp;Кладовая)}
+СГРУППИРОВАТЬ ПО
+	РазмещениеТовараОстатки.КодРазмещения,
+	РазмещениеТовараОстатки.Номенклатура,
+	РазмещениеТовараОстатки.ЕдиницаИзмерения,
+	РазмещениеТовараОстатки.СрокГодности,
+	РазмещениеТовараОстатки.Документ,
+	КодыРазмещения.Кладовая,
+	Кладовые.ТипКладовой,
+	НоменклатураСправочник.Артикул,
+	НоменклатураСправочник.Код,
+	НоменклатураСправочник.КоличествоВПаллете,
+	НоменклатураСправочник.КоличествоВУпаковке,
+	АктПриемаПоРазмещению.ПаллетнаяЭтикетка,
+	ПаллетныеЭтикетки.Наименование,
+	АктПриемаПоРазмещению.ВариантКачестваТовара,
+	АктПриемаПоРазмещению.РазрешитьРазмещениеНаСклад,
+	АктПриемаПоРазмещению.ДокументОснование</query>
+	</dataSet>
+	<dataSet xsi:type="DataSetQuery">
+		<name>КМВладелецУстановлен</name>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>НомерГрупповойУпаковки</dataPath>
+			<field>НомерГрупповойУпаковки</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ВсеВладелецИстина</dataPath>
+			<field>ВсеВладелецИстина</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Все владелец истина</v8:content>
+				</v8:item>
+			</title>
+			<useRestriction>
+				<condition>true</condition>
+			</useRestriction>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ВсеIntroducedИстина</dataPath>
+			<field>ВсеIntroducedИстина</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Все introduced истина</v8:content>
+				</v8:item>
+			</title>
+			<useRestriction>
+				<condition>true</condition>
+			</useRestriction>
+		</field>
+		<dataSource>ИсточникДанных1</dataSource>
+		<query>  ВЫБРАТЬ
+	КодыМаркировки.НомерГрупповойУпаковки КАК НомерГрупповойУпаковки,
+	МИНИМУМ(ВЫБОР
+			КОГДА КодыМаркировки.Владелец
+				ТОГДА 1
+			ИНАЧЕ 0
+		КОНЕЦ) КАК ВсеВладелецИстина,
+	МИНИМУМ(ВЫБОР
+			КОГДА КодыМаркировки.ТекущийСтатус=Значение(Справочник.СтатусыПаллетныхЭтикеток.INTRODUCED)
+				ТОГДА 1
+			ИНАЧЕ 0
+		КОНЕЦ) КАК ВсеIntroducedИстина		
+ИЗ
+	РегистрСведений.КодыМаркировки КАК КодыМаркировки
+ГДЕ
+	КодыМаркировки.НомерГрупповойУпаковки &lt;&gt; "" // отсекаем пустые, чтобы не тянуть весь регистр
+
+СГРУППИРОВАТЬ ПО
+	КодыМаркировки.НомерГрупповойУпаковки
+</query>
+	</dataSet>
+	<dataSetLink>
+		<sourceDataSet>ОсновнойНаборДанных</sourceDataSet>
+		<destinationDataSet>КМВладелецУстановлен</destinationDataSet>
+		<sourceExpression>SSCC</sourceExpression>
+		<destinationExpression>НомерГрупповойУпаковки</destinationExpression>
+		<required>false</required>
+	</dataSetLink>
+	<calculatedField>
+		<dataPath>ГотовКРазмещению</dataPath>
+		<expression>ВЫБОР КОГДА (ЕСТЬNULL(ВсеВладелецИстина, 0) = 1)И(ЕСТЬNULL(ВсеIntroducedИстина, 0) = 1) И РазрешитьРазмещениеНаСклад ТОГДА ИСТИНА ИНАЧЕ ЛОЖЬ КОНЕЦ
+</expression>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Готов к размещению</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:boolean</v8:Type>
+		</valueType>
+	</calculatedField>
+	<parameter>
+		<name>Кладовая</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Кладовая</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type xmlns:d4p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d4p1:CatalogRef.Кладовые</v8:Type>
+		</valueType>
+		<useRestriction>false</useRestriction>
+		<valueListAllowed>true</valueListAllowed>
+	</parameter>
+	<parameter>
+		<name>МоментВремениПользователь</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Момент времени пользователь</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:dateTime</v8:Type>
+			<v8:DateQualifiers>
+				<v8:DateFractions>DateTime</v8:DateFractions>
+			</v8:DateQualifiers>
+		</valueType>
+		<value xsi:type="xs:dateTime">0001-01-01T00:00:00</value>
+		<useRestriction>false</useRestriction>
+	</parameter>
+	<parameter>
+		<name>МоментВремениПоУмолчанию</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Момент времени по умолчанию</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:dateTime</v8:Type>
+			<v8:DateQualifiers>
+				<v8:DateFractions>DateTime</v8:DateFractions>
+			</v8:DateQualifiers>
+		</valueType>
+		<value xsi:type="xs:dateTime">0001-01-01T00:00:00</value>
+		<useRestriction>true</useRestriction>
+		<expression>ТекущаяДата()</expression>
+		<availableAsField>false</availableAsField>
+	</parameter>
+	<parameter>
+		<name>ПаллетныеЭтикетки</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Паллетные этикетки</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type xmlns:d4p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d4p1:CatalogRef.ПаллетныеЭтикетки</v8:Type>
+		</valueType>
+		<useRestriction>true</useRestriction>
+		<valueListAllowed>true</valueListAllowed>
+	</parameter>
+	<parameter>
+		<name>ФильтрНоменклатура</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Фильтр номенклатура</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type xmlns:d4p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d4p1:CatalogRef.Номенклатура</v8:Type>
+		</valueType>
+		<useRestriction>false</useRestriction>
+		<valueListAllowed>true</valueListAllowed>
+	</parameter>
+	<nestedSchema>
+		<name>КодыМаркировки</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Коды маркировки</v8:content>
+			</v8:item>
+		</title>
+		<schema>
+			<dataSource>
+				<name>ИсточникДанных1</name>
+				<dataSourceType>Local</dataSourceType>
+			</dataSource>
+			<dataSet xsi:type="DataSetQuery">
+				<name>НаборДанных1</name>
+				<field xsi:type="DataSetFieldField">
+					<dataPath>Количество</dataPath>
+					<field>Количество</field>
+				</field>
+				<field xsi:type="DataSetFieldField">
+					<dataPath>ИсходныйСтатус</dataPath>
+					<field>ИсходныйСтатус</field>
+				</field>
+				<field xsi:type="DataSetFieldField">
+					<dataPath>НомерУпаковки</dataPath>
+					<field>НомерУпаковки</field>
+					<role>
+						<dcscom:dimension>true</dcscom:dimension>
+					</role>
+				</field>
+				<field xsi:type="DataSetFieldField">
+					<dataPath>ЗапросСтатусаКМ</dataPath>
+					<field>ЗапросСтатусаКМ</field>
+				</field>
+				<field xsi:type="DataSetFieldField">
+					<dataPath>СрокГодности</dataPath>
+					<field>СрокГодности</field>
+				</field>
+				<field xsi:type="DataSetFieldField">
+					<dataPath>КлючУпаковки</dataPath>
+					<field>КлючУпаковки</field>
+					<role>
+						<dcscom:dimension>true</dcscom:dimension>
+					</role>
+				</field>
+				<field xsi:type="DataSetFieldField">
+					<dataPath>ДатаПроизводства</dataPath>
+					<field>ДатаПроизводства</field>
+				</field>
+				<field xsi:type="DataSetFieldField">
+					<dataPath>Номенклатура</dataPath>
+					<field>Номенклатура</field>
+				</field>
+				<field xsi:type="DataSetFieldField">
+					<dataPath>ВидОшибкиКМ</dataPath>
+					<field>ВидОшибкиКМ</field>
+				</field>
+				<field xsi:type="DataSetFieldField">
+					<dataPath>КодДатаМатрикс</dataPath>
+					<field>КодДатаМатрикс</field>
+				</field>
+				<field xsi:type="DataSetFieldField">
+					<dataPath>ВложеныПотребительскиеУпаковки</dataPath>
+					<field>ВложеныПотребительскиеУпаковки</field>
+				</field>
+				<field xsi:type="DataSetFieldField">
+					<dataPath>ТекущийСтатус</dataPath>
+					<field>ТекущийСтатус</field>
+				</field>
+				<field xsi:type="DataSetFieldField">
+					<dataPath>ДатаСтатуса</dataPath>
+					<field>ДатаСтатуса</field>
+				</field>
+				<field xsi:type="DataSetFieldField">
+					<dataPath>Владелец</dataPath>
+					<field>Владелец</field>
+				</field>
+				<field xsi:type="DataSetFieldField">
+					<dataPath>НомерГрупповойУпаковки</dataPath>
+					<field>НомерГрупповойУпаковки</field>
+					<title xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Номер групповой упаковки</v8:content>
+						</v8:item>
+					</title>
+					<valueType>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</valueType>
+				</field>
+				<field xsi:type="DataSetFieldField">
+					<dataPath>ГрупповаяУпаковка</dataPath>
+					<field>ГрупповаяУпаковка</field>
+				</field>
+				<field xsi:type="DataSetFieldField">
+					<dataPath>ПредыдущийСтатус</dataPath>
+					<field>ПредыдущийСтатус</field>
+				</field>
+				<field xsi:type="DataSetFieldField">
+					<dataPath>ШтрихкодEAN13</dataPath>
+					<field>ШтрихкодEAN13</field>
+				</field>
+				<dataSource>ИсточникДанных1</dataSource>
+				<query>ВЫБРАТЬ
+	КодыМаркировки.НомерУпаковки КАК НомерУпаковки,
+	КодыМаркировки.КлючУпаковки КАК КлючУпаковки,
+	КодыМаркировки.Номенклатура КАК Номенклатура,
+	КодыМаркировки.ДатаПроизводства КАК ДатаПроизводства,
+	КодыМаркировки.СрокГодности КАК СрокГодности,
+	КодыМаркировки.Количество КАК Количество,
+	КодыМаркировки.ЗапросСтатусаКМ КАК ЗапросСтатусаКМ,
+	КодыМаркировки.ВидОшибкиКМ КАК ВидОшибкиКМ,
+	КодыМаркировки.КодДатаМатрикс КАК КодДатаМатрикс,
+	КодыМаркировки.ТекущийСтатус КАК ТекущийСтатус,
+	КодыМаркировки.ДатаСтатуса КАК ДатаСтатуса,
+	КодыМаркировки.Владелец КАК Владелец,
+	КодыМаркировки.НомерГрупповойУпаковки КАК НомерГрупповойУпаковки,
+	КодыМаркировки.ГрупповаяУпаковка КАК ГрупповаяУпаковка,
+	КодыМаркировки.ВложеныПотребительскиеУпаковки КАК ВложеныПотребительскиеУпаковки,
+	КодыМаркировки.ПредыдущийСтатус КАК ПредыдущийСтатус,
+	КодыМаркировки.ИсходныйСтатус КАК ИсходныйСтатус,
+	НоменклатураСправочника.ШтрихкодEAN13 КАК ШтрихкодEAN13
+ИЗ
+	РегистрСведений.КодыМаркировки КАК КодыМаркировки
+		ЛЕВОЕ СОЕДИНЕНИЕ Справочник.Номенклатура КАК НоменклатураСправочника
+		ПО КодыМаркировки.Номенклатура = НоменклатураСправочника.Ссылка</query>
+			</dataSet>
+			<calculatedField>
+				<dataPath>КодМаркировкиПолный</dataPath>
+				<expression>"01" + ПРАВ("00000000000000" + СокрЛП(Строка(ЕстьNull(ШтрихкодEAN13, ""))), 14) + "21" + СокрЛП(Строка(ЕстьNull(КодДатаМатрикс, "")))</expression>
+				<title xsi:type="v8:LocalStringType">
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Код маркировки полный</v8:content>
+					</v8:item>
+				</title>
+			</calculatedField>
+			<settingsVariant>
+				<dcsset:name>Основной</dcsset:name>
+				<dcsset:presentation xsi:type="xs:string">Основной</dcsset:presentation>
+				<dcsset:settings xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows">
+					<dcsset:selection>
+						<dcsset:item xsi:type="dcsset:SelectedItemField">
+							<dcsset:field>КодДатаМатрикс</dcsset:field>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:SelectedItemField">
+							<dcsset:field>ЗапросСтатусаКМ</dcsset:field>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:SelectedItemField">
+							<dcsset:field>Количество</dcsset:field>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:SelectedItemField">
+							<dcsset:field>Номенклатура</dcsset:field>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:SelectedItemField">
+							<dcsset:field>НомерГрупповойУпаковки</dcsset:field>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:SelectedItemField">
+							<dcsset:field>СрокГодности</dcsset:field>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:SelectedItemField">
+							<dcsset:field>ТекущийСтатус</dcsset:field>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:SelectedItemField">
+							<dcsset:field>СистемныеПоля.НомерПоПорядку</dcsset:field>
+						</dcsset:item>
+					</dcsset:selection>
+					<dcsset:order>
+						<dcsset:item xsi:type="dcsset:OrderItemField">
+							<dcsset:field>КодДатаМатрикс</dcsset:field>
+							<dcsset:orderType>Asc</dcsset:orderType>
+						</dcsset:item>
+					</dcsset:order>
+					<dcsset:outputParameters>
+						<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+							<dcscor:use>false</dcscor:use>
+							<dcscor:parameter>РасположениеПолейГруппировки</dcscor:parameter>
+							<dcscor:value xsi:type="dcsset:DataCompositionGroupFieldsPlacement">Separately</dcscor:value>
+						</dcscor:item>
+						<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+							<dcscor:use>false</dcscor:use>
+							<dcscor:parameter>РасположениеРеквизитов</dcscor:parameter>
+							<dcscor:value xsi:type="dcsset:DataCompositionAttributesPlacement">Separately</dcscor:value>
+						</dcscor:item>
+					</dcsset:outputParameters>
+					<dcsset:item xsi:type="dcsset:StructureItemGroup">
+						<dcsset:order>
+							<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+						</dcsset:order>
+						<dcsset:selection>
+							<dcsset:item xsi:type="dcsset:SelectedItemField">
+								<dcsset:field>СистемныеПоля.НомерПоПорядку</dcsset:field>
+							</dcsset:item>
+							<dcsset:item xsi:type="dcsset:SelectedItemField">
+								<dcsset:field>КодДатаМатрикс</dcsset:field>
+							</dcsset:item>
+							<dcsset:item xsi:type="dcsset:SelectedItemField">
+								<dcsset:field>Владелец</dcsset:field>
+							</dcsset:item>
+							<dcsset:item xsi:type="dcsset:SelectedItemField">
+								<dcsset:field>ТекущийСтатус</dcsset:field>
+							</dcsset:item>
+							<dcsset:item xsi:type="dcsset:SelectedItemField">
+								<dcsset:field>Номенклатура</dcsset:field>
+							</dcsset:item>
+							<dcsset:item xsi:type="dcsset:SelectedItemField">
+								<dcsset:field>Количество</dcsset:field>
+							</dcsset:item>
+							<dcsset:item xsi:type="dcsset:SelectedItemField">
+								<dcsset:field>СрокГодности</dcsset:field>
+							</dcsset:item>
+							<dcsset:item xsi:type="dcsset:SelectedItemField">
+								<dcsset:field>ЗапросСтатусаКМ</dcsset:field>
+							</dcsset:item>
+							<dcsset:item xsi:type="dcsset:SelectedItemField">
+								<dcsset:field>НомерГрупповойУпаковки</dcsset:field>
+							</dcsset:item>
+							<dcsset:item xsi:type="dcsset:SelectedItemField">
+								<dcsset:field>КодМаркировкиПолный</dcsset:field>
+							</dcsset:item>
+						</dcsset:selection>
+						<dcsset:outputParameters>
+							<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+								<dcscor:use>false</dcscor:use>
+								<dcscor:parameter>РасположениеПолейГруппировки</dcscor:parameter>
+								<dcscor:value xsi:type="dcsset:DataCompositionGroupFieldsPlacement">Separately</dcscor:value>
+							</dcscor:item>
+							<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+								<dcscor:use>false</dcscor:use>
+								<dcscor:parameter>РасположениеРеквизитов</dcscor:parameter>
+								<dcscor:value xsi:type="dcsset:DataCompositionAttributesPlacement">Separately</dcscor:value>
+							</dcscor:item>
+						</dcsset:outputParameters>
+					</dcsset:item>
+				</dcsset:settings>
+			</settingsVariant>
+		</schema>
+		<settings xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows">
+			<dcsset:filter>
+				<dcsset:item xsi:type="dcsset:FilterItemComparison">
+					<dcsset:left xsi:type="dcscor:Field">НомерГрупповойУпаковки</dcsset:left>
+					<dcsset:comparisonType>Equal</dcsset:comparisonType>
+					<dcsset:right xsi:type="dcscor:Field">ОбъектНастройкиВладелец.SSCC</dcsset:right>
+					<dcsset:presentation xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>123</v8:content>
+						</v8:item>
+					</dcsset:presentation>
+				</dcsset:item>
+			</dcsset:filter>
+		</settings>
+	</nestedSchema>
+	<settingsVariant>
+		<dcsset:name>Основной</dcsset:name>
+		<dcsset:presentation xsi:type="xs:string">Основной</dcsset:presentation>
+		<dcsset:settings xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows">
+			<dcsset:filter>
+				<dcsset:item xsi:type="dcsset:FilterItemComparison">
+					<dcsset:left xsi:type="dcscor:Field">ГотовКРазмещению</dcsset:left>
+					<dcsset:comparisonType>Equal</dcsset:comparisonType>
+					<dcsset:right xsi:type="xs:boolean">true</dcsset:right>
+					<dcsset:userSettingID>f0f3a480-74a6-451d-b030-6dc107c080db</dcsset:userSettingID>
+				</dcsset:item>
+			</dcsset:filter>
+			<dcsset:dataParameters>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:use>false</dcscor:use>
+					<dcscor:parameter>Кладовая</dcscor:parameter>
+					<dcscor:value xsi:nil="true"/>
+					<dcsset:userSettingID>0bd664be-3138-4ad4-b3d0-2e0c7a0be24d</dcsset:userSettingID>
+					<dcsset:userSettingPresentation xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Кладовая</v8:content>
+						</v8:item>
+					</dcsset:userSettingPresentation>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:use>false</dcscor:use>
+					<dcscor:parameter>ПаллетныеЭтикетки</dcscor:parameter>
+					<dcscor:value xsi:nil="true"/>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:use>false</dcscor:use>
+					<dcscor:parameter>ФильтрНоменклатура</dcscor:parameter>
+					<dcscor:value xsi:nil="true"/>
+					<dcsset:userSettingID>54c04d5a-197c-446b-b4f4-aa800f4b90f2</dcsset:userSettingID>
+					<dcsset:userSettingPresentation xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Номенклатура</v8:content>
+						</v8:item>
+					</dcsset:userSettingPresentation>
+				</dcscor:item>
+			</dcsset:dataParameters>
+			<dcsset:order>
+				<dcsset:item xsi:type="dcsset:OrderItemField">
+					<dcsset:field>Номенклатура</dcsset:field>
+					<dcsset:orderType>Asc</dcsset:orderType>
+				</dcsset:item>
+			</dcsset:order>
+			<dcsset:outputParameters>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>РасположениеПолейГруппировки</dcscor:parameter>
+					<dcscor:value xsi:type="dcsset:DataCompositionGroupFieldsPlacement">Together</dcscor:value>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>РасположениеРеквизитов</dcscor:parameter>
+					<dcscor:value xsi:type="dcsset:DataCompositionAttributesPlacement">Together</dcscor:value>
+				</dcscor:item>
+			</dcsset:outputParameters>
+			<dcsset:item xsi:type="dcsset:StructureItemGroup">
+				<dcsset:groupItems>
+					<dcsset:item xsi:type="dcsset:GroupItemField">
+						<dcsset:field>Кладовая</dcsset:field>
+						<dcsset:groupType>Items</dcsset:groupType>
+						<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+						<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+						<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+					</dcsset:item>
+				</dcsset:groupItems>
+				<dcsset:order>
+					<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+				</dcsset:order>
+				<dcsset:selection>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>Кладовая</dcsset:field>
+					</dcsset:item>
+				</dcsset:selection>
+				<dcsset:outputParameters>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>РасположениеПолейГруппировки</dcscor:parameter>
+						<dcscor:value xsi:type="dcsset:DataCompositionGroupFieldsPlacement">Together</dcscor:value>
+					</dcscor:item>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>РасположениеРеквизитов</dcscor:parameter>
+						<dcscor:value xsi:type="dcsset:DataCompositionAttributesPlacement">Together</dcscor:value>
+					</dcscor:item>
+				</dcsset:outputParameters>
+				<dcsset:item xsi:type="dcsset:StructureItemGroup">
+					<dcsset:groupItems>
+						<dcsset:item xsi:type="dcsset:GroupItemField">
+							<dcsset:field>КодРазмещения</dcsset:field>
+							<dcsset:groupType>Items</dcsset:groupType>
+							<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+							<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+							<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+						</dcsset:item>
+					</dcsset:groupItems>
+					<dcsset:order>
+						<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+					</dcsset:order>
+					<dcsset:selection>
+						<dcsset:item xsi:type="dcsset:SelectedItemField">
+							<dcsset:use>false</dcsset:use>
+							<dcsset:field>СистемныеПоля.НомерПоПорядкуВГруппировке</dcsset:field>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:SelectedItemAuto">
+							<dcsset:use>false</dcsset:use>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:SelectedItemField">
+							<dcsset:use>false</dcsset:use>
+							<dcsset:field>SSCC</dcsset:field>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:SelectedItemField">
+							<dcsset:field>КодРазмещения</dcsset:field>
+						</dcsset:item>
+					</dcsset:selection>
+					<dcsset:conditionalAppearance>
+						<dcsset:item>
+							<dcsset:selection/>
+							<dcsset:filter/>
+							<dcsset:appearance>
+								<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+									<dcscor:parameter>Шрифт</dcscor:parameter>
+									<dcscor:value xsi:type="v8ui:Font" ref="sys:DefaultGUIFont" height="14" bold="true" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
+								</dcscor:item>
+							</dcsset:appearance>
+						</dcsset:item>
+					</dcsset:conditionalAppearance>
+					<dcsset:outputParameters>
+						<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+							<dcscor:parameter>РасположениеПолейГруппировки</dcscor:parameter>
+							<dcscor:value xsi:type="dcsset:DataCompositionGroupFieldsPlacement">Together</dcscor:value>
+						</dcscor:item>
+						<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+							<dcscor:parameter>РасположениеРеквизитов</dcscor:parameter>
+							<dcscor:value xsi:type="dcsset:DataCompositionAttributesPlacement">Together</dcscor:value>
+						</dcscor:item>
+					</dcsset:outputParameters>
+					<dcsset:item xsi:type="dcsset:StructureItemGroup">
+						<dcsset:groupItems>
+							<dcsset:item xsi:type="dcsset:GroupItemField">
+								<dcsset:field>SSCC</dcsset:field>
+								<dcsset:groupType>Items</dcsset:groupType>
+								<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+								<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+								<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+							</dcsset:item>
+						</dcsset:groupItems>
+						<dcsset:order>
+							<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+						</dcsset:order>
+						<dcsset:selection>
+							<dcsset:item xsi:type="dcsset:SelectedItemField">
+								<dcsset:use>false</dcsset:use>
+								<dcsset:field>SSCC</dcsset:field>
+							</dcsset:item>
+						</dcsset:selection>
+						<dcsset:outputParameters>
+							<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+								<dcscor:parameter>РасположениеПолейГруппировки</dcscor:parameter>
+								<dcscor:value xsi:type="dcsset:DataCompositionGroupFieldsPlacement">Together</dcscor:value>
+							</dcscor:item>
+							<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+								<dcscor:parameter>РасположениеРеквизитов</dcscor:parameter>
+								<dcscor:value xsi:type="dcsset:DataCompositionAttributesPlacement">WithOwnerField</dcscor:value>
+							</dcscor:item>
+						</dcsset:outputParameters>
+						<dcsset:item xsi:type="dcsset:StructureItemGroup">
+							<dcsset:name>Товары</dcsset:name>
+							<dcsset:order>
+								<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+							</dcsset:order>
+							<dcsset:selection>
+								<dcsset:item xsi:type="dcsset:SelectedItemField">
+									<dcsset:field>ПаллетнаяЭтикетка</dcsset:field>
+								</dcsset:item>
+								<dcsset:item xsi:type="dcsset:SelectedItemField">
+									<dcsset:field>НоменклатураАртикул</dcsset:field>
+									<dcsset:lwsTitle>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Артикул</v8:content>
+										</v8:item>
+									</dcsset:lwsTitle>
+								</dcsset:item>
+								<dcsset:item xsi:type="dcsset:SelectedItemField">
+									<dcsset:field>Номенклатура</dcsset:field>
+								</dcsset:item>
+								<dcsset:item xsi:type="dcsset:SelectedItemField">
+									<dcsset:field>СрокГодности</dcsset:field>
+								</dcsset:item>
+								<dcsset:item xsi:type="dcsset:SelectedItemField">
+									<dcsset:field>КоличествоПаллет</dcsset:field>
+									<dcsset:lwsTitle>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Паллет</v8:content>
+										</v8:item>
+									</dcsset:lwsTitle>
+								</dcsset:item>
+								<dcsset:item xsi:type="dcsset:SelectedItemField">
+									<dcsset:field>КоличествоКоробок</dcsset:field>
+									<dcsset:lwsTitle>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Коробок</v8:content>
+										</v8:item>
+									</dcsset:lwsTitle>
+								</dcsset:item>
+								<dcsset:item xsi:type="dcsset:SelectedItemField">
+									<dcsset:field>КоличествоОстаток</dcsset:field>
+									<dcsset:lwsTitle>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Итого</v8:content>
+										</v8:item>
+									</dcsset:lwsTitle>
+								</dcsset:item>
+								<dcsset:item xsi:type="dcsset:SelectedItemField">
+									<dcsset:use>false</dcsset:use>
+									<dcsset:field>НоменклатураКод</dcsset:field>
+								</dcsset:item>
+								<dcsset:item xsi:type="dcsset:SelectedItemField">
+									<dcsset:field>ЕдиницаИзмерения</dcsset:field>
+								</dcsset:item>
+								<dcsset:item xsi:type="dcsset:SelectedItemField">
+									<dcsset:field>ВариантКачестваТовара</dcsset:field>
+								</dcsset:item>
+								<dcsset:item xsi:type="dcsset:SelectedItemField">
+									<dcsset:field>ГотовКРазмещению</dcsset:field>
+								</dcsset:item>
+								<dcsset:item xsi:type="dcsset:SelectedItemField">
+									<dcsset:field>ДокументОстатков</dcsset:field>
+								</dcsset:item>
+								<dcsset:item xsi:type="dcsset:SelectedItemField">
+									<dcsset:field>ДокументОснование</dcsset:field>
+								</dcsset:item>
+								<dcsset:item xsi:type="dcsset:SelectedItemField">
+									<dcsset:use>false</dcsset:use>
+									<dcsset:field>РазрешитьРазмещениеНаСклад</dcsset:field>
+								</dcsset:item>
+								<dcsset:item xsi:type="dcsset:SelectedItemField">
+									<dcsset:use>false</dcsset:use>
+									<dcsset:field>КоличествоВПаллете</dcsset:field>
+								</dcsset:item>
+								<dcsset:item xsi:type="dcsset:SelectedItemField">
+									<dcsset:use>false</dcsset:use>
+									<dcsset:field>КоличествоВУпаковке</dcsset:field>
+								</dcsset:item>
+								<dcsset:item xsi:type="dcsset:SelectedItemField">
+									<dcsset:use>false</dcsset:use>
+									<dcsset:field>SSCC</dcsset:field>
+								</dcsset:item>
+								<dcsset:item xsi:type="dcsset:SelectedItemField">
+									<dcsset:use>false</dcsset:use>
+									<dcsset:field>ВсеВладелецИстина</dcsset:field>
+								</dcsset:item>
+								<dcsset:item xsi:type="dcsset:SelectedItemField">
+									<dcsset:use>false</dcsset:use>
+									<dcsset:field>ВсеIntroducedИстина</dcsset:field>
+								</dcsset:item>
+							</dcsset:selection>
+							<dcsset:conditionalAppearance>
+								<dcsset:item>
+									<dcsset:selection>
+										<dcsset:item>
+											<dcsset:field>ПаллетнаяЭтикетка</dcsset:field>
+										</dcsset:item>
+									</dcsset:selection>
+									<dcsset:filter>
+										<dcsset:item xsi:type="dcsset:FilterItemComparison">
+											<dcsset:left xsi:type="dcscor:Field">ГотовКРазмещению</dcsset:left>
+											<dcsset:comparisonType>Equal</dcsset:comparisonType>
+											<dcsset:right xsi:type="xs:boolean">true</dcsset:right>
+										</dcsset:item>
+									</dcsset:filter>
+									<dcsset:appearance>
+										<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+											<dcscor:parameter>ЦветФона</dcscor:parameter>
+											<dcscor:value xsi:type="v8ui:Color">style:ЦветФонаПоложительногоЗначения</dcscor:value>
+										</dcscor:item>
+									</dcsset:appearance>
+								</dcsset:item>
+								<dcsset:item>
+									<dcsset:selection>
+										<dcsset:item>
+											<dcsset:field>ПаллетнаяЭтикетка</dcsset:field>
+										</dcsset:item>
+									</dcsset:selection>
+									<dcsset:filter>
+										<dcsset:item xsi:type="dcsset:FilterItemComparison">
+											<dcsset:left xsi:type="dcscor:Field">ГотовКРазмещению</dcsset:left>
+											<dcsset:comparisonType>Equal</dcsset:comparisonType>
+											<dcsset:right xsi:type="xs:boolean">false</dcsset:right>
+										</dcsset:item>
+									</dcsset:filter>
+									<dcsset:appearance>
+										<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+											<dcscor:parameter>ЦветФона</dcscor:parameter>
+											<dcscor:value xsi:type="v8ui:Color">style:ЦветФонаОтрицательногоЗначения</dcscor:value>
+										</dcscor:item>
+									</dcsset:appearance>
+								</dcsset:item>
+							</dcsset:conditionalAppearance>
+							<dcsset:outputParameters>
+								<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+									<dcscor:parameter>РасположениеПолейГруппировки</dcscor:parameter>
+									<dcscor:value xsi:type="dcsset:DataCompositionGroupFieldsPlacement">Together</dcscor:value>
+								</dcscor:item>
+								<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+									<dcscor:parameter>РасположениеРеквизитов</dcscor:parameter>
+									<dcscor:value xsi:type="dcsset:DataCompositionAttributesPlacement">Together</dcscor:value>
+								</dcscor:item>
+							</dcsset:outputParameters>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:StructureItemNestedObject">
+							<dcsset:objectID>КодыМаркировки</dcsset:objectID>
+							<dcsset:settings>
+								<dcsset:selection>
+									<dcsset:item xsi:type="dcsset:SelectedItemField">
+										<dcsset:field>КодДатаМатрикс</dcsset:field>
+									</dcsset:item>
+									<dcsset:item xsi:type="dcsset:SelectedItemField">
+										<dcsset:field>ТекущийСтатус</dcsset:field>
+									</dcsset:item>
+									<dcsset:item xsi:type="dcsset:SelectedItemField">
+										<dcsset:field>СрокГодности</dcsset:field>
+									</dcsset:item>
+									<dcsset:item xsi:type="dcsset:SelectedItemField">
+										<dcsset:field>Номенклатура</dcsset:field>
+									</dcsset:item>
+									<dcsset:item xsi:type="dcsset:SelectedItemField">
+										<dcsset:field>Количество</dcsset:field>
+									</dcsset:item>
+									<dcsset:item xsi:type="dcsset:SelectedItemField">
+										<dcsset:field>ЗапросСтатусаКМ</dcsset:field>
+									</dcsset:item>
+									<dcsset:item xsi:type="dcsset:SelectedItemField">
+										<dcsset:field>Владелец</dcsset:field>
+									</dcsset:item>
+									<dcsset:item xsi:type="dcsset:SelectedItemField">
+										<dcsset:field>ВидОшибкиКМ</dcsset:field>
+									</dcsset:item>
+									<dcsset:item xsi:type="dcsset:SelectedItemField">
+										<dcsset:field>КодМаркирвокиПолный</dcsset:field>
+									</dcsset:item>
+								</dcsset:selection>
+								<dcsset:filter>
+									<dcsset:item xsi:type="dcsset:FilterItemComparison">
+										<dcsset:left xsi:type="dcscor:Field">НомерГрупповойУпаковки</dcsset:left>
+										<dcsset:comparisonType>Equal</dcsset:comparisonType>
+										<dcsset:right xsi:type="dcscor:Field">ОбъектНастройкиВладелец.SSCC</dcsset:right>
+										<dcsset:viewMode>Normal</dcsset:viewMode>
+									</dcsset:item>
+								</dcsset:filter>
+								<dcsset:outputParameters>
+									<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+										<dcscor:parameter>РасположениеПолейГруппировки</dcscor:parameter>
+										<dcscor:value xsi:type="dcsset:DataCompositionGroupFieldsPlacement">Together</dcscor:value>
+									</dcscor:item>
+									<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+										<dcscor:parameter>РасположениеРеквизитов</dcscor:parameter>
+										<dcscor:value xsi:type="dcsset:DataCompositionAttributesPlacement">Together</dcscor:value>
+									</dcscor:item>
+									<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+										<dcscor:parameter>ВыводитьОтбор</dcscor:parameter>
+										<dcscor:value xsi:type="dcsset:DataCompositionTextOutputType">DontOutput</dcscor:value>
+									</dcscor:item>
+								</dcsset:outputParameters>
+								<dcsset:item xsi:type="dcsset:StructureItemGroup">
+									<dcsset:name>Коды маркировки</dcsset:name>
+									<dcsset:order>
+										<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+									</dcsset:order>
+									<dcsset:selection>
+										<dcsset:item xsi:type="dcsset:SelectedItemField">
+											<dcsset:field>СистемныеПоля.НомерПоПорядкуВГруппировке</dcsset:field>
+											<dcsset:lwsTitle>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>№</v8:content>
+												</v8:item>
+											</dcsset:lwsTitle>
+										</dcsset:item>
+										<dcsset:item xsi:type="dcsset:SelectedItemField">
+											<dcsset:field>КодДатаМатрикс</dcsset:field>
+											<dcsset:lwsTitle>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Код маркировки</v8:content>
+												</v8:item>
+											</dcsset:lwsTitle>
+										</dcsset:item>
+										<dcsset:item xsi:type="dcsset:SelectedItemField">
+											<dcsset:field>ТекущийСтатус</dcsset:field>
+										</dcsset:item>
+										<dcsset:item xsi:type="dcsset:SelectedItemField">
+											<dcsset:field>СрокГодности</dcsset:field>
+										</dcsset:item>
+										<dcsset:item xsi:type="dcsset:SelectedItemField">
+											<dcsset:field>Номенклатура</dcsset:field>
+										</dcsset:item>
+										<dcsset:item xsi:type="dcsset:SelectedItemField">
+											<dcsset:field>Количество</dcsset:field>
+										</dcsset:item>
+										<dcsset:item xsi:type="dcsset:SelectedItemField">
+											<dcsset:field>ЗапросСтатусаКМ</dcsset:field>
+										</dcsset:item>
+										<dcsset:item xsi:type="dcsset:SelectedItemField">
+											<dcsset:field>Владелец</dcsset:field>
+										</dcsset:item>
+										<dcsset:item xsi:type="dcsset:SelectedItemField">
+											<dcsset:field>ВидОшибкиКМ</dcsset:field>
+										</dcsset:item>
+										<dcsset:item xsi:type="dcsset:SelectedItemField">
+											<dcsset:field>КодМаркировкиПолный</dcsset:field>
+											<dcsset:lwsTitle>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Полный код маркировки</v8:content>
+												</v8:item>
+											</dcsset:lwsTitle>
+										</dcsset:item>
+									</dcsset:selection>
+									<dcsset:outputParameters>
+										<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+											<dcscor:parameter>РасположениеПолейГруппировки</dcscor:parameter>
+											<dcscor:value xsi:type="dcsset:DataCompositionGroupFieldsPlacement">Together</dcscor:value>
+										</dcscor:item>
+										<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+											<dcscor:parameter>РасположениеРеквизитов</dcscor:parameter>
+											<dcscor:value xsi:type="dcsset:DataCompositionAttributesPlacement">Together</dcscor:value>
+										</dcscor:item>
+									</dcsset:outputParameters>
+								</dcsset:item>
+							</dcsset:settings>
+						</dcsset:item>
+					</dcsset:item>
+				</dcsset:item>
+			</dcsset:item>
+		</dcsset:settings>
+	</settingsVariant>
+</DataCompositionSchema>

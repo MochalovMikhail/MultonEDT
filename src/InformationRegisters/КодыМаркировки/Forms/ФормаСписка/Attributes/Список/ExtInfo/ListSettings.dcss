@@ -42,6 +42,11 @@
 			<userSettingID>d7f23833-ca71-42ee-8a95-c3d17bbb743b</userSettingID>
 			<userSettingPresentation xsi:type="xs:string">Код владельца</userSettingPresentation>
 		</item>
+		<item xsi:type="FilterItemComparison">
+			<use>false</use>
+			<left xsi:type="dcscor:Field">НомерГрупповойУпаковкиСУТЗ</left>
+			<comparisonType>Equal</comparisonType>
+		</item>
 		<viewMode>Normal</viewMode>
 		<userSettingID>dfcece9d-5077-440b-b6b3-45a5cb4538eb</userSettingID>
 	</filter>

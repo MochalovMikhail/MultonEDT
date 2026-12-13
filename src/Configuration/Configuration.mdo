@@ -19,7 +19,7 @@
   <defaultRoles>Role.ПолныеПрава</defaultRoles>
   <defaultRoles>Role.АдминистраторСистемы</defaultRoles>
   <defaultRoles>Role.ИнтерактивноеОткрытиеВнешнихОтчетовИОбработок</defaultRoles>
-  <version>2026.07.09.002</version>
+  <version>2026.09.15.001</version>
   <reportsVariantsStorage>SettingsStorage.ХранилищеВариантовОтчетов</reportsVariantsStorage>
   <usedMobileApplicationFunctionalities>
     <functionality>
@@ -1814,30 +1814,28 @@
   <filterCriteria>FilterCriterion.СтруктураПодчиненности</filterCriteria>
   <filterCriteria>FilterCriterion.ФайлыВТоме</filterCriteria>
   <commonModules>CommonModule.АдминистрированиеКластера</commonModules>
+  <commonModules>CommonModule.ВариантыОтчетовВызовСервера</commonModules>
+  <commonModules>CommonModule.ВариантыОтчетовПовтИсп</commonModules>
+  <commonModules>CommonModule.ВариантыОтчетов</commonModules>
+  <commonModules>CommonModule.ВариантыОтчетовКлиентСервер</commonModules>
   <commonModules>CommonModule.АдминистрированиеКластераКлиентСервер</commonModules>
   <commonModules>CommonModule.АдминистрированиеКластераRAS</commonModules>
-  <commonModules>CommonModule.АдминистрированиеКластераRASКлиентСервер</commonModules>
   <commonModules>CommonModule.АдминистрированиеКластераCOM</commonModules>
-  <commonModules>CommonModule.АдминистрированиеКластераCOMКлиентСервер</commonModules>
-  <commonModules>CommonModule.ВариантыОтчетов</commonModules>
-  <commonModules>CommonModule.БлокировкаРаботыСВнешнимиРесурсами</commonModules>
-  <commonModules>CommonModule.ВариантыОтчетовВызовСервера</commonModules>
-  <commonModules>CommonModule.ВариантыОтчетовКлиент</commonModules>
-  <commonModules>CommonModule.ВариантыОтчетовКлиентСервер</commonModules>
-  <commonModules>CommonModule.ВариантыОтчетовПереопределяемый</commonModules>
-  <commonModules>CommonModule.ВариантыОтчетовПовтИсп</commonModules>
-  <commonModules>CommonModule.ВариантыОтчетовСлужебный</commonModules>
+  <commonModules>CommonModule.ДатаВремя</commonModules>
   <commonModules>CommonModule.ВариантыОтчетовСлужебныйКлиент</commonModules>
   <commonModules>CommonModule.ВариантыОтчетовСлужебныйКлиентСервер</commonModules>
   <commonModules>CommonModule.ВнешниеПользователи</commonModules>
   <commonModules>CommonModule.ВнешниеПользователиКлиент</commonModules>
+  <commonModules>CommonModule.ГрупповоеИзменениеОбъектов</commonModules>
   <commonModules>CommonModule.ГрупповоеИзменениеОбъектовКлиент</commonModules>
   <commonModules>CommonModule.ГрупповоеИзменениеОбъектовПереопределяемый</commonModules>
   <commonModules>CommonModule.ДлительныеОперации</commonModules>
   <commonModules>CommonModule.ДлительныеОперацииВызовСервера</commonModules>
-  <commonModules>CommonModule.ДатаВремя</commonModules>
   <commonModules>CommonModule.ДлительныеОперацииКлиент</commonModules>
   <commonModules>CommonModule.ДополнительныеОтчетыИОбработки</commonModules>
+  <commonModules>CommonModule.КомпоновкаДанныхКлиентСервер</commonModules>
+  <commonModules>CommonModule.КомпоновкаДанныхСервер</commonModules>
+  <commonModules>CommonModule.ЛокальныйJSON</commonModules>
   <commonModules>CommonModule.ДополнительныеОтчетыИОбработкиВАвтономномРежиме</commonModules>
   <commonModules>CommonModule.ДополнительныеОтчетыИОбработкиВБезопасномРежимеСлужебный</commonModules>
   <commonModules>CommonModule.ДополнительныеОтчетыИОбработкиВМоделиСервиса</commonModules>
@@ -1845,52 +1843,19 @@
   <commonModules>CommonModule.ДополнительныеОтчетыИОбработкиВМоделиСервисаМанифестИнтерфейс</commonModules>
   <commonModules>CommonModule.ДополнительныеОтчетыИОбработкиВМоделиСервисаПовтИсп</commonModules>
   <commonModules>CommonModule.ДополнительныеОтчетыИОбработкиВызовСервера</commonModules>
+  <commonModules>CommonModule.НоменклатураСервер</commonModules>
   <commonModules>CommonModule.ДополнительныеОтчетыИОбработкиКлиент</commonModules>
   <commonModules>CommonModule.ДополнительныеОтчетыИОбработкиКлиентПереопределяемый</commonModules>
   <commonModules>CommonModule.ДополнительныеОтчетыИОбработкиКлиентСервер</commonModules>
   <commonModules>CommonModule.ДополнительныеОтчетыИОбработкиПереопределяемый</commonModules>
+  <commonModules>CommonModule.ОбновлениеИнформационнойБазы_ITS_WMS</commonModules>
   <commonModules>CommonModule.ДополнительныеОтчетыИОбработкиПовтИсп</commonModules>
   <commonModules>CommonModule.ДополнительныеОтчетыИОбработкиРегламентныеЗаданияВМоделиСервиса</commonModules>
   <commonModules>CommonModule.ЖурналРегистрации</commonModules>
   <commonModules>CommonModule.ЖурналРегистрацииВызовСервера</commonModules>
   <commonModules>CommonModule.ЖурналРегистрацииКлиент</commonModules>
-  <commonModules>CommonModule.ЗаметкиПользователя</commonModules>
-  <commonModules>CommonModule.ЗаметкиПользователяСлужебный</commonModules>
-  <commonModules>CommonModule.ЗаполнениеОбъектов</commonModules>
-  <commonModules>CommonModule.ЗаполнениеОбъектовПереопределяемый</commonModules>
-  <commonModules>CommonModule.ЗапретРедактированияРеквизитовОбъектов</commonModules>
-  <commonModules>CommonModule.ЗапретРедактированияРеквизитовОбъектовКлиент</commonModules>
-  <commonModules>CommonModule.ЗапретРедактированияРеквизитовОбъектовПереопределяемый</commonModules>
-  <commonModules>CommonModule.ЗапретРедактированияРеквизитовОбъектовСлужебный</commonModules>
-  <commonModules>CommonModule.ЗапретРедактированияРеквизитовОбъектовСлужебныйКлиент</commonModules>
-  <commonModules>CommonModule.ИнтеграцияПодсистемБСП</commonModules>
-  <commonModules>CommonModule.ИнтеграцияПодсистемБСПКлиент</commonModules>
-  <commonModules>CommonModule.ИнтеграцияПодсистемБСПКлиентПовтИсп</commonModules>
-  <commonModules>CommonModule.ИнтеграцияПодсистемБСППовтИсп</commonModules>
-  <commonModules>CommonModule.КомпоновкаДанныхКлиентСервер</commonModules>
-  <commonModules>CommonModule.КомпоновкаДанныхСервер</commonModules>
-  <commonModules>CommonModule.ЛокальныйJSON</commonModules>
-  <commonModules>CommonModule.МультиязычностьКлиент</commonModules>
-  <commonModules>CommonModule.МультиязычностьКлиентСервер</commonModules>
-  <commonModules>CommonModule.МультиязычностьСервер</commonModules>
-  <commonModules>CommonModule.НапоминанияПользователя</commonModules>
-  <commonModules>CommonModule.НапоминанияПользователяВызовСервера</commonModules>
-  <commonModules>CommonModule.НапоминанияПользователяГлобальный</commonModules>
-  <commonModules>CommonModule.НапоминанияПользователяКлиент</commonModules>
-  <commonModules>CommonModule.НапоминанияПользователяКлиентСервер</commonModules>
-  <commonModules>CommonModule.НоменклатураСервер</commonModules>
-  <commonModules>CommonModule.НапоминанияПользователяПереопределяемый</commonModules>
-  <commonModules>CommonModule.НапоминанияПользователяСлужебный</commonModules>
-  <commonModules>CommonModule.НастройкиПрограммыПереопределяемый</commonModules>
-  <commonModules>CommonModule.ОбновлениеИнформационнойБазы</commonModules>
-  <commonModules>CommonModule.ОбновлениеИнформационнойБазы_ITS_WMS</commonModules>
-  <commonModules>CommonModule.ОбновлениеИнформационнойБазыБСП</commonModules>
-  <commonModules>CommonModule.ОбновлениеИнформационнойБазыВызовСервера</commonModules>
-  <commonModules>CommonModule.ОбновлениеИнформационнойБазыГлобальный</commonModules>
-  <commonModules>CommonModule.ОбновлениеИнформационнойБазыКлиент</commonModules>
-  <commonModules>CommonModule.ОбновлениеИнформационнойБазыКлиентПереопределяемый</commonModules>
-  <commonModules>CommonModule.ОбновлениеИнформационнойБазыПереопределяемый</commonModules>
-  <commonModules>CommonModule.ОбновлениеИнформационнойБазыСлужебный</commonModules>
+  <commonModules>CommonModule.ЗагрузкаДанныхИзФайла</commonModules>
+  <commonModules>CommonModule.ЗагрузкаДанныхИзФайлаКлиент</commonModules>
   <commonModules>CommonModule.ОбщегоНазначенияПовтИсп</commonModules>
   <commonModules>CommonModule.ОбщегоНазначенияРТКлиент</commonModules>
   <commonModules>CommonModule.ОбщегоНазначенияРТКлиентСервер</commonModules>
@@ -1926,13 +1891,14 @@
   <commonModules>CommonModule.омПроверкаПриходаРасхода</commonModules>
   <commonModules>CommonModule.омРазделениеПоОрганизациям</commonModules>
   <commonModules>CommonModule.омРаботаСКодамиРазмещения</commonModules>
+  <commonModules>CommonModule.омМоб_WSFullReturnOfGoods</commonModules>
+  <commonModules>CommonModule.омМоб_WSJobeTaskShared</commonModules>
   <commonModules>CommonModule.омМоб_WSCheckDataMatrix</commonModules>
   <commonModules>CommonModule.омМоб_WSCheckShipmentShared</commonModules>
   <commonModules>CommonModule.омМоб_WSCheckBySSCCShipment</commonModules>
-  <commonModules>CommonModule.омМоб_WSFullReturnOfGoods</commonModules>
-  <commonModules>CommonModule.омМоб_WSJobeTaskShared</commonModules>
   <commonModules>CommonModule.омМоб_WSOperationInventory</commonModules>
   <commonModules>CommonModule.омМоб_WSOperationMovement</commonModules>
+  <commonModules>CommonModule.омМоб_WSOperationMovementByJobe</commonModules>
   <commonModules>CommonModule.омМоб_WSOperationPicking</commonModules>
   <commonModules>CommonModule.омМоб_WSOperationPlacing</commonModules>
   <commonModules>CommonModule.омМоб_WSOperationPlacingByJob</commonModules>
@@ -1941,12 +1907,12 @@
   <commonModules>CommonModule.омМоб_WSPropertyDataStore</commonModules>
   <commonModules>CommonModule.омМоб_WSRemarkVSPlacing</commonModules>
   <commonModules>CommonModule.омМоб_WSShared</commonModules>
+  <commonModules>CommonModule.омМоб_WSSharedJSON</commonModules>
   <commonModules>CommonModule.омМоб_WSShipmentStandard</commonModules>
   <commonModules>CommonModule.омМоб_WSАвтоматРазмещения</commonModules>
   <commonModules>CommonModule.омНеразмещенныйТоварПеремещение</commonModules>
-  <commonModules>CommonModule.омОбработкаТабличнойЧастиТоварыКлиент</commonModules>
   <commonModules>CommonModule.омОбщиеПроцедурыКонфигурации</commonModules>
-  <commonModules>CommonModule.омОбщиеПроцедурыКонфигурацииПовтИсп</commonModules>
+  <commonModules>CommonModule.омОбработкаТабличнойЧастиТоварыКлиент</commonModules>
   <commonModules>CommonModule.омОписанияТипов</commonModules>
   <commonModules>CommonModule.омОтборТовара</commonModules>
   <commonModules>CommonModule.омОтгрузкаТовара</commonModules>
@@ -1968,7 +1934,6 @@
   <commonModules>CommonModule.омРаботаСМодулемМДЛП</commonModules>
   <commonModules>CommonModule.омРаботаСМодулемМДЛПКлиент</commonModules>
   <commonModules>CommonModule.омРаботаСПаллетнымиЭтикетками</commonModules>
-  <commonModules>CommonModule.омРаботаСПаллетнымиЭтикеткамиПовтИсп</commonModules>
   <commonModules>CommonModule.омРаботаСПользователями</commonModules>
   <commonModules>CommonModule.омРаботаССериямиТовара</commonModules>
   <commonModules>CommonModule.омРасчетПиктограммДокумента</commonModules>
@@ -1978,6 +1943,54 @@
   <commonModules>CommonModule.омСообщениеПользователю</commonModules>
   <commonModules>CommonModule.омСтроковыеФункцииКлиентСервер</commonModules>
   <commonModules>CommonModule.омФайловыйОбменXML</commonModules>
+  <commonModules>CommonModule.ЗагрузкаДанныхИзФайлаКлиентСервер</commonModules>
+  <commonModules>CommonModule.ЗагрузкаДанныхИзФайлаПереопределяемый</commonModules>
+  <commonModules>CommonModule.ЗаметкиПользователя</commonModules>
+  <commonModules>CommonModule.ЗаметкиПользователяСлужебный</commonModules>
+  <commonModules>CommonModule.ЗаполнениеОбъектов</commonModules>
+  <commonModules>CommonModule.омОбщиеПроцедурыКонфигурацииПовтИсп</commonModules>
+  <commonModules>CommonModule.ЗаполнениеОбъектовПереопределяемый</commonModules>
+  <commonModules>CommonModule.ЗапретРедактированияРеквизитовОбъектов</commonModules>
+  <commonModules>CommonModule.ЗапретРедактированияРеквизитовОбъектовКлиент</commonModules>
+  <commonModules>CommonModule.ЗапретРедактированияРеквизитовОбъектовПереопределяемый</commonModules>
+  <commonModules>CommonModule.ЗапретРедактированияРеквизитовОбъектовСлужебный</commonModules>
+  <commonModules>CommonModule.ЗапретРедактированияРеквизитовОбъектовСлужебныйКлиент</commonModules>
+  <commonModules>CommonModule.ИнтеграцияПодсистемБСП</commonModules>
+  <commonModules>CommonModule.ИнтеграцияПодсистемБСПКлиент</commonModules>
+  <commonModules>CommonModule.ИнтеграцияПодсистемБСПКлиентПовтИсп</commonModules>
+  <commonModules>CommonModule.ИнтеграцияПодсистемБСППовтИсп</commonModules>
+  <commonModules>CommonModule.КонструкторФормул</commonModules>
+  <commonModules>CommonModule.КонструкторФормулКлиент</commonModules>
+  <commonModules>CommonModule.КонструкторФормулКлиентСервер</commonModules>
+  <commonModules>CommonModule.КонструкторФормулСлужебный</commonModules>
+  <commonModules>CommonModule.МультиязычностьКлиент</commonModules>
+  <commonModules>CommonModule.МультиязычностьКлиентСервер</commonModules>
+  <commonModules>CommonModule.МультиязычностьПереопределяемый</commonModules>
+  <commonModules>CommonModule.МультиязычностьПовтИсп</commonModules>
+  <commonModules>CommonModule.ПрисоединенныеФайлы</commonModules>
+  <commonModules>CommonModule.ПрисоединенныеФайлыКлиент</commonModules>
+  <commonModules>CommonModule.ПрисоединенныеФайлыКлиентСервер</commonModules>
+  <commonModules>CommonModule.омРаботаСПаллетнымиЭтикеткамиПовтИсп</commonModules>
+  <commonModules>CommonModule.МультиязычностьСервер</commonModules>
+  <commonModules>CommonModule.НапоминанияПользователя</commonModules>
+  <commonModules>CommonModule.НапоминанияПользователяВызовСервера</commonModules>
+  <commonModules>CommonModule.НапоминанияПользователяГлобальный</commonModules>
+  <commonModules>CommonModule.НапоминанияПользователяКлиент</commonModules>
+  <commonModules>CommonModule.НапоминанияПользователяКлиентСервер</commonModules>
+  <commonModules>CommonModule.НапоминанияПользователяПереопределяемый</commonModules>
+  <commonModules>CommonModule.НапоминанияПользователяСлужебный</commonModules>
+  <commonModules>CommonModule.НастройкаРазрешенийНаИспользованиеВнешнихРесурсовВызовСервера</commonModules>
+  <commonModules>CommonModule.НастройкаРазрешенийНаИспользованиеВнешнихРесурсовГлобальный</commonModules>
+  <commonModules>CommonModule.НастройкаРазрешенийНаИспользованиеВнешнихРесурсовКлиент</commonModules>
+  <commonModules>CommonModule.НастройкиПрограммыПереопределяемый</commonModules>
+  <commonModules>CommonModule.ОбновлениеИнформационнойБазы</commonModules>
+  <commonModules>CommonModule.ОбновлениеИнформационнойБазыБСП</commonModules>
+  <commonModules>CommonModule.ОбновлениеИнформационнойБазыВызовСервера</commonModules>
+  <commonModules>CommonModule.ОбновлениеИнформационнойБазыГлобальный</commonModules>
+  <commonModules>CommonModule.ОбновлениеИнформационнойБазыКлиент</commonModules>
+  <commonModules>CommonModule.ОбновлениеИнформационнойБазыКлиентПереопределяемый</commonModules>
+  <commonModules>CommonModule.ОбновлениеИнформационнойБазыПереопределяемый</commonModules>
+  <commonModules>CommonModule.ОбновлениеИнформационнойБазыСлужебный</commonModules>
   <commonModules>CommonModule.ОбновлениеИнформационнойБазыСлужебныйВМоделиСервиса</commonModules>
   <commonModules>CommonModule.ОбновлениеИнформационнойБазыСлужебныйВызовСервера</commonModules>
   <commonModules>CommonModule.ОбновлениеИнформационнойБазыСлужебныйПовтИсп</commonModules>
@@ -2007,13 +2020,13 @@
   <commonModules>CommonModule.ПодключаемыеКомандыВызовСервера</commonModules>
   <commonModules>CommonModule.ПодключаемыеКомандыКлиент</commonModules>
   <commonModules>CommonModule.ПодключаемыеКомандыКлиентПовтИсп</commonModules>
-  <commonModules>CommonModule.ПрисоединенныеФайлы</commonModules>
-  <commonModules>CommonModule.ПрисоединенныеФайлыКлиент</commonModules>
-  <commonModules>CommonModule.ПрисоединенныеФайлыКлиентСервер</commonModules>
   <commonModules>CommonModule.ПодключаемыеКомандыКлиентСервер</commonModules>
   <commonModules>CommonModule.ПодключаемыеКомандыПереопределяемый</commonModules>
   <commonModules>CommonModule.ПодключаемыеКомандыПовтИсп</commonModules>
   <commonModules>CommonModule.ПодсистемыКонфигурацииПереопределяемый</commonModules>
+  <commonModules>CommonModule.ПоискИУдалениеДублей</commonModules>
+  <commonModules>CommonModule.ПоискИУдалениеДублейКлиент</commonModules>
+  <commonModules>CommonModule.ПоискИУдалениеДублейПереопределяемый</commonModules>
   <commonModules>CommonModule.ПолнотекстовыйПоискКлиент</commonModules>
   <commonModules>CommonModule.ПолнотекстовыйПоискСервер</commonModules>
   <commonModules>CommonModule.ПолнотекстовыйПоискСерверПереопределяемый</commonModules>
@@ -2033,6 +2046,10 @@
   <commonModules>CommonModule.ПользователиСлужебныйКлиентСервер</commonModules>
   <commonModules>CommonModule.ПользователиСлужебныйПовтИсп</commonModules>
   <commonModules>CommonModule.РаботаВБезопасномРежиме</commonModules>
+  <commonModules>CommonModule.РаботаВБезопасномРежимеКлиент</commonModules>
+  <commonModules>CommonModule.РаботаВБезопасномРежимеКлиентПереопределяемый</commonModules>
+  <commonModules>CommonModule.РаботаВБезопасномРежимеПереопределяемый</commonModules>
+  <commonModules>CommonModule.РаботаВБезопасномРежимеСлужебный</commonModules>
   <commonModules>CommonModule.РаботаВМоделиСервисаБСП</commonModules>
   <commonModules>CommonModule.РаботаСПочтовымиСообщениями</commonModules>
   <commonModules>CommonModule.РаботаСПочтовымиСообщениямиВызовСервера</commonModules>
@@ -2043,6 +2060,9 @@
   <commonModules>CommonModule.РаботаСФайлами</commonModules>
   <commonModules>CommonModule.РаботаСФайламиВТомахСлужебный</commonModules>
   <commonModules>CommonModule.РаботаСФайламиКлиент</commonModules>
+  <commonModules>CommonModule.ШтрихкодированиеПечатныхФорм</commonModules>
+  <commonModules>CommonModule.ШтрихкодированиеПечатныхФормВызовСервера</commonModules>
+  <commonModules>CommonModule.ШтрихкодированиеПечатныхФормКлиент</commonModules>
   <commonModules>CommonModule.РаботаСФайламиКлиентПереопределяемый</commonModules>
   <commonModules>CommonModule.РаботаСФайламиКлиентСервер</commonModules>
   <commonModules>CommonModule.РаботаСФайламиПереопределяемый</commonModules>
@@ -2055,99 +2075,16 @@
   <commonModules>CommonModule.РаботаСФайламиСлужебныйКлиентСервер</commonModules>
   <commonModules>CommonModule.РаботаСФайламиСлужебныйПовтИсп</commonModules>
   <commonModules>CommonModule.РегламентированныеДанныеКлиентСервер</commonModules>
+  <commonModules>CommonModule.РегламентныеЗаданияКлиент</commonModules>
   <commonModules>CommonModule.РегламентныеЗаданияПереопределяемый</commonModules>
   <commonModules>CommonModule.РегламентныеЗаданияСервер</commonModules>
   <commonModules>CommonModule.РегламентныеЗаданияСлужебный</commonModules>
-  <commonModules>CommonModule.СоединенияИБ</commonModules>
-  <commonModules>CommonModule.СоединенияИБВызовСервера</commonModules>
-  <commonModules>CommonModule.СоединенияИБКлиент</commonModules>
-  <commonModules>CommonModule.СоединенияИБКлиентСервер</commonModules>
-  <commonModules>CommonModule.СоединенияИБПереопределяемый</commonModules>
-  <commonModules>CommonModule.СозданиеНаОсновании</commonModules>
-  <commonModules>CommonModule.СозданиеНаОснованииПереопределяемый</commonModules>
-  <commonModules>CommonModule.СозданиеНаОснованииПовтИсп</commonModules>
-  <commonModules>CommonModule.СообщенияКонтрольДополнительныхОтчетовИОбработокИнтерфейс</commonModules>
-  <commonModules>CommonModule.СообщенияКонтрольДополнительныхОтчетовИОбработокОбработчикТрансляции_1_0_0_1</commonModules>
-  <commonModules>CommonModule.СообщенияУправленияДОИООбработчикСообщения_1_0_1_1</commonModules>
-  <commonModules>CommonModule.СообщенияУправленияДОИООбработчикСообщения_1_0_1_2</commonModules>
-  <commonModules>CommonModule.СообщенияУправленияДополнительнымиОтчетамиИОбработкамиИнтерфейс</commonModules>
-  <commonModules>CommonModule.СообщенияУправленияДополнительнымиОтчетамиИОбработкамиРеализация</commonModules>
-  <commonModules>CommonModule.СтандартныеПодсистемыВызовСервера</commonModules>
-  <commonModules>CommonModule.СтандартныеПодсистемыГлобальный</commonModules>
-  <commonModules>CommonModule.СтандартныеПодсистемыКлиент</commonModules>
-  <commonModules>CommonModule.СтандартныеПодсистемыКлиентПовтИсп</commonModules>
-  <commonModules>CommonModule.СтандартныеПодсистемыКлиентСерверЛокализация</commonModules>
-  <commonModules>CommonModule.СтандартныеПодсистемыПовтИсп</commonModules>
-  <commonModules>CommonModule.СтандартныеПодсистемыСервер</commonModules>
-  <commonModules>CommonModule.СтроковыеФункции</commonModules>
-  <commonModules>CommonModule.СтроковыеФункцииКлиент</commonModules>
-  <commonModules>CommonModule.СтроковыеФункцииКлиентСервер</commonModules>
-  <commonModules>CommonModule.СтроковыеФункцииКлиентСерверРФ</commonModules>
-  <commonModules>CommonModule.УправлениеДоступом</commonModules>
-  <commonModules>CommonModule.УправлениеДоступомПереопределяемый</commonModules>
-  <commonModules>CommonModule.УправлениеДоступомСлужебный</commonModules>
-  <commonModules>CommonModule.УправлениеДоступомСлужебныйВМоделиСервиса</commonModules>
-  <commonModules>CommonModule.УправлениеДоступомСлужебныйВызовСервера</commonModules>
-  <commonModules>CommonModule.УправлениеДоступомСлужебныйКлиент</commonModules>
-  <commonModules>CommonModule.УправлениеДоступомСлужебныйКлиентСервер</commonModules>
-  <commonModules>CommonModule.УправлениеДоступомСлужебныйПовтИсп</commonModules>
-  <commonModules>CommonModule.УправлениеКолонтитулами</commonModules>
-  <commonModules>CommonModule.УправлениеПечатью</commonModules>
-  <commonModules>CommonModule.УправлениеПечатьюMSWordКлиент</commonModules>
-  <commonModules>CommonModule.УправлениеПечатьюOOWriterКлиент</commonModules>
-  <commonModules>CommonModule.УправлениеПечатьюВызовСервера</commonModules>
-  <commonModules>CommonModule.УправлениеПечатьюКлиент</commonModules>
-  <commonModules>CommonModule.УправлениеПечатьюКлиентПереопределяемый</commonModules>
-  <commonModules>CommonModule.УправлениеПечатьюКлиентСервер</commonModules>
-  <commonModules>CommonModule.УправлениеПечатьюМультиязычность</commonModules>
-  <commonModules>CommonModule.УправлениеПечатьюПереопределяемый</commonModules>
-  <commonModules>CommonModule.УправлениеПечатьюРФ</commonModules>
-  <commonModules>CommonModule.УправлениеПечатьюСлужебный</commonModules>
-  <commonModules>CommonModule.УправлениеПечатьюСлужебныйКлиент</commonModules>
-  <commonModules>CommonModule.СтандартныеПодсистемыКлиентСервер</commonModules>
-  <commonModules>CommonModule.УправлениеСвойствами</commonModules>
-  <commonModules>CommonModule.УправлениеСвойствамиКлиент</commonModules>
-  <commonModules>CommonModule.УправлениеСвойствамиПереопределяемый</commonModules>
-  <commonModules>CommonModule.СтандартныеПодсистемыСерверЛокализация</commonModules>
-  <commonModules>CommonModule.УправлениеСвойствамиПовтИсп</commonModules>
-  <commonModules>CommonModule.УправлениеСвойствамиСлужебный</commonModules>
-  <commonModules>CommonModule.ФайловаяСистема</commonModules>
-  <commonModules>CommonModule.СтроковыеФункцииКлиентСерверЛокализация</commonModules>
-  <commonModules>CommonModule.ФайловаяСистемаКлиент</commonModules>
-  <commonModules>CommonModule.ФайловаяСистемаСлужебныйКлиент</commonModules>
-  <commonModules>CommonModule.ФайловаяСистемаСлужебныйКлиентСервер</commonModules>
-  <commonModules>CommonModule.ФизическиеЛицаКлиентСервер</commonModules>
-  <commonModules>CommonModule.ШтрихкодированиеПечатныхФорм</commonModules>
-  <commonModules>CommonModule.ШтрихкодированиеПечатныхФормВызовСервера</commonModules>
-  <commonModules>CommonModule.ШтрихкодированиеПечатныхФормКлиент</commonModules>
-  <commonModules>CommonModule.КонструкторФормул</commonModules>
-  <commonModules>CommonModule.КонструкторФормулКлиент</commonModules>
-  <commonModules>CommonModule.КонструкторФормулКлиентСервер</commonModules>
-  <commonModules>CommonModule.КонструкторФормулСлужебный</commonModules>
-  <commonModules>CommonModule.РаботаВБезопасномРежимеКлиент</commonModules>
-  <commonModules>CommonModule.РаботаВБезопасномРежимеКлиентПереопределяемый</commonModules>
-  <commonModules>CommonModule.РаботаВБезопасномРежимеПереопределяемый</commonModules>
-  <commonModules>CommonModule.РаботаВБезопасномРежимеСлужебный</commonModules>
-  <commonModules>CommonModule.УправлениеКонтактнойИнформацией</commonModules>
-  <commonModules>CommonModule.УправлениеКонтактнойИнформациейКлиент</commonModules>
-  <commonModules>CommonModule.УправлениеКонтактнойИнформациейКлиентСервер</commonModules>
-  <commonModules>CommonModule.УправлениеКонтактнойИнформациейЛокализация</commonModules>
-  <commonModules>CommonModule.УправлениеКонтактнойИнформациейПереопределяемый</commonModules>
-  <commonModules>CommonModule.УправлениеКонтактнойИнформациейСлужебный</commonModules>
-  <commonModules>CommonModule.УправлениеКонтактнойИнформациейСлужебныйВызовСервера</commonModules>
-  <commonModules>CommonModule.УправлениеКонтактнойИнформациейСлужебныйПовтИсп</commonModules>
-  <commonModules>CommonModule.МультиязычностьПереопределяемый</commonModules>
-  <commonModules>CommonModule.МультиязычностьПовтИсп</commonModules>
   <commonModules>CommonModule.СерверныеОповещения</commonModules>
   <commonModules>CommonModule.СерверныеОповещенияГлобальный</commonModules>
   <commonModules>CommonModule.СерверныеОповещенияКлиент</commonModules>
   <commonModules>CommonModule.СерверныеОповещенияСлужебныйВызовСервера</commonModules>
   <commonModules>CommonModule.СерверныеОповещенияСлужебныйПовтИсп</commonModules>
-  <commonModules>CommonModule.НастройкаРазрешенийНаИспользованиеВнешнихРесурсовВызовСервера</commonModules>
-  <commonModules>CommonModule.НастройкаРазрешенийНаИспользованиеВнешнихРесурсовГлобальный</commonModules>
-  <commonModules>CommonModule.НастройкаРазрешенийНаИспользованиеВнешнихРесурсовКлиент</commonModules>
-  <commonModules>CommonModule.УправлениеПечатьюМультиязычностьПереопределяемый</commonModules>
-  <commonModules>CommonModule.БлокировкаРаботыСВнешнимиРесурсамиПереопределяемый</commonModules>
+  <commonModules>CommonModule.СоединенияИБ</commonModules>
   <commonModules>CommonModule.МенеджерОборудованияВызовСервера</commonModules>
   <commonModules>CommonModule.МониторингЦелевыхПоказателей</commonModules>
   <commonModules>CommonModule.НапоминанияПользователяКлиентСерверПереопределяемый</commonModules>
@@ -2160,26 +2097,17 @@
   <commonModules>CommonModule.МенеджерОборудованияСерверПовтИсп</commonModules>
   <commonModules>CommonModule.МодификацияКонфигурацииКлиентПереопределяемый</commonModules>
   <commonModules>CommonModule.МодификацияКонфигурацииПереопределяемый</commonModules>
-  <commonModules>CommonModule.ГрупповоеИзменениеОбъектов</commonModules>
-  <commonModules>CommonModule.РегламентныеЗаданияКлиент</commonModules>
-  <commonModules>CommonModule.СтруктураПодчиненностиПереопределяемый</commonModules>
-  <commonModules>CommonModule.СтруктураПодчиненностиСлужебный</commonModules>
+  <commonModules>CommonModule.СоединенияИБВызовСервера</commonModules>
+  <commonModules>CommonModule.СоединенияИБКлиент</commonModules>
+  <commonModules>CommonModule.СоединенияИБКлиентСервер</commonModules>
+  <commonModules>CommonModule.СоединенияИБПереопределяемый</commonModules>
   <commonModules>CommonModule.МултонЩелково_ДинамикаОтборочнойЗоны</commonModules>
   <commonModules>CommonModule.МултонЩелково_МаркировкаСока</commonModules>
-  <commonModules>CommonModule.МултонЩелково_ОбменSAPВыгрузка</commonModules>
-  <commonModules>CommonModule.МултонЩелково_ОбменSAPЗагрузка</commonModules>
-  <commonModules>CommonModule.МултонЩелково_ОбменPAGITЗагрузка</commonModules>
   <commonModules>CommonModule.МултонЩелково_ОбменОбщий</commonModules>
-  <commonModules>CommonModule.МултонЩелково_ОбменССерверомUTrace</commonModules>
   <commonModules>CommonModule.МултонЩелково_ОбщийМодуль</commonModules>
-  <commonModules>CommonModule.МултонЩелково_ОбщийМодульПовтИсп</commonModules>
-  <commonModules>CommonModule.МултонЩелково_ПараметрыUTrace</commonModules>
-  <commonModules>CommonModule.МултонЩелково_ПечатныеФормы</commonModules>
-  <commonModules>CommonModule.МултонЩелково_РаботаСUTraceКлиент</commonModules>
-  <commonModules>CommonModule.МултонЩелково_ПодготовкаДанныхUTrace</commonModules>
-  <commonModules>CommonModule.ПоискИУдалениеДублей</commonModules>
-  <commonModules>CommonModule.ПоискИУдалениеДублейКлиент</commonModules>
-  <commonModules>CommonModule.ПоискИУдалениеДублейПереопределяемый</commonModules>
+  <commonModules>CommonModule.СозданиеНаОсновании</commonModules>
+  <commonModules>CommonModule.СозданиеНаОснованииПереопределяемый</commonModules>
+  <commonModules>CommonModule.СозданиеНаОснованииПовтИсп</commonModules>
   <commonModules>CommonModule.ВариантыОтчетовWMSПереопределяемый</commonModules>
   <commonModules>CommonModule.ФинансоваяОтчетностьСервер</commonModules>
   <commonModules>CommonModule.РаботаСФормулами</commonModules>
@@ -2187,10 +2115,91 @@
   <commonModules>CommonModule.РаботаСФормуламиКлиент</commonModules>
   <commonModules>CommonModule.РаботаСФормуламиКлиентСервер</commonModules>
   <commonModules>CommonModule.РаботаСФормуламиПовтИсп</commonModules>
-  <commonModules>CommonModule.ЗагрузкаДанныхИзФайла</commonModules>
-  <commonModules>CommonModule.ЗагрузкаДанныхИзФайлаКлиент</commonModules>
-  <commonModules>CommonModule.ЗагрузкаДанныхИзФайлаКлиентСервер</commonModules>
-  <commonModules>CommonModule.ЗагрузкаДанныхИзФайлаПереопределяемый</commonModules>
+  <commonModules>CommonModule.СообщенияКонтрольДополнительныхОтчетовИОбработокИнтерфейс</commonModules>
+  <commonModules>CommonModule.СообщенияКонтрольДополнительныхОтчетовИОбработокОбработчикТрансляции_1_0_0_1</commonModules>
+  <commonModules>CommonModule.СообщенияУправленияДОИООбработчикСообщения_1_0_1_1</commonModules>
+  <commonModules>CommonModule.СообщенияУправленияДОИООбработчикСообщения_1_0_1_2</commonModules>
+  <commonModules>CommonModule.СообщенияУправленияДополнительнымиОтчетамиИОбработкамиИнтерфейс</commonModules>
+  <commonModules>CommonModule.СообщенияУправленияДополнительнымиОтчетамиИОбработкамиРеализация</commonModules>
+  <commonModules>CommonModule.СтандартныеПодсистемыВызовСервера</commonModules>
+  <commonModules>CommonModule.СтандартныеПодсистемыГлобальный</commonModules>
+  <commonModules>CommonModule.СтандартныеПодсистемыКлиент</commonModules>
+  <commonModules>CommonModule.СтандартныеПодсистемыКлиентПовтИсп</commonModules>
+  <commonModules>CommonModule.СтандартныеПодсистемыКлиентСервер</commonModules>
+  <commonModules>CommonModule.СтандартныеПодсистемыКлиентСерверЛокализация</commonModules>
+  <commonModules>CommonModule.СтандартныеПодсистемыПовтИсп</commonModules>
+  <commonModules>CommonModule.СтандартныеПодсистемыСервер</commonModules>
+  <commonModules>CommonModule.СтандартныеПодсистемыСерверЛокализация</commonModules>
+  <commonModules>CommonModule.СтроковыеФункции</commonModules>
+  <commonModules>CommonModule.СтроковыеФункцииКлиент</commonModules>
+  <commonModules>CommonModule.СтроковыеФункцииКлиентСервер</commonModules>
+  <commonModules>CommonModule.СтроковыеФункцииКлиентСерверЛокализация</commonModules>
+  <commonModules>CommonModule.СтроковыеФункцииКлиентСерверРФ</commonModules>
+  <commonModules>CommonModule.СтруктураПодчиненностиПереопределяемый</commonModules>
+  <commonModules>CommonModule.СтруктураПодчиненностиСлужебный</commonModules>
+  <commonModules>CommonModule.УправлениеДоступом</commonModules>
+  <commonModules>CommonModule.УправлениеДоступомПереопределяемый</commonModules>
+  <commonModules>CommonModule.УправлениеДоступомСлужебный</commonModules>
+  <commonModules>CommonModule.УправлениеДоступомСлужебныйВМоделиСервиса</commonModules>
+  <commonModules>CommonModule.УправлениеДоступомСлужебныйВызовСервера</commonModules>
+  <commonModules>CommonModule.УправлениеДоступомСлужебныйКлиент</commonModules>
+  <commonModules>CommonModule.УправлениеДоступомСлужебныйКлиентСервер</commonModules>
+  <commonModules>CommonModule.УправлениеДоступомСлужебныйПовтИсп</commonModules>
+  <commonModules>CommonModule.УправлениеКолонтитулами</commonModules>
+  <commonModules>CommonModule.УправлениеКонтактнойИнформацией</commonModules>
+  <commonModules>CommonModule.УправлениеКонтактнойИнформациейКлиент</commonModules>
+  <commonModules>CommonModule.УправлениеКонтактнойИнформациейКлиентСервер</commonModules>
+  <commonModules>CommonModule.УправлениеКонтактнойИнформациейЛокализация</commonModules>
+  <commonModules>CommonModule.УправлениеКонтактнойИнформациейПереопределяемый</commonModules>
+  <commonModules>CommonModule.УправлениеКонтактнойИнформациейСлужебный</commonModules>
+  <commonModules>CommonModule.УправлениеКонтактнойИнформациейСлужебныйВызовСервера</commonModules>
+  <commonModules>CommonModule.УправлениеКонтактнойИнформациейСлужебныйПовтИсп</commonModules>
+  <commonModules>CommonModule.УправлениеПечатью</commonModules>
+  <commonModules>CommonModule.УправлениеПечатьюMSWordКлиент</commonModules>
+  <commonModules>CommonModule.УправлениеПечатьюOOWriterКлиент</commonModules>
+  <commonModules>CommonModule.УправлениеПечатьюВызовСервера</commonModules>
+  <commonModules>CommonModule.УправлениеПечатьюКлиент</commonModules>
+  <commonModules>CommonModule.УправлениеПечатьюКлиентПереопределяемый</commonModules>
+  <commonModules>CommonModule.УправлениеПечатьюКлиентСервер</commonModules>
+  <commonModules>CommonModule.УправлениеПечатьюМультиязычность</commonModules>
+  <commonModules>CommonModule.УправлениеПечатьюМультиязычностьПереопределяемый</commonModules>
+  <commonModules>CommonModule.УправлениеПечатьюПереопределяемый</commonModules>
+  <commonModules>CommonModule.УправлениеПечатьюРФ</commonModules>
+  <commonModules>CommonModule.УправлениеПечатьюСлужебный</commonModules>
+  <commonModules>CommonModule.УправлениеПечатьюСлужебныйКлиент</commonModules>
+  <commonModules>CommonModule.УправлениеСвойствами</commonModules>
+  <commonModules>CommonModule.МултонЩелково_ОбменSAPВыгрузка</commonModules>
+  <commonModules>CommonModule.МултонЩелково_ОбменSAPЗагрузка</commonModules>
+  <commonModules>CommonModule.МултонЩелково_ОбменPAGITЗагрузка</commonModules>
+  <commonModules>CommonModule.УправлениеСвойствамиКлиент</commonModules>
+  <commonModules>CommonModule.МултонЩелково_ОбменССерверомUTrace</commonModules>
+  <commonModules>CommonModule.УправлениеСвойствамиПереопределяемый</commonModules>
+  <commonModules>CommonModule.МултонЩелково_ОбщийМодульПовтИсп</commonModules>
+  <commonModules>CommonModule.МултонЩелково_ПараметрыUTrace</commonModules>
+  <commonModules>CommonModule.МултонЩелково_ПечатныеФормы</commonModules>
+  <commonModules>CommonModule.МултонЩелково_РаботаСUTraceКлиент</commonModules>
+  <commonModules>CommonModule.МултонЩелково_ПодготовкаДанныхUTrace</commonModules>
+  <commonModules>CommonModule.УправлениеСвойствамиПовтИсп</commonModules>
+  <commonModules>CommonModule.УправлениеСвойствамиСлужебный</commonModules>
+  <commonModules>CommonModule.ФайловаяСистема</commonModules>
+  <commonModules>CommonModule.ФайловаяСистемаКлиент</commonModules>
+  <commonModules>CommonModule.ФайловаяСистемаСлужебныйКлиент</commonModules>
+  <commonModules>CommonModule.ФайловаяСистемаСлужебныйКлиентСервер</commonModules>
+  <commonModules>CommonModule.ФизическиеЛицаКлиентСервер</commonModules>
+  <commonModules>CommonModule.АдминистрированиеКластераCOMКлиентСервер</commonModules>
+  <commonModules>CommonModule.АдминистрированиеКластераRASКлиентСервер</commonModules>
+  <commonModules>CommonModule.БлокировкаРаботыСВнешнимиРесурсами</commonModules>
+  <commonModules>CommonModule.БлокировкаРаботыСВнешнимиРесурсамиПереопределяемый</commonModules>
+  <commonModules>CommonModule.ВариантыОтчетовКлиент</commonModules>
+  <commonModules>CommonModule.ВариантыОтчетовПереопределяемый</commonModules>
+  <commonModules>CommonModule.ВариантыОтчетовСлужебный</commonModules>
+  <commonModules>CommonModule.ЦентрМониторинга</commonModules>
+  <commonModules>CommonModule.ЦентрМониторингаГлобальный</commonModules>
+  <commonModules>CommonModule.ЦентрМониторингаКлиент</commonModules>
+  <commonModules>CommonModule.ЦентрМониторингаКлиентСлужебный</commonModules>
+  <commonModules>CommonModule.ЦентрМониторингаПереопределяемый</commonModules>
+  <commonModules>CommonModule.ЦентрМониторингаПовтИсп</commonModules>
+  <commonModules>CommonModule.ЦентрМониторингаСлужебный</commonModules>
   <commonAttributes>CommonAttribute.ОбластьДанныхВспомогательныеДанные</commonAttributes>
   <commonAttributes>CommonAttribute.ОбластьДанныхОсновныеДанные</commonAttributes>
   <exchangePlans>ExchangePlan.ОбновлениеИнформационнойБазы</exchangePlans>
@@ -2656,6 +2665,7 @@
   <catalogs>Catalog.ВидыОшибокКодовМаркировки</catalogs>
   <catalogs>Catalog.ВидыОтгрузокСАП</catalogs>
   <catalogs>Catalog.МатрицаРасчетаСканированияДМ</catalogs>
+  <catalogs>Catalog.ВариантыКачестваТовара</catalogs>
   <documents>Document.АктНесоответствия</documents>
   <documents>Document.АктПриема</documents>
   <documents>Document.БуферИзменений</documents>
@@ -2826,6 +2836,7 @@
   <reports>Report.ПроблемныеКодыМаркировки</reports>
   <reports>Report.ПоискВхСообщенийЮтрэйс</reports>
   <reports>Report.ПоискИсхСообщенийЮтрэйс</reports>
+  <reports>Report.СтатусыКодовМаркировкиВКладовойВозврата</reports>
   <dataProcessors>DataProcessor.TotalStockReport</dataProcessors>
   <dataProcessors>DataProcessor.АвтозаполнениеТранспортногоЛиста</dataProcessors>
   <dataProcessors>DataProcessor.АвтоматическоеИзвлечениеТекстов</dataProcessors>

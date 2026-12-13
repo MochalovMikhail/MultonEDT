@@ -68,10 +68,7 @@
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
     <fillChecking>ShowError</fillChecking>
-    <fullTextSearch>Use</fullTextSearch>
-    <dataHistory>Use</dataHistory>
     <fillValue xsi:type="core:UndefinedValue"/>
-    <indexing>Index</indexing>
   </resources>
   <resources uuid="b5c40166-a7d3-4821-9555-cdff5da2fa31">
     <name>ДокументОснование</name>
@@ -114,10 +111,7 @@
     </type>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
-    <fullTextSearch>Use</fullTextSearch>
-    <dataHistory>Use</dataHistory>
     <fillValue xsi:type="core:StringValue"/>
-    <indexing>Index</indexing>
   </resources>
   <resources uuid="79522760-f517-43ca-9b5e-76eed4b10b39">
     <name>КлючУпаковки</name>
@@ -133,8 +127,6 @@
     </type>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
-    <fullTextSearch>Use</fullTextSearch>
-    <dataHistory>Use</dataHistory>
     <fillValue xsi:type="core:StringValue"/>
   </resources>
   <attributes uuid="22f78c9d-c7b2-460f-be76-b1289766f07c">
@@ -230,10 +222,6 @@
     </type>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
-    <choiceParameterLinks>
-      <name>Отбор.ДокументОснование</name>
-      <field>0:8ee7ebd3-11e0-4a27-94fe-8ad7527501dd</field>
-    </choiceParameterLinks>
     <fullTextSearch>Use</fullTextSearch>
     <dataHistory>Use</dataHistory>
     <fillFromFillingValue>true</fillFromFillingValue>
@@ -265,8 +253,6 @@
     </type>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
-    <indexing>Index</indexing>
-    <fullTextSearch>Use</fullTextSearch>
     <dataHistory>Use</dataHistory>
     <fillValue xsi:type="core:ReferenceValue">
       <value>Catalog.СтатусыПаллетныхЭтикеток.Предварительная</value>

@@ -6,56 +6,31 @@
 			<comparisonType>Equal</comparisonType>
 			<right xmlns:d4p1="http://v8.1c.ru/8.2/data/types" xsi:type="v8:Type">d4p1:Undefined</right>
 			<userSettingID>e457ce17-65bc-48e4-9714-c979ab6bdeb2</userSettingID>
-			<userSettingPresentation xsi:type="v8:LocalStringType">
-				<v8:item>
-					<v8:lang>ru</v8:lang>
-					<v8:content>Тип документа</v8:content>
-				</v8:item>
-			</userSettingPresentation>
+			<userSettingPresentation xsi:type="xs:string">Тип документа</userSettingPresentation>
 		</item>
 		<item xsi:type="FilterItemComparison">
 			<left xsi:type="dcscor:Field">Отправитель</left>
 			<comparisonType>Equal</comparisonType>
 			<userSettingID>01104080-ec6d-4a02-bffc-fcc7554b3359</userSettingID>
-			<userSettingPresentation xsi:type="v8:LocalStringType">
-				<v8:item>
-					<v8:lang>ru</v8:lang>
-					<v8:content>Отправитель</v8:content>
-				</v8:item>
-			</userSettingPresentation>
+			<userSettingPresentation xsi:type="xs:string">Отправитель</userSettingPresentation>
 		</item>
 		<item xsi:type="FilterItemComparison">
 			<left xsi:type="dcscor:Field">Получатель</left>
 			<comparisonType>Equal</comparisonType>
 			<userSettingID>22d61df0-5b20-42b0-9047-7e9d9eac56d0</userSettingID>
-			<userSettingPresentation xsi:type="v8:LocalStringType">
-				<v8:item>
-					<v8:lang>ru</v8:lang>
-					<v8:content>Получатель</v8:content>
-				</v8:item>
-			</userSettingPresentation>
+			<userSettingPresentation xsi:type="xs:string">Получатель</userSettingPresentation>
 		</item>
 		<item xsi:type="FilterItemComparison">
 			<left xsi:type="dcscor:Field">ОперацияСклада</left>
 			<comparisonType>Equal</comparisonType>
 			<userSettingID>6733d7c1-04f4-4d05-a826-6378fb0b89ad</userSettingID>
-			<userSettingPresentation xsi:type="v8:LocalStringType">
-				<v8:item>
-					<v8:lang>ru</v8:lang>
-					<v8:content>Операция склада</v8:content>
-				</v8:item>
-			</userSettingPresentation>
+			<userSettingPresentation xsi:type="xs:string">Операция склада</userSettingPresentation>
 		</item>
 		<item xsi:type="FilterItemComparison">
 			<left xsi:type="dcscor:Field">СтатусОперации</left>
 			<comparisonType>Equal</comparisonType>
 			<userSettingID>69bbb6e0-5512-426f-ac71-2ef0990ffee8</userSettingID>
-			<userSettingPresentation xsi:type="v8:LocalStringType">
-				<v8:item>
-					<v8:lang>ru</v8:lang>
-					<v8:content>Статус операции</v8:content>
-				</v8:item>
-			</userSettingPresentation>
+			<userSettingPresentation xsi:type="xs:string">Статус операции</userSettingPresentation>
 		</item>
 		<viewMode>Normal</viewMode>
 		<userSettingID>dfcece9d-5077-440b-b6b3-45a5cb4538eb</userSettingID>

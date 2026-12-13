@@ -124,6 +124,8 @@
     </synonym>
     <type>
       <types>DocumentRef.ЗаявкаПокупателя</types>
+      <types>DocumentRef.СпецификацияПеремещения</types>
+      <types>DocumentRef.АктПриема</types>
       <types>DocumentRef.СпецификацияРасхода</types>
     </type>
     <minValue xsi:type="core:UndefinedValue"/>
@@ -341,6 +343,24 @@
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
     <fillValue xsi:type="core:UndefinedValue"/>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="be803a1a-8185-430e-8218-eba64e00adc0">
+    <name>УчетДвиженийПоРегистратору</name>
+    <synonym>
+      <key>ru</key>
+      <value>Учет движений по регистратору</value>
+    </synonym>
+    <comment>Выполняет запись документа-регистратора в регистр остатков</comment>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:BooleanValue">
+      <value>true</value>
+    </fillValue>
+    <fullTextSearch>Use</fullTextSearch>
     <dataHistory>Use</dataHistory>
   </attributes>
   <forms uuid="7cc0ade3-562e-4ff4-b627-bce0ba8d3d5d">

@@ -4,7 +4,21 @@
 	<setForAttributesByDefault>true</setForAttributesByDefault>
 	<independentRightsOfChildObjects>false</independentRightsOfChildObjects>
 	<object>
+		<name>Document.АктПриема.Attribute.УчетДвиженийПоРегистратору</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
 		<name>Catalog.ГруппыПользователей.Attribute.Комментарий</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Catalog.Кладовые.Attribute.ПроцентОстаточногоСрокаГодностиДляПополнения</name>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -186,6 +200,13 @@
 	</object>
 	<object>
 		<name>Catalog.ГруппыПользователей.StandardAttribute.Code</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.СпецификацияПеремещения.Attribute.УчетДвиженийПоРегистратору</name>
 		<right>
 			<name>Edit</name>
 			<value>false</value>

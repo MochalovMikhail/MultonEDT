@@ -19,6 +19,7 @@
   <registeredDocuments>Document.АктНесоответствия</registeredDocuments>
   <registeredDocuments>Document.ВозвратПересортицы</registeredDocuments>
   <registeredDocuments>Document.ОтгрузочныйЛистПоТоварам</registeredDocuments>
+  <registeredDocuments>Document.АктПриема</registeredDocuments>
   <standardAttributes>
     <dataHistory>Use</dataHistory>
     <name>Type</name>
@@ -96,6 +97,7 @@
     <references>Document.ЗаявкаПокупателя.Attribute.Контрагент</references>
     <references>Document.ВозвратПересортицы.Attribute.КладоваяПолучатель</references>
     <references>Document.ВозвратТоваровПоставщику.Attribute.Контрагент</references>
+    <references>Document.АктПриема.Attribute.КладоваяПолучатель</references>
   </columns>
   <columns uuid="0aef8f34-c198-4d34-9cf3-680bb496ff53">
     <name>Количество</name>
@@ -110,6 +112,7 @@
     <references>Document.ПроверкаЗаказа.Attribute.ИтогоКоличество</references>
     <references>Document.ВозвратПересортицы.Attribute.ИтогоКоличество</references>
     <references>Document.ОтгрузочныйЛистПоТоварам.Attribute.ИтогоКоличество</references>
+    <references>Document.АктПриема.Attribute.ИтогоКоличество</references>
   </columns>
   <columns uuid="7f3ac42e-867d-4012-9b62-320c82b6199c">
     <name>ДокументОснование</name>
@@ -124,6 +127,7 @@
     <references>Document.ВозвратПересортицы.Attribute.ДокументОснование</references>
     <references>Document.АктНесоответствия.Attribute.ДокументОснование</references>
     <references>Document.ОтгрузочныйЛистПоТоварам.Attribute.ДокументОснование</references>
+    <references>Document.АктПриема.Attribute.ДокументОснование</references>
   </columns>
   <columns uuid="3e9fa8d1-1d80-44b6-aeb3-02bfea99a279">
     <name>Комментарий</name>
@@ -138,6 +142,7 @@
     <references>Document.ПроверкаЗаказа.Attribute.Комментарий</references>
     <references>Document.ВозвратПересортицы.Attribute.Комментарий</references>
     <references>Document.ОтгрузочныйЛистПоТоварам.Attribute.Комментарий</references>
+    <references>Document.АктПриема.Attribute.Комментарий</references>
   </columns>
   <columns uuid="4c95984e-ac00-474d-9102-68b83c7acdd2">
     <name>ВариантДействия</name>
@@ -147,6 +152,9 @@
     </synonym>
     <references>Document.СпецификацияРасхода.Attribute.ВариантДействия</references>
     <references>Document.ВозвратТоваровПоставщику.Attribute.ВидОтправки</references>
+    <references>Document.ВозвратПересортицы.Attribute.ВариантДействия</references>
+    <references>Document.АктПриема.Attribute.ВариантДействия</references>
+    <references>Document.ОтгрузочныйЛистПоТоварам.Attribute.ВариантОтгрузкиТовара</references>
   </columns>
   <columns uuid="ca1ce644-fd11-495d-9899-c4e932b9eb8d">
     <name>ДатаОтгрузки</name>
@@ -170,6 +178,7 @@
     <references>Document.ПроверкаЗаказа.Attribute.Организация</references>
     <references>Document.СпецификацияРасхода.Attribute.Организация</references>
     <references>Document.ОтгрузочныйЛистПоТоварам.Attribute.Организация</references>
+    <references>Document.АктПриема.Attribute.Организация</references>
   </columns>
   <columns uuid="293df7c3-9c84-4829-955e-7ef31c064f78">
     <name>ТипТранспортногоСредства</name>
@@ -186,6 +195,7 @@
       <value>Вид отгрузки</value>
     </synonym>
     <references>Document.ЗаявкаПокупателя.Attribute.ВидОтгрузки</references>
+    <references>Document.АктПриема.Attribute.ВариантКачестваТовара</references>
   </columns>
   <columns uuid="0a9b29c5-45cf-4ac2-b7f0-de010f8096df">
     <name>ПечататьКартуЗагрузкиМашины</name>
